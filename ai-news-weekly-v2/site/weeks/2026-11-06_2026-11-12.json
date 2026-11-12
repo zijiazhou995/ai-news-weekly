@@ -1,0 +1,698 @@
+{
+  "week_id": "2026-11-06_2026-11-12",
+  "label": "11.6-11.12",
+  "start_date": "2026-11-06",
+  "end_date": "2026-11-12",
+  "generated_at": "2026-11-12T09:21:57",
+  "source": "AIbase",
+  "preferred": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32270",
+        "url": "https://www.aibase.com/zh/news/32270",
+        "title": "Anthropic 发布 MAMUBench：多智能体团队协作为何常常“一盘散沙”？",
+        "date": "2026-11-12",
+        "lead": "随着人工智能深度融入日常生活与工作，越来越常见的一个场景是:多个用户各自委派自己的 AI 助手去共同完成一项任务，比如共享 API 算力预算、协同处理诊所日历、一起凑单点外卖，或者在共享代码库中提交合并请求。然而，当这些各自为战的 AI 聚在一起时，它们的协作表现究竟如何?",
+        "first_paragraph": "针对这一前沿课题，Anthropic Fellows Program 团队近日构建了四个多用户多智能体模拟环境，并正式发布了其中三个环境作为全新基准——MAMUBench。通过在测试中对比来自 Anthropic、OpenAI 以及阿里巴巴的前沿大模型，研究人员揭示了多用户、多智能体系统在协作中面临的深层隐患。",
+        "description": "随着人工智能深度融入日常生活与工作，越来越常见的一个场景是:多个用户各自委派自己的 AI 助手去共同完成一项任务，比如共享 API 算力预算、协同处理诊所日历、一起凑单点外卖，或者在共享代码库中提交合并请求。然而，当这些各自为战的 AI 聚在一起时，它们的协作表现究竟如何?针对这一前沿课题，Anthropic Fell",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32270.html",
+          "addtime": "2026-11-12T11:36:48.8642291+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-11-12，随着人工智能深度融入日常生活与工作，越来越常见的一个场景是:多个用户各自委派自己的 AI 助手去共同完成一项任务，比如共享 API 算力预算、协同处理诊所日历、一起凑单点外卖，或者在共享代码库中提交合并请求。然而，当这些各自为战的 AI 聚在一起时，它们的协作表现究竟如何?",
+      "ai_summary": "2026-11-12，随着人工智能深度融入日常生活与工作，越来越常见的一个场景是:多个用户各自委派自己的 AI 助手去共同完成一项任务，比如共享 API 算力预算、协同处理诊所日历、一起凑单点外卖，或者在共享代码库中提交合并请求。然而，当这些各自为战的 AI 聚在一起时，它们的协作表现究竟如何?",
+      "lead_excerpt": "随着人工智能深度融入日常生活与工作，越来越常见的一个场景是:多个用户各自委派自己的 AI 助手去共同完成一项任务，比如共享 API 算力预算、协同处理诊所日历、一起凑单点外卖，或者在共享代码库中提交合并请求。然而，当这些各自为战的 A...",
+      "reason": "符合优先级：阿里及相关主体、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 95,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32274",
+        "url": "https://www.aibase.com/zh/news/32274",
+        "title": "阿里重磅官宣千问大模型 Qwen4：核心能力全线进化，千问 App 现已全面接入预览版",
+        "date": "2026-11-12",
+        "lead": "人工智能赛道迎来核心架构的全新迭代。阿里近日正式宣布，全新一代千问大模型 Qwen4即将迎来全面发布。作为技术架构上的重大升级，新一代模型在多个关键维度实现了显著的性能飞跃。",
+        "first_paragraph": "多维能力全线进化，多项实际任务表现亮眼",
+        "description": "人工智能赛道迎来核心架构的全新迭代。阿里近日正式宣布，全新一代千问大模型 Qwen4即将迎来全面发布。作为技术架构上的重大升级，新一代模型在多个关键维度实现了显著的性能飞跃。多维能力全线进化，多项实际任务表现亮眼从官方披露的核心亮点来看，Qwen4在多项底层能力上迎来了深度进阶:知识理解: 拓宽了底层数据库与语义解析的",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32274.html",
+          "addtime": "2026-11-12T14:53:48+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-11-12，人工智能赛道迎来核心架构的全新迭代。阿里近日正式宣布，全新一代千问大模型 Qwen4即将迎来全面发布。作为技术架构上的重大升级，新一代模型在多个关键维度实现了显著的性能飞跃。",
+      "ai_summary": "2026-11-12，人工智能赛道迎来核心架构的全新迭代。阿里近日正式宣布，全新一代千问大模型 Qwen4即将迎来全面发布。作为技术架构上的重大升级，新一代模型在多个关键维度实现了显著的性能飞跃。",
+      "lead_excerpt": "人工智能赛道迎来核心架构的全新迭代。阿里近日正式宣布，全新一代千问大模型 Qwen4即将迎来全面发布。作为技术架构上的重大升级，新一代模型在多个关键维度实现了显著的性能飞跃。",
+      "reason": "符合优先级：阿里及相关主体、产品/功能/工具/平台动作",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32272",
+        "url": "https://www.aibase.com/zh/news/32272",
+        "title": "百度发布大模型交易平台“词元所”：宣称中立可信，打造大模型界的“证券交易所”",
+        "date": "2026-11-12",
+        "lead": "在今日举行的百度世界大会2026上，百度创始人李彦宏正式推出了一款全新的大模型服务平台——“词元所”。针对当前企业和开发者在面对海量大模型时普遍面临的“选择困难”与“信任缺失”痛点，该平台创新性地引入了证券交易所的运作理念，旨在为行业提供一个中立且可信的模型交易与分发阵地。",
+        "first_paragraph": "类比证券交易所:汇聚优质资源与模型提供商",
+        "description": "在今日举行的百度世界大会2026上，百度创始人李彦宏正式推出了一款全新的大模型服务平台——“词元所”。针对当前企业和开发者在面对海量大模型时普遍面临的“选择困难”与“信任缺失”痛点，该平台创新性地引入了证券交易所的运作理念，旨在为行业提供一个中立且可信的模型交易与分发阵地。类比证券交易所:汇聚优质资源与模型提供商在日常",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32272.html",
+          "addtime": "2026-11-12T14:02:14+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-11-12，在今日举行的百度世界大会2026上，百度创始人李彦宏正式推出了一款全新的大模型服务平台——“词元所”。针对当前企业和开发者在面对海量大模型时普遍面临的“选择困难”与“信任缺失”痛点，该平台创新性地引入了证券交易所的运作理念，旨在为行业提供一个中立且可信的模型交易与分发阵地。",
+      "ai_summary": "2026-11-12，在今日举行的百度世界大会2026上，百度创始人李彦宏正式推出了一款全新的大模型服务平台——“词元所”。针对当前企业和开发者在面对海量大模型时普遍面临的“选择困难”与“信任缺失”痛点，该平台创新性地引入了证券交易所的运作理念，旨在为行业提供一个中立且可信的模型交易与分发阵地。",
+      "lead_excerpt": "在今日举行的百度世界大会2026上，百度创始人李彦宏正式推出了一款全新的大模型服务平台——“词元所”。针对当前企业和开发者在面对海量大模型时普遍面临的“选择困难”与“信任缺失”痛点，该平台创新性地引入了证券交易所的运作理念，旨在为行业...",
+      "reason": "符合优先级：电商/交易/支付/商家工具相关、国内大厂相关、产品/功能/工具/平台动作",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32269",
+        "url": "https://www.aibase.com/zh/news/32269",
+        "title": "百度推出大模型Token交易平台“词元所”，日均调用Token超7000亿",
+        "date": "2026-11-12",
+        "lead": "百度在百度世界2026开幕式上正式推出大模型Token交易平台“词元所”，旨在建立可信赖的大模型Token交易市场，解决模型资源真实性、服务质量和调用稳定性难以验证等问题。",
+        "first_paragraph": "据介绍，词元所主打“验真”与“征信”两大能力，通过模型指纹比对、能力测试、性能及可用性测试等方式核验模型资源，并采用定期抽检拨测、全链路实时监测调用等机制，为模型提供商建立信用评级，向客户提供中立、透明的模型交易服务。",
+        "description": "百度在百度世界2026开幕式上正式推出大模型Token交易平台“词元所”，旨在建立可信赖的大模型Token交易市场，解决模型资源真实性、服务质量和调用稳定性难以验证等问题。据介绍，词元所主打“验真”与“征信”两大能力，通过模型指纹比对、能力测试、性能及可用性测试等方式核验模型资源，并采用定期抽检拨测、全链路实时监测调用",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32269.html",
+          "addtime": "2026-11-12T11:15:25.9956431+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-11-12，百度在百度世界2026开幕式上正式推出大模型Token交易平台“词元所”，旨在建立可信赖的大模型Token交易市场，解决模型资源真实性、服务质量和调用稳定性难以验证等问题。",
+      "ai_summary": "2026-11-12，百度在百度世界2026开幕式上正式推出大模型Token交易平台“词元所”，旨在建立可信赖的大模型Token交易市场，解决模型资源真实性、服务质量和调用稳定性难以验证等问题。",
+      "lead_excerpt": "百度在百度世界2026开幕式上正式推出大模型Token交易平台“词元所”，旨在建立可信赖的大模型Token交易市场，解决模型资源真实性、服务质量和调用稳定性难以验证等问题。",
+      "reason": "符合优先级：电商/交易/支付/商家工具相关、国内大厂相关、产品/功能/工具/平台动作",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32268",
+        "url": "https://www.aibase.com/zh/news/32268",
+        "title": "李彦宏:AI变革不只是技术革命，企业需要围绕智能体重构组织",
+        "date": "2026-11-12",
+        "lead": "11月12日，在2026百度世界大会上，百度创始人李彦宏提出，人工智能不仅是一场技术革命，更是一场组织革命，未来十年，智能组织将成为AI时代的“新厂房”。",
+        "first_paragraph": "李彦宏回顾了过去十年AI产业的发展。2016年，他曾将人工智能定义为“新的电脑”。经过十年演进，AI已形成完整的技术体系，构建起以GPU为核心，涵盖芯片、云基础设施、模型层以及以智能体为核心的应用层的全新技术栈。在这一体系中，如果能源是AI产业的上游，组织能力则构成产业下游的重要环节。",
+        "description": "11月12日，在2026百度世界大会上，百度创始人李彦宏提出，人工智能不仅是一场技术革命，更是一场组织革命，未来十年，智能组织将成为AI时代的“新厂房”。李彦宏回顾了过去十年AI产业的发展。2016年，他曾将人工智能定义为“新的电脑”。经过十年演进，AI已形成完整的技术体系，构建起以GPU为核心，涵盖芯片、云基础设施、",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32268.html",
+          "addtime": "2026-11-12T10:45:37.898716+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-11-12，11月12日，在2026百度世界大会上，百度创始人李彦宏提出，人工智能不仅是一场技术革命，更是一场组织革命，未来十年，智能组织将成为AI时代的“新厂房”。",
+      "ai_summary": "2026-11-12，11月12日，在2026百度世界大会上，百度创始人李彦宏提出，人工智能不仅是一场技术革命，更是一场组织革命，未来十年，智能组织将成为AI时代的“新厂房”。",
+      "lead_excerpt": "11月12日，在2026百度世界大会上，百度创始人李彦宏提出，人工智能不仅是一场技术革命，更是一场组织革命，未来十年，智能组织将成为AI时代的“新厂房”。",
+      "reason": "符合优先级：国内大厂相关、产品/功能/工具/平台动作",
+      "priority_score": 72,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "leads": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32284",
+        "url": "https://www.aibase.com/zh/news/32284",
+        "title": "微软松口允许关闭必应 AI 答案，但开门要收\"过路费\"",
+        "date": "2026-11-12",
+        "lead": "面对\"是否要在搜索里看见 AI\"的分歧，微软在 11 月 11 日的博客里承认用户想要自主选择。它端出两样东西：其一是名叫 Microsoft Bing AI Search Choice 的浏览器扩展，已向 Chrome 与 Edge 用户开放预览，装好后一个开关即可全局启停必应 AI 答案；其二是搜索词末尾追加\"-ai\"运算符，比如\"best laptops 2026 -ai\"，便退回传统结果——代价是每次都得手敲。",
+        "first_paragraph": "换默认引擎的隐形门票真正别扭的是第一条路径。安装那个扩展时，浏览器会把必应自动设为默认搜索引擎，想只管 AI、不想动搜索习惯的用户被迫跟着改。更蹊跷的是，这原本是必应设置页里就能放的一个开关，甚至直接挂在结果页上，微软却偏要绕道做成独立扩展，难免让人怀疑它顺手推广自家的心思。",
+        "description": "面对\"是否要在搜索里看见 AI\"的分歧，微软在 11 月 11 日的博客里承认用户想要自主选择。它端出两样东西：其一是名叫 Microsoft Bing AI Search Choice 的浏览器扩展，已向 Chrome 与 Edge 用户开放预览，装好后一个开关即可全局启停必应 AI 答案；其二是",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32284.html",
+          "addtime": "2026-11-12T17:08:27.9458829+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-12，面对\"是否要在搜索里看见 AI\"的分歧，微软在 11 月 11 日的博客里承认用户想要自主选择。它端出两样东西：其一是名叫 Microsoft Bing AI Search Choice 的浏览器扩展，已向 Chrome 与 Edge 用户开放预览，装好后一个开关即可全局启停必应 AI 答案；其二是搜索词末尾追加\"-ai\"运算符，比如\"best lap...",
+      "ai_summary": "2026-11-12，面对\"是否要在搜索里看见 AI\"的分歧，微软在 11 月 11 日的博客里承认用户想要自主选择。它端出两样东西：其一是名叫 Microsoft Bing AI Search Choice 的浏览器扩展，已向 Chrome 与 Edge 用户开放预览，装好后一个开关即可全局启停必应 AI 答案；其二是搜索词末尾追加\"-ai\"运算符，比如\"best lap...",
+      "lead_excerpt": "面对\"是否要在搜索里看见 AI\"的分歧，微软在 11 月 11 日的博客里承认用户想要自主选择。它端出两样东西：其一是名叫 Microsoft Bing AI Search Choice 的浏览器扩展，已向 Chrome 与 Edge...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32281",
+        "url": "https://www.aibase.com/zh/news/32281",
+        "title": "免费相册成引流入口？Win11 照片应用悄悄接入 Adobe",
+        "date": "2026-11-12",
+        "lead": "科技媒体 Windows Latest 今日披露，微软与 Adobe 已敲定合作，计划下月起以预览版形式，邀请 Windows Insider 项目成员抢先体验新版照片应用。改动的核心，是在编辑器中嵌入由 Adobe 引擎驱动的 AI 修图能力，让原本免费的看图工具悄悄多了一层商业底色。",
+        "first_paragraph": "藏在菜单深处的导流钩子从 Adobe 公布的界面截图看，名为\"扩展\"的入口被塞进\"裁剪—纵横比\"的下级菜单，按钮一旁标注\"由 Adobe 提供支持\"。用户把照片套入个性化模板、预览满意后，便会被引向 Adobe Express 完成后续设计，整条链路最终指向 Adobe 自家服务。",
+        "description": "科技媒体 Windows Latest 今日披露，微软与 Adobe 已敲定合作，计划下月起以预览版形式，邀请 Windows Insider 项目成员抢先体验新版照片应用。改动的核心，是在编辑器中嵌入由 Adobe 引擎驱动的 AI 修图能力，让原本免费的看图工具悄悄多了一层商业底色。藏在菜单深处的导流钩子从 Ado",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32281.html",
+          "addtime": "2026-11-12T16:06:01.0081176+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-12，科技媒体 Windows Latest 今日披露，微软与 Adobe 已敲定合作，计划下月起以预览版形式，邀请 Windows Insider 项目成员抢先体验新版照片应用。改动的核心，是在编辑器中嵌入由 Adobe 引擎驱动的 AI 修图能力，让原本免费的看图工具悄悄多了一层商业底色。",
+      "ai_summary": "2026-11-12，科技媒体 Windows Latest 今日披露，微软与 Adobe 已敲定合作，计划下月起以预览版形式，邀请 Windows Insider 项目成员抢先体验新版照片应用。改动的核心，是在编辑器中嵌入由 Adobe 引擎驱动的 AI 修图能力，让原本免费的看图工具悄悄多了一层商业底色。",
+      "lead_excerpt": "科技媒体 Windows Latest 今日披露，微软与 Adobe 已敲定合作，计划下月起以预览版形式，邀请 Windows Insider 项目成员抢先体验新版照片应用。改动的核心，是在编辑器中嵌入由 Adobe 引擎驱动的 AI...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32279",
+        "url": "https://www.aibase.com/zh/news/32279",
+        "title": "Claude 交互式连接器升级：应用可在对话旁全屏打开并支持直接操作",
+        "date": "2026-11-12",
+        "lead": "人工智能与日常办公软件的融合正在迈入全新阶段。Anthropic 近日正式宣布对其 Claude 的交互式连接器进行重大升级。在此前的实时小视图基础之上，新版本允许用户在支持的连接器中，直接在对话旁边打开工具，甚至将其展开至全屏，让 Claude 与用户并肩协作并直接修改内容。该功能目前正在网页版和桌面应用中向所有套餐逐步推送。",
+        "first_paragraph": "核心体验革新:从侧边预览到并肩全屏实操",
+        "description": "人工智能与日常办公软件的融合正在迈入全新阶段。Anthropic 近日正式宣布对其 Claude 的交互式连接器进行重大升级。在此前的实时小视图基础之上，新版本允许用户在支持的连接器中，直接在对话旁边打开工具，甚至将其展开至全屏，让 Claude 与用户并肩协作并直接修改内容。该功能目前正在网页版和桌面应用中向所有套餐",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32279.html",
+          "addtime": "2026-11-12T15:47:40.2478755+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-12，人工智能与日常办公软件的融合正在迈入全新阶段。Anthropic 近日正式宣布对其 Claude 的交互式连接器进行重大升级。在此前的实时小视图基础之上，新版本允许用户在支持的连接器中，直接在对话旁边打开工具，甚至将其展开至全屏，让 Claude 与用户并肩协作并直接修改内容。该功能目前正在网页版和桌面应用中向所有套餐逐步推送。",
+      "ai_summary": "2026-11-12，人工智能与日常办公软件的融合正在迈入全新阶段。Anthropic 近日正式宣布对其 Claude 的交互式连接器进行重大升级。在此前的实时小视图基础之上，新版本允许用户在支持的连接器中，直接在对话旁边打开工具，甚至将其展开至全屏，让 Claude 与用户并肩协作并直接修改内容。该功能目前正在网页版和桌面应用中向所有套餐逐步推送。",
+      "lead_excerpt": "人工智能与日常办公软件的融合正在迈入全新阶段。Anthropic 近日正式宣布对其 Claude 的交互式连接器进行重大升级。在此前的实时小视图基础之上，新版本允许用户在支持的连接器中，直接在对话旁边打开工具，甚至将其展开至全屏，让...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32271",
+        "url": "https://www.aibase.com/zh/news/32271",
+        "title": "Claude API 加了个\"挡位\"：聊着聊着，能给 AI 临时加力",
+        "date": "2026-11-12",
+        "lead": "同一段对话里前松后紧，Anthropic 让开发者终于能中途给模型\"踩油门\"。11 月 12 日，这家 Claude 开发商给 API 加了一项 Beta 能力：开发者可在消息流里随时调节 effort，也就是模型回答问题愿\"费多大劲\"的档位，帮人在回答充分度、响应速度与使用成本之间随手拨秤。",
+        "first_paragraph": "换挡不重开，缓存不掉线",
+        "description": "同一段对话里前松后紧，Anthropic 让开发者终于能中途给模型\"踩油门\"。11 月 12 日，这家 Claude 开发商给 API 加了一项 Beta 能力：开发者可在消息流里随时调节 effort，也就是模型回答问题愿\"费多大劲\"的档位，帮人在回答充分度、响应速度与使用成本",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32271.html",
+          "addtime": "2026-11-12T11:42:27.9657804+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-12，同一段对话里前松后紧，Anthropic 让开发者终于能中途给模型\"踩油门\"。11 月 12 日，这家 Claude 开发商给 API 加了一项 Beta 能力：开发者可在消息流里随时调节 effort，也就是模型回答问题愿\"费多大劲\"的档位，帮人在回答充分度、响应速度与使用成本之间随手拨秤。",
+      "ai_summary": "2026-11-12，同一段对话里前松后紧，Anthropic 让开发者终于能中途给模型\"踩油门\"。11 月 12 日，这家 Claude 开发商给 API 加了一项 Beta 能力：开发者可在消息流里随时调节 effort，也就是模型回答问题愿\"费多大劲\"的档位，帮人在回答充分度、响应速度与使用成本之间随手拨秤。",
+      "lead_excerpt": "同一段对话里前松后紧，Anthropic 让开发者终于能中途给模型\"踩油门\"。11 月 12 日，这家 Claude 开发商给 API 加了一项 Beta 能力：开发者可在消息流里随时调节 effort，也就是模型回答问题愿\"费多大劲...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32265",
+        "url": "https://www.aibase.com/zh/news/32265",
+        "title": "​谷歌甩出决策 API：一张图一次扫千题，150 毫秒出判断",
+        "date": "2026-11-12",
+        "lead": "让 AI 替人做\"对不对、选哪个\"的快决策，谷歌把延迟压到了毫厘之间。谷歌 11 月 11 日宣布推出 Gemini Decisions API，背后是全新的 Gemini Decision 1 模型，专门对付需要反复做是非题、选型题和打分的场景。",
+        "first_paragraph": "一次喂千题，前向计算直接给分",
+        "description": "让 AI 替人做\"对不对、选哪个\"的快决策，谷歌把延迟压到了毫厘之间。谷歌 11 月 11 日宣布推出 Gemini Decisions API，背后是全新的 Gemini Decision 1 模型，专门对付需要反复做是非题、选型题和打分的场景。一次喂千题，前向计算直接给分开发者上传一份文本、图像",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32265.html",
+          "addtime": "2026-11-12T10:22:02.1825604+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-12，让 AI 替人做\"对不对、选哪个\"的快决策，谷歌把延迟压到了毫厘之间。谷歌 11 月 11 日宣布推出 Gemini Decisions API，背后是全新的 Gemini Decision 1 模型，专门对付需要反复做是非题、选型题和打分的场景。",
+      "ai_summary": "2026-11-12，让 AI 替人做\"对不对、选哪个\"的快决策，谷歌把延迟压到了毫厘之间。谷歌 11 月 11 日宣布推出 Gemini Decisions API，背后是全新的 Gemini Decision 1 模型，专门对付需要反复做是非题、选型题和打分的场景。",
+      "lead_excerpt": "让 AI 替人做\"对不对、选哪个\"的快决策，谷歌把延迟压到了毫厘之间。谷歌 11 月 11 日宣布推出 Gemini Decisions API，背后是全新的 Gemini Decision 1 模型，专门对付需要反复做是非题、选型题...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "needs_review": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32277",
+        "url": "https://www.aibase.com/zh/news/32277",
+        "title": "火山引擎推出Seedance2.5flash:生成速度翻倍，720P约0.99元/秒、较旗舰降低34%",
+        "date": "2026-11-12",
+        "lead": "火山引擎11月12日推出视频生成模型Seedance2.5flash，定位当前效果最接近旗舰Seedance2.5的高性价比版本，生成速度提升一倍，面向批量内容生产。以720P下文生视频、图生视频为例，生成价格约0.99元/秒，较Seedance2.5降低约34%。",
+        "first_paragraph": "单段最长支持30秒视频生成，单次最多输入10张图片、5段视频与5段音频，提供480P和720P两档分辨率。即日起陆续登陆即梦、LibTV、Updream、Creao AI、TapNow等平台，API本周日（11月15日）上线火山方舟。",
+        "description": "火山引擎11月12日推出视频生成模型Seedance2.5flash，定位当前效果最接近旗舰Seedance2.5的高性价比版本，生成速度提升一倍，面向批量内容生产。以720P下文生视频、图生视频为例，生成价格约0.99元/秒，较Seedance2.5降低约34%。单段最长支持30秒视频生成，单次最多输入10张图片、5",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32277.html",
+          "addtime": "2026-11-12T15:35:35.5488748+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-11-12，火山引擎11月12日推出视频生成模型Seedance2.5flash，定位当前效果最接近旗舰Seedance2.5的高性价比版本，生成速度提升一倍，面向批量内容生产。以720P下文生视频、图生视频为例，生成价格约0.99元/秒，较Seedance2.5降低约34%。",
+      "ai_summary": "2026-11-12，火山引擎11月12日推出视频生成模型Seedance2.5flash，定位当前效果最接近旗舰Seedance2.5的高性价比版本，生成速度提升一倍，面向批量内容生产。以720P下文生视频、图生视频为例，生成价格约0.99元/秒，较Seedance2.5降低约34%。",
+      "lead_excerpt": "火山引擎11月12日推出视频生成模型Seedance2.5flash，定位当前效果最接近旗舰Seedance2.5的高性价比版本，生成速度提升一倍，面向批量内容生产。以720P下文生视频、图生视频为例，生成价格约0.99元/秒，较Se...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32266",
+        "url": "https://www.aibase.com/zh/news/32266",
+        "title": "AI作弊越来越难查，大学开始重新考虑如何给学生打分",
+        "date": "2026-11-12",
+        "lead": "英国高等教育监管机构学生办公室（OfS）近日发布报告，指出现有AI检测工具难以可靠判断学生是否使用人工智能完成作业，建议高校重新审视传统居家论文和开卷考试等评估方式，逐步转向监督式考核。",
+        "first_paragraph": "报告认为，AI检测工具准确性不足，容易出现误报，随着生成式AI模型能力持续提升，识别AI生成内容的难度也在增加。相比依赖检测技术追踪AI使用情况，高校可能需要调整评估体系，减少无监督、无控制的考核形式。",
+        "description": "英国高等教育监管机构学生办公室（OfS）近日发布报告，指出现有AI检测工具难以可靠判断学生是否使用人工智能完成作业，建议高校重新审视传统居家论文和开卷考试等评估方式，逐步转向监督式考核。报告认为，AI检测工具准确性不足，容易出现误报，随着生成式AI模型能力持续提升，识别AI生成内容的难度也在增加。相比依赖检测技术追踪A",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32266.html",
+          "addtime": "2026-11-12T10:36:36.8420436+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-11-12，英国高等教育监管机构学生办公室（OfS）近日发布报告，指出现有AI检测工具难以可靠判断学生是否使用人工智能完成作业，建议高校重新审视传统居家论文和开卷考试等评估方式，逐步转向监督式考核。",
+      "ai_summary": "2026-11-12，英国高等教育监管机构学生办公室（OfS）近日发布报告，指出现有AI检测工具难以可靠判断学生是否使用人工智能完成作业，建议高校重新审视传统居家论文和开卷考试等评估方式，逐步转向监督式考核。",
+      "lead_excerpt": "英国高等教育监管机构学生办公室（OfS）近日发布报告，指出现有AI检测工具难以可靠判断学生是否使用人工智能完成作业，建议高校重新审视传统居家论文和开卷考试等评估方式，逐步转向监督式考核。",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "excluded": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32283",
+        "url": "https://www.aibase.com/zh/news/32283",
+        "title": "冲刺 IPO 前夜，Claude 月访问量冲上 12.53 亿创纪录",
+        "date": "2026-11-12",
+        "lead": "福布斯 11 月 11 日援引 Similarweb 数据称，Anthropic 旗下 Claude 今年 10 月网站访问量约 12.53 亿次，环比大涨 23.8%，创下自身历史新高；放到去年同月，这一数字更是猛增 536.3%。相比之下，ChatGPT 当月环比仅增 2.15%，Gemini 反而微降 0.15%——在主流 AI 聊天工具里，Claude 的扩张曲线最为陡峭。",
+        "first_paragraph": "挤进全球网站前 25迅猛涨势把 Claude 推上 Similarweb 全球访问量榜单第 25 位，较上月抬升 6 名，顺势坐上 AI 聊天机器人网站的第三把交椅，排位只在 ChatGPT 与 Gemini 之后。回望今年 5 至 9 月，它的月访问量还长期卡在 9.5 亿到 10 亿的区间，短短一个月便拉开明显身位。",
+        "description": "福布斯 11 月 11 日援引 Similarweb 数据称，Anthropic 旗下 Claude 今年 10 月网站访问量约 12.53 亿次，环比大涨 23.8%，创下自身历史新高；放到去年同月，这一数字更是猛增 536.3%。相比之下，ChatGPT 当月环比仅增 2.15%，Gemini 反而微降 0.15%",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32283.html",
+          "addtime": "2026-11-12T16:30:53.1013635+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，福布斯 11 月 11 日援引 Similarweb 数据称，Anthropic 旗下 Claude 今年 10 月网站访问量约 12.53 亿次，环比大涨 23.8%，创下自身历史新高；放到去年同月，这一数字更是猛增 536.3%。相比之下，ChatGPT 当月环比仅增 2.15%，Gemini 反而微降 0.15%——在主流 AI 聊天工具里，Cl...",
+      "ai_summary": "2026-11-12，福布斯 11 月 11 日援引 Similarweb 数据称，Anthropic 旗下 Claude 今年 10 月网站访问量约 12.53 亿次，环比大涨 23.8%，创下自身历史新高；放到去年同月，这一数字更是猛增 536.3%。相比之下，ChatGPT 当月环比仅增 2.15%，Gemini 反而微降 0.15%——在主流 AI 聊天工具里，Cl...",
+      "lead_excerpt": "福布斯 11 月 11 日援引 Similarweb 数据称，Anthropic 旗下 Claude 今年 10 月网站访问量约 12.53 亿次，环比大涨 23.8%，创下自身历史新高；放到去年同月，这一数字更是猛增 536.3%。...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32280",
+        "url": "https://www.aibase.com/zh/news/32280",
+        "title": "追赶国际AI第一梯队还需数年?张一鸣谈字节大模型研发目标",
+        "date": "2026-11-12",
+        "lead": "近日，有消息称字节跳动创始人张一鸣近期在面向AI团队的内部全员会议上表示，字节有能力与OpenAI、Anthropic展开竞争，但要真正追平国际前沿技术水平，最早可能需要等到2029年或2030年。",
+        "first_paragraph": "他强调，字节大模型应对标国际第一梯队，当前Seed系列模型与海外顶尖AI公司相比，预训练数据集规模仍存在差距，这是现阶段需要重点关注的问题。",
+        "description": "近日，有消息称字节跳动创始人张一鸣近期在面向AI团队的内部全员会议上表示，字节有能力与OpenAI、Anthropic展开竞争，但要真正追平国际前沿技术水平，最早可能需要等到2029年或2030年。他强调，字节大模型应对标国际第一梯队，当前Seed系列模型与海外顶尖AI公司相比，预训练数据集规模仍存在差距，这是现阶段需",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32280.html",
+          "addtime": "2026-11-12T15:58:06.994667+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，近日，有消息称字节跳动创始人张一鸣近期在面向AI团队的内部全员会议上表示，字节有能力与OpenAI、Anthropic展开竞争，但要真正追平国际前沿技术水平，最早可能需要等到2029年或2030年。",
+      "ai_summary": "2026-11-12，近日，有消息称字节跳动创始人张一鸣近期在面向AI团队的内部全员会议上表示，字节有能力与OpenAI、Anthropic展开竞争，但要真正追平国际前沿技术水平，最早可能需要等到2029年或2030年。",
+      "lead_excerpt": "近日，有消息称字节跳动创始人张一鸣近期在面向AI团队的内部全员会议上表示，字节有能力与OpenAI、Anthropic展开竞争，但要真正追平国际前沿技术水平，最早可能需要等到2029年或2030年。",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 50,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32278",
+        "url": "https://www.aibase.com/zh/news/32278",
+        "title": "百度文心大模型再升级：ERNIE 5.5 Flash Preview 亮相，模型权重将于 11 月 25 日前正式开源",
+        "date": "2026-11-12",
+        "lead": "人工智能开源生态迎来又一重要进展。百度文心 ERNIE 官方博客近日正式发布了全新模型 ERNIE5.5Flash Preview。作为此前 Base 模型的首个后训练版本，该模型在架构规格、上下文处理能力以及多场景智能体（Agent）应用展示上交出了一份亮眼的成绩单，并明确承诺其模型权重将于11月25日前全面开源。",
+        "first_paragraph": "核心规格与技术亮点:280B 总参数加持，支持1M 超长上下文",
+        "description": "人工智能开源生态迎来又一重要进展。百度文心 ERNIE 官方博客近日正式发布了全新模型 ERNIE5.5Flash Preview。作为此前 Base 模型的首个后训练版本，该模型在架构规格、上下文处理能力以及多场景智能体（Agent）应用展示上交出了一份亮眼的成绩单，并明确承诺其模型权重将于11月25日前全面开源。核",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32278.html",
+          "addtime": "2026-11-12T15:39:29+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，人工智能开源生态迎来又一重要进展。百度文心 ERNIE 官方博客近日正式发布了全新模型 ERNIE5.5Flash Preview。作为此前 Base 模型的首个后训练版本，该模型在架构规格、上下文处理能力以及多场景智能体（Agent）应用展示上交出了一份亮眼的成绩单，并明确承诺其模型权重将于11月25日前全面开源。",
+      "ai_summary": "2026-11-12，人工智能开源生态迎来又一重要进展。百度文心 ERNIE 官方博客近日正式发布了全新模型 ERNIE5.5Flash Preview。作为此前 Base 模型的首个后训练版本，该模型在架构规格、上下文处理能力以及多场景智能体（Agent）应用展示上交出了一份亮眼的成绩单，并明确承诺其模型权重将于11月25日前全面开源。",
+      "lead_excerpt": "人工智能开源生态迎来又一重要进展。百度文心 ERNIE 官方博客近日正式发布了全新模型 ERNIE5.5Flash Preview。作为此前 Base 模型的首个后训练版本，该模型在架构规格、上下文处理能力以及多场景智能体（Agent...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 55,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32276",
+        "url": "https://www.aibase.com/zh/news/32276",
+        "title": "国产地震大模型“谛听”亮相：汇聚 2000 万数据集，让 AI 听懂地球“心跳”",
+        "date": "2026-11-12",
+        "lead": "人工智能在科学研究与防灾减灾领域的应用正在迎来全新突破。近日，随着2026年“新征程上看应急”采访活动走进地震动力学与强震预测全国重点实验室，一款能够听懂地球“心跳”的国产地震大模型——“谛听”正式进入公众视野。",
+        "first_paragraph": "汇聚海量数据:依托单台站提供极速大震快报",
+        "description": "人工智能在科学研究与防灾减灾领域的应用正在迎来全新突破。近日，随着2026年“新征程上看应急”采访活动走进地震动力学与强震预测全国重点实验室，一款能够听懂地球“心跳”的国产地震大模型——“谛听”正式进入公众视野。汇聚海量数据:依托单台站提供极速大震快报作为一款专注于地震领域的垂类大模型，“谛听”目前已经成功汇聚了大约2",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32276.html",
+          "addtime": "2026-11-12T15:29:46.0576375+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，人工智能在科学研究与防灾减灾领域的应用正在迎来全新突破。近日，随着2026年“新征程上看应急”采访活动走进地震动力学与强震预测全国重点实验室，一款能够听懂地球“心跳”的国产地震大模型——“谛听”正式进入公众视野。",
+      "ai_summary": "2026-11-12，人工智能在科学研究与防灾减灾领域的应用正在迎来全新突破。近日，随着2026年“新征程上看应急”采访活动走进地震动力学与强震预测全国重点实验室，一款能够听懂地球“心跳”的国产地震大模型——“谛听”正式进入公众视野。",
+      "lead_excerpt": "人工智能在科学研究与防灾减灾领域的应用正在迎来全新突破。近日，随着2026年“新征程上看应急”采访活动走进地震动力学与强震预测全国重点实验室，一款能够听懂地球“心跳”的国产地震大模型——“谛听”正式进入公众视野。",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 0,
+      "decision_source": "rules",
+      "rule_hits": [],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32275",
+        "url": "https://www.aibase.com/zh/news/32275",
+        "title": "腾讯辟谣裁员50%:计划将一半力量投入AI Native探索",
+        "date": "2026-11-12",
+        "lead": "11月12日，针对网传“腾讯裁员50%”的说法，腾讯公关总监张军回应称，相关消息完全不属实。腾讯在28周年Linktime线上直播中，管理层确实表达了加快组织变革的决心，但此次调整并非此前以降本为主的“降本增效”，而是面向AI时代主动推进组织转型，核心目标是提升效率、激发创新。",
+        "first_paragraph": "张军表示，腾讯希望一线团队更加积极地探索新业务和新价值，中间管理层则需要进一步扁平化、提升组织灵敏度。在资源配置上，腾讯提出将约50%的人员力量用于现有核心业务，通过效率提升巩固基本盘;另约50%面向AI浪潮，探索AI Native方向并拓展新的发展空间。",
+        "description": "11月12日，针对网传“腾讯裁员50%”的说法，腾讯公关总监张军回应称，相关消息完全不属实。腾讯在28周年Linktime线上直播中，管理层确实表达了加快组织变革的决心，但此次调整并非此前以降本为主的“降本增效”，而是面向AI时代主动推进组织转型，核心目标是提升效率、激发创新。张军表示，腾讯希望一线团队更加积极地探索新",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32275.html",
+          "addtime": "2026-11-12T15:13:36+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，11月12日，针对网传“腾讯裁员50%”的说法，腾讯公关总监张军回应称，相关消息完全不属实。腾讯在28周年Linktime线上直播中，管理层确实表达了加快组织变革的决心，但此次调整并非此前以降本为主的“降本增效”，而是面向AI时代主动推进组织转型，核心目标是提升效率、激发创新。",
+      "ai_summary": "2026-11-12，11月12日，针对网传“腾讯裁员50%”的说法，腾讯公关总监张军回应称，相关消息完全不属实。腾讯在28周年Linktime线上直播中，管理层确实表达了加快组织变革的决心，但此次调整并非此前以降本为主的“降本增效”，而是面向AI时代主动推进组织转型，核心目标是提升效率、激发创新。",
+      "lead_excerpt": "11月12日，针对网传“腾讯裁员50%”的说法，腾讯公关总监张军回应称，相关消息完全不属实。腾讯在28周年Linktime线上直播中，管理层确实表达了加快组织变革的决心，但此次调整并非此前以降本为主的“降本增效”，而是面向AI时代主动...",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32273",
+        "url": "https://www.aibase.com/zh/news/32273",
+        "title": "AI办公竞争从模型能力转向成本与选择权:豆包工作开放第三方模型接入",
+        "date": "2026-11-12",
+        "lead": "豆包工作11月12日更新，接入多款第三方大模型并推出限时特惠计划。用户在豆包2.1Lite与Pro两款自研模型之外，新增可选Kimi K3.1Pro、GLM5.3、DeepSeek V4.1Flash等模型，选择范围由自研体系扩至外部主流阵容。",
+        "first_paragraph": "因模型使用成本不同，豆包工作在模型选择页面标注各模型的额度消耗倍率，系数越低消耗越少，用户可依据任务复杂度、响应速度与性价比自行取舍。这一做法把模型差异转化为可量化的成本信号，使任务效果与资源消耗之间的权衡更为透明。",
+        "description": "豆包工作11月12日更新，接入多款第三方大模型并推出限时特惠计划。用户在豆包2.1Lite与Pro两款自研模型之外，新增可选Kimi K3.1Pro、GLM5.3、DeepSeek V4.1Flash等模型，选择范围由自研体系扩至外部主流阵容。因模型使用成本不同，豆包工作在模型选择页面标注各模型的额度消耗倍率，系数越低",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32273.html",
+          "addtime": "2026-11-12T14:27:07.9033821+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，豆包工作11月12日更新，接入多款第三方大模型并推出限时特惠计划。用户在豆包2.1Lite与Pro两款自研模型之外，新增可选Kimi K3.1Pro、GLM5.3、DeepSeek V4.1Flash等模型，选择范围由自研体系扩至外部主流阵容。",
+      "ai_summary": "2026-11-12，豆包工作11月12日更新，接入多款第三方大模型并推出限时特惠计划。用户在豆包2.1Lite与Pro两款自研模型之外，新增可选Kimi K3.1Pro、GLM5.3、DeepSeek V4.1Flash等模型，选择范围由自研体系扩至外部主流阵容。",
+      "lead_excerpt": "豆包工作11月12日更新，接入多款第三方大模型并推出限时特惠计划。用户在豆包2.1Lite与Pro两款自研模型之外，新增可选Kimi K3.1Pro、GLM5.3、DeepSeek V4.1Flash等模型，选择范围由自研体系扩至外部...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 55,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32267",
+        "url": "https://www.aibase.com/zh/news/32267",
+        "title": "Runway 开源 27B 世界动作模型 Praxis-1：登顶机器人权威榜单，全面支持 Apache 2.0 商业开源",
+        "date": "2026-11-12",
+        "lead": "人工智能在具身智能领域的竞争迎来了又一个里程碑。近日，知名人工智能企业 Runway 宣布，其旗舰级世界动作模型 Praxis-1正式面向全球开发者和研究者开源，并采用友好的 Apache2.0许可，不仅开放了全部模型权重，还同步开源了推理和微调代码，全面支持商业用途。",
+        "first_paragraph": "顶尖性能:270亿参数 MoE 架构，登顶权威机器人榜单",
+        "description": "人工智能在具身智能领域的竞争迎来了又一个里程碑。近日，知名人工智能企业 Runway 宣布，其旗舰级世界动作模型 Praxis-1正式面向全球开发者和研究者开源，并采用友好的 Apache2.0许可，不仅开放了全部模型权重，还同步开源了推理和微调代码，全面支持商业用途。顶尖性能:270亿参数 MoE 架构，登顶权威机器",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32267.html",
+          "addtime": "2026-11-12T10:40:48+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，人工智能在具身智能领域的竞争迎来了又一个里程碑。近日，知名人工智能企业 Runway 宣布，其旗舰级世界动作模型 Praxis-1正式面向全球开发者和研究者开源，并采用友好的 Apache2.0许可，不仅开放了全部模型权重，还同步开源了推理和微调代码，全面支持商业用途。",
+      "ai_summary": "2026-11-12，人工智能在具身智能领域的竞争迎来了又一个里程碑。近日，知名人工智能企业 Runway 宣布，其旗舰级世界动作模型 Praxis-1正式面向全球开发者和研究者开源，并采用友好的 Apache2.0许可，不仅开放了全部模型权重，还同步开源了推理和微调代码，全面支持商业用途。",
+      "lead_excerpt": "人工智能在具身智能领域的竞争迎来了又一个里程碑。近日，知名人工智能企业 Runway 宣布，其旗舰级世界动作模型 Praxis-1正式面向全球开发者和研究者开源，并采用友好的 Apache2.0许可，不仅开放了全部模型权重，还同步开源...",
+      "reason": "命中排除类型：融资/人事/财报/评论/盘点/教程/案例等；疑似纯模型更新",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "命中排除类型：融资/人事/财报/评论/盘点/教程/案例等",
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32264",
+        "url": "https://www.aibase.com/zh/news/32264",
+        "title": "灵光生态再扩容!新增微信 ClawBot、QQ机器人、瑞幸咖啡等六大连接器",
+        "date": "2026-11-12",
+        "lead": "11月12日，灵光开放生态再次扩容，新增支持微信 ClawBot、QQ机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻等六大连接器。连接器拓宽了灵光的能力边界，此次扩容让灵光的服务覆盖即时通讯、知识管理、任务协同等高频场景，外部连接服务增加到47项。",
+        "first_paragraph": "本次生态扩容后，灵光通过微信 ClawBot 和QQ机器人连接器，打通微信和QQ部分功能。用户可以在微信私聊中发送任务、接收回复，还能查询消息记录及发送状态。QQ机器人连接器则支持私聊和群聊消息处理、主动发送通知，以及经确认后的定时消息推送。例如，QQ群里只需一句“每天上午9点在群里推送今日提醒”，即可借助连接器配置相应任务。",
+        "description": "11月12日，灵光开放生态再次扩容，新增支持微信 ClawBot、QQ机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻等六大连接器。连接器拓宽了灵光的能力边界，此次扩容让灵光的服务覆盖即时通讯、知识管理、任务协同等高频场景，外部连接服务增加到47项。本次生态扩容后，灵光通过微信 ClawBot 和QQ机器人连接器，打通",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-06_2026-11-12/32264.html",
+          "addtime": "2026-11-12T10:18:39+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-12，11月12日，灵光开放生态再次扩容，新增支持微信 ClawBot、QQ机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻等六大连接器。连接器拓宽了灵光的能力边界，此次扩容让灵光的服务覆盖即时通讯、知识管理、任务协同等高频场景，外部连接服务增加到47项。",
+      "ai_summary": "2026-11-12，11月12日，灵光开放生态再次扩容，新增支持微信 ClawBot、QQ机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻等六大连接器。连接器拓宽了灵光的能力边界，此次扩容让灵光的服务覆盖即时通讯、知识管理、任务协同等高频场景，外部连接服务增加到47项。",
+      "lead_excerpt": "11月12日，灵光开放生态再次扩容，新增支持微信 ClawBot、QQ机器人、瑞幸咖啡、有道云笔记、滴答清单、腾讯新闻等六大连接器。连接器拓宽了灵光的能力边界，此次扩容让灵光的服务覆盖即时通讯、知识管理、任务协同等高频场景，外部连接服...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 55,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    }
+  ],
+  "raw_count": 20,
+  "notes": [
+    "备选线索数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。"
+  ],
+  "config": {
+    "crawler": {
+      "source": "AIbase",
+      "list_url": "https://www.aibase.com/zh/news",
+      "max_items": 30
+    },
+    "output": {
+      "preferred_min": 4,
+      "preferred_max": 7,
+      "leads_min": 6,
+      "leads_max": 8
+    },
+    "policy": {
+      "summary_style": "摘要优先参考原新闻导语段或正文首段，少改写，必须按日期开头。",
+      "architecture": [
+        "crawler",
+        "extractor",
+        "editor",
+        "verifier",
+        "site"
+      ]
+    }
+  }
+}
