@@ -1,0 +1,715 @@
+{
+  "week_id": "2026-11-20_2026-11-26",
+  "label": "11.20-11.26",
+  "start_date": "2026-11-20",
+  "end_date": "2026-11-26",
+  "generated_at": "2026-11-26T10:31:09",
+  "source": "AIbase",
+  "preferred": [],
+  "leads": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32553",
+        "url": "https://www.aibase.com/zh/news/32553",
+        "title": "SpaceX 算力降价两至三成出租：大客户 Anthropic 的 5 万卡合同续约存变数",
+        "date": "2026-11-26",
+        "lead": "马斯克的算力生意开始打折。SemiAnalysis 11 月 25 日发布报告称，SpaceX 正下调 AI 算力租赁价格：面向小型集群的 Blackwell GPU 现货报价，从每 GPU 小时约 15.0 至 15.5 美元降到 10 至 12 美元，降幅约 20%~35%。现货租赁按需租用、不签长约，价格直接反映短期供需——降价意味着算力没那么紧俏。",
+        "first_paragraph": "更关键的是大客户动向。报告称 Anthropic 可能不续约涉及约 5 万台 H200 GPU 的集群合同，其高管在与卖方分析师会面时曾表示，与 SpaceX 的计算协议不会延长到 2027 年第二季度之后。马斯克随即回应：Anthropic 极有可能继续租用算力，甚至想要额外 10 吉瓦的计算能力。这笔合同举足轻重：自 2026 年 12 月起，Anthropic 每月支付约 31 亿美元租赁费，SpaceX 2026 年三季度近三分之一收入来自这家公司，按现有协议到 2029 财年累计收入预计达 1205 亿美元。",
+        "description": "马斯克的算力生意开始打折。SemiAnalysis 11 月 25 日发布报告称，SpaceX 正下调 AI 算力租赁价格：面向小型集群的 Blackwell GPU 现货报价，从每 GPU 小时约 15.0 至 15.5 美元降到 10 至 12 美元，降幅约 20%~35%。现货租赁按需租用、不签长约，价格直接反映",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32553.html",
+          "addtime": "2026-11-26T16:07:24.408457+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-26，马斯克的算力生意开始打折。SemiAnalysis 11 月 25 日发布报告称，SpaceX 正下调 AI 算力租赁价格：面向小型集群的 Blackwell GPU 现货报价，从每 GPU 小时约 15.0 至 15.5 美元降到 10 至 12 美元，降幅约 20%~35%。现货租赁按需租用、不签长约，价格直接反映短期供需——降价意味着算力没那么紧俏。",
+      "ai_summary": "2026-11-26，马斯克的算力生意开始打折。SemiAnalysis 11 月 25 日发布报告称，SpaceX 正下调 AI 算力租赁价格：面向小型集群的 Blackwell GPU 现货报价，从每 GPU 小时约 15.0 至 15.5 美元降到 10 至 12 美元，降幅约 20%~35%。现货租赁按需租用、不签长约，价格直接反映短期供需——降价意味着算力没那么紧俏。",
+      "lead_excerpt": "马斯克的算力生意开始打折。SemiAnalysis 11 月 25 日发布报告称，SpaceX 正下调 AI 算力租赁价格：面向小型集群的 Blackwell GPU 现货报价，从每 GPU 小时约 15.0 至 15.5 美元降到...",
+      "reason": "可作为备选线索：电商/交易/支付/商家工具相关、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 60,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32539",
+        "url": "https://www.aibase.com/zh/news/32539",
+        "title": "亚马逊与Meta谈判，考虑开放Muse AI代理购物",
+        "date": "2026-11-26",
+        "lead": "亚马逊正与Meta就允许其Muse AI代理在亚马逊电商平台购物展开谈判。据《财富》杂志报道，双方讨论的重点包括Muse推荐商品的类型，以及AI代理购物可能对亚马逊广告收入和用户关系产生的影响。",
+        "first_paragraph": "亚马逊担心，开放Muse访问可能削弱其广告业务收入。目前，亚马逊广告体系依赖真实用户浏览商品时展示广告，而AI代理可能改变用户发现和选择商品的方式。此外，亚马逊还关注Muse提供的商品搜索结果质量，以及AI代理介入购物流程后，平台与消费者之间的直接联系是否会受到影响。",
+        "description": "亚马逊正与Meta就允许其Muse AI代理在亚马逊电商平台购物展开谈判。据《财富》杂志报道，双方讨论的重点包括Muse推荐商品的类型，以及AI代理购物可能对亚马逊广告收入和用户关系产生的影响。亚马逊担心，开放Muse访问可能削弱其广告业务收入。目前，亚马逊广告体系依赖真实用户浏览商品时展示广告，而AI代理可能改变用户",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32539.html",
+          "addtime": "2026-11-26T10:23:43.5843275+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-26，亚马逊正与Meta就允许其Muse AI代理在亚马逊电商平台购物展开谈判。据《财富》杂志报道，双方讨论的重点包括Muse推荐商品的类型，以及AI代理购物可能对亚马逊广告收入和用户关系产生的影响。",
+      "ai_summary": "2026-11-26，亚马逊正与Meta就允许其Muse AI代理在亚马逊电商平台购物展开谈判。据《财富》杂志报道，双方讨论的重点包括Muse推荐商品的类型，以及AI代理购物可能对亚马逊广告收入和用户关系产生的影响。",
+      "lead_excerpt": "亚马逊正与Meta就允许其Muse AI代理在亚马逊电商平台购物展开谈判。据《财富》杂志报道，双方讨论的重点包括Muse推荐商品的类型，以及AI代理购物可能对亚马逊广告收入和用户关系产生的影响。",
+      "reason": "可作为备选线索：电商/交易/支付/商家工具相关、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 60,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32554",
+        "url": "https://www.aibase.com/zh/news/32554",
+        "title": "MiniMax 旗下 Talkie 因涉黄被下架，AI 陪伴赛道迎来最严监管大考",
+        "date": "2026-11-26",
+        "lead": "当 AI 虚拟陪伴和角色扮演应用正以惊人的速度抢占用户时长，一个无法回避的痛点浮出水面:“无限制”的沉浸感与“严监管”的内容底线之间，究竟该如何平衡?近日，苹果 App Store 给出了极其严厉的警告。",
+        "first_paragraph": "据《南华早报》报道，由国内 AI 独角兽 MiniMax 开发的 AI 角色聊天与创作平台 Talkie，已被苹果正式从 App Store 下架，官方给出的理由直指行业红线:“应用内存在色情内容”。",
+        "description": "当 AI 虚拟陪伴和角色扮演应用正以惊人的速度抢占用户时长，一个无法回避的痛点浮出水面:“无限制”的沉浸感与“严监管”的内容底线之间，究竟该如何平衡?近日，苹果 App Store 给出了极其严厉的警告。据《南华早报》报道，由国内 AI 独角兽 MiniMax 开发的 AI 角色聊天与创作平台 Talkie，已被苹果正",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32554.html",
+          "addtime": "2026-11-26T17:14:04.4415278+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-26，当 AI 虚拟陪伴和角色扮演应用正以惊人的速度抢占用户时长，一个无法回避的痛点浮出水面:“无限制”的沉浸感与“严监管”的内容底线之间，究竟该如何平衡?近日，苹果 App Store 给出了极其严厉的警告。",
+      "ai_summary": "2026-11-26，当 AI 虚拟陪伴和角色扮演应用正以惊人的速度抢占用户时长，一个无法回避的痛点浮出水面:“无限制”的沉浸感与“严监管”的内容底线之间，究竟该如何平衡?近日，苹果 App Store 给出了极其严厉的警告。",
+      "lead_excerpt": "当 AI 虚拟陪伴和角色扮演应用正以惊人的速度抢占用户时长，一个无法回避的痛点浮出水面:“无限制”的沉浸感与“严监管”的内容底线之间，究竟该如何平衡?近日，苹果 App Store 给出了极其严厉的警告。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32543",
+        "url": "https://www.aibase.com/zh/news/32543",
+        "title": "杨立昆翻出三年前听证视频炮轰 Anthropic 掌门人：渲染 AI 恐惧，是想给开放模型上枷锁",
+        "date": "2026-11-26",
+        "lead": "一段尘封三年的美国国会听证会视频，把图灵奖得主杨立昆和 Anthropic CEO 达里奥·阿莫代，重新拽回了 AI 开放之争的擂台两端。11月22日，杨立昆在社交平台 X 上转发了这段2023年7月25日参议院司法委员会的听证录像，并且直接点名阿莫代开炮。他的指控相当尖锐:从七年前的 GPT-2时代起，阿莫代就一直在渲染 AI 的危险性，真实目的是让开放模型被法律禁止，把控制权牢牢攥在自己手里。杨立昆认为，这会妨碍公众自由获取不同来源的知识，并给它扣上了一顶狠话式的帽子——“一种新形式的中世纪蒙昧主义”。",
+        "first_paragraph": "让杨立昆动怒的，是阿莫代在那场听证会上谈“谁能控制模型”的发言。阿莫代当时解释，模型如果由开发公司运营，公司可以监测使用情况、撤销用户权限，还能调整模型回应哪些请求;可一旦把权重公开，别人就能下载到自己设备上运行，开发公司想再收回访问权限，就彻底做不到了。不过同一场发言里，阿莫代也认可开源能加快科研进展，还承认截至听证会时已公开的模型风险相对有限——他真正担心的，是随着前沿模型能力继续攀升，企业在公开更强模型之前，有没有办法兜住发布后难以挽回的风险。这段“开放权重不可逆”的论证，如今正被杨立昆当成控诉的证据。",
+        "description": "一段尘封三年的美国国会听证会视频，把图灵奖得主杨立昆和 Anthropic CEO 达里奥·阿莫代，重新拽回了 AI 开放之争的擂台两端。11月22日，杨立昆在社交平台 X 上转发了这段2023年7月25日参议院司法委员会的听证录像，并且直接点名阿莫代开炮。他的指控相当尖锐:从七年前的 GPT-2时代起，阿莫代就一直在",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32543.html",
+          "addtime": "2026-11-26T11:03:50.5904221+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-26，一段尘封三年的美国国会听证会视频，把图灵奖得主杨立昆和 Anthropic CEO 达里奥·阿莫代，重新拽回了 AI 开放之争的擂台两端。11月22日，杨立昆在社交平台 X 上转发了这段2023年7月25日参议院司法委员会的听证录像，并且直接点名阿莫代开炮。他的指控相当尖锐:从七年前的 GPT-2时代起，阿莫代就一直在渲染 AI 的危险性，真实目的是让...",
+      "ai_summary": "2026-11-26，一段尘封三年的美国国会听证会视频，把图灵奖得主杨立昆和 Anthropic CEO 达里奥·阿莫代，重新拽回了 AI 开放之争的擂台两端。11月22日，杨立昆在社交平台 X 上转发了这段2023年7月25日参议院司法委员会的听证录像，并且直接点名阿莫代开炮。他的指控相当尖锐:从七年前的 GPT-2时代起，阿莫代就一直在渲染 AI 的危险性，真实目的是让...",
+      "lead_excerpt": "一段尘封三年的美国国会听证会视频，把图灵奖得主杨立昆和 Anthropic CEO 达里奥·阿莫代，重新拽回了 AI 开放之争的擂台两端。11月22日，杨立昆在社交平台 X 上转发了这段2023年7月25日参议院司法委员会的听证录像，...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32541",
+        "url": "https://www.aibase.com/zh/news/32541",
+        "title": "OpenAI 开测“私有推理”：模型运行时隔离企业数据，内部员工也无法查看",
+        "date": "2026-11-26",
+        "lead": "AI 模型处理企业机密时，连自家员工都看不了——OpenAI 正在把这句话变成产品。11 月 26 日，CEO 奥尔特曼在 X 平台宣布，已邀请部分客户测试“私有推理”（Private Inference）功能，为企业用先进模型时守住敏感数据。",
+        "first_paragraph": "从架构上锁死数据",
+        "description": "AI 模型处理企业机密时，连自家员工都看不了——OpenAI 正在把这句话变成产品。11 月 26 日，CEO 奥尔特曼在 X 平台宣布，已邀请部分客户测试“私有推理”（Private Inference）功能，为企业用先进模型时守住敏感数据。从架构上锁死数据Private Inference 隶属 OpenAI 的",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32541.html",
+          "addtime": "2026-11-26T10:37:49+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-11-26，AI 模型处理企业机密时，连自家员工都看不了——OpenAI 正在把这句话变成产品。11 月 26 日，CEO 奥尔特曼在 X 平台宣布，已邀请部分客户测试“私有推理”（Private Inference）功能，为企业用先进模型时守住敏感数据。",
+      "ai_summary": "2026-11-26，AI 模型处理企业机密时，连自家员工都看不了——OpenAI 正在把这句话变成产品。11 月 26 日，CEO 奥尔特曼在 X 平台宣布，已邀请部分客户测试“私有推理”（Private Inference）功能，为企业用先进模型时守住敏感数据。",
+      "lead_excerpt": "AI 模型处理企业机密时，连自家员工都看不了——OpenAI 正在把这句话变成产品。11 月 26 日，CEO 奥尔特曼在 X 平台宣布，已邀请部分客户测试“私有推理”（Private Inference）功能，为企业用先进模型时守住...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "needs_review": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32547",
+        "url": "https://www.aibase.com/zh/news/32547",
+        "title": "10档AI综艺来了!浙江卫视引入Seedance2.5参与节目制作",
+        "date": "2026-11-26",
+        "lead": "浙江卫视将与火山引擎合作制作首批10档AI综艺，首批节目正片已进入制作阶段。11月24日，浙江卫视在年度发布会上公布这一合作计划。此次节目由浙江卫视与Z视介自制，涵盖喜剧、恋爱、推理和萌宠等题材，包括《AI王牌特别版》《恋爱抉择》《山海归途》《终局供词》《活下来了吗?》《汪汪岛》等。",
+        "first_paragraph": "制作流程方面，双方将剧本、分镜、生成素材和粗剪环节整合至同一协作画布。节目组可通过3D导演台预设人物站位和镜头运动，再使用火山引擎Seedance2.5生成低分辨率样片，在确认人物动作与画面风格后推进后续制作。",
+        "description": "浙江卫视将与火山引擎合作制作首批10档AI综艺，首批节目正片已进入制作阶段。11月24日，浙江卫视在年度发布会上公布这一合作计划。此次节目由浙江卫视与Z视介自制，涵盖喜剧、恋爱、推理和萌宠等题材，包括《AI王牌特别版》《恋爱抉择》《山海归途》《终局供词》《活下来了吗?》《汪汪岛》等。制作流程方面，双方将剧本、分镜、生成",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32547.html",
+          "addtime": "2026-11-26T11:41:03.116869+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-11-26，浙江卫视将与火山引擎合作制作首批10档AI综艺，首批节目正片已进入制作阶段。11月24日，浙江卫视在年度发布会上公布这一合作计划。此次节目由浙江卫视与Z视介自制，涵盖喜剧、恋爱、推理和萌宠等题材，包括《AI王牌特别版》《恋爱抉择》《山海归途》《终局供词》《活下来了吗?》《汪汪岛》等。",
+      "ai_summary": "2026-11-26，浙江卫视将与火山引擎合作制作首批10档AI综艺，首批节目正片已进入制作阶段。11月24日，浙江卫视在年度发布会上公布这一合作计划。此次节目由浙江卫视与Z视介自制，涵盖喜剧、恋爱、推理和萌宠等题材，包括《AI王牌特别版》《恋爱抉择》《山海归途》《终局供词》《活下来了吗?》《汪汪岛》等。",
+      "lead_excerpt": "浙江卫视将与火山引擎合作制作首批10档AI综艺，首批节目正片已进入制作阶段。11月24日，浙江卫视在年度发布会上公布这一合作计划。此次节目由浙江卫视与Z视介自制，涵盖喜剧、恋爱、推理和萌宠等题材，包括《AI王牌特别版》《恋爱抉择》《山...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32544",
+        "url": "https://www.aibase.com/zh/news/32544",
+        "title": "知乎 CEO 周源回应间接投资 DeepSeek：这是充分研究的长期战略决策",
+        "date": "2026-11-26",
+        "lead": "知乎拿真金白银间接投资 DeepSeek，股东难免要问：亏损之际为何还要投？11 月 25 日，CEO 周源在财报电话会上回应：这项投资是经过充分研究、审慎评估后的长期战略决策，公司对其战略目标、资金安排和长期价值“都有非常清晰的判断”。",
+        "first_paragraph": "投的是 AI 生态，不是赌一把",
+        "description": "知乎拿真金白银间接投资 DeepSeek，股东难免要问：亏损之际为何还要投？11 月 25 日，CEO 周源在财报电话会上回应：这项投资是经过充分研究、审慎评估后的长期战略决策，公司对其战略目标、资金安排和长期价值“都有非常清晰的判断”。投的是 AI 生态，不是赌一把知乎 11 月 23 日发布自愿公告：公司参投的天津",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32544.html",
+          "addtime": "2026-11-26T11:05:14+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-11-26，知乎拿真金白银间接投资 DeepSeek，股东难免要问：亏损之际为何还要投？11 月 25 日，CEO 周源在财报电话会上回应：这项投资是经过充分研究、审慎评估后的长期战略决策，公司对其战略目标、资金安排和长期价值“都有非常清晰的判断”。",
+      "ai_summary": "2026-11-26，知乎拿真金白银间接投资 DeepSeek，股东难免要问：亏损之际为何还要投？11 月 25 日，CEO 周源在财报电话会上回应：这项投资是经过充分研究、审慎评估后的长期战略决策，公司对其战略目标、资金安排和长期价值“都有非常清晰的判断”。",
+      "lead_excerpt": "知乎拿真金白银间接投资 DeepSeek，股东难免要问：亏损之际为何还要投？11 月 25 日，CEO 周源在财报电话会上回应：这项投资是经过充分研究、审慎评估后的长期战略决策，公司对其战略目标、资金安排和长期价值“都有非常清晰的判断”。",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32542",
+        "url": "https://www.aibase.com/zh/news/32542",
+        "title": "从招聘到组织管理，猎聘Lily正式升级为独立AI产品",
+        "date": "2026-11-26",
+        "lead": "清华大学近日举办“非凡2026”智能经济论坛，主题为“AI驱动的组织飞跃”。论坛由清华经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院与同道猎聘集团联合举办，现场发布《AI转型与碳硅能力——“非凡2026”调研报告》，猎聘招聘智能体Lily也作为独立产品正式上线。",
+        "first_paragraph": "报告显示，基于760家企业的调研，AI早期收益主要体现在运营效率提升和产品服务质量改善;员工发展与AI治理同步推进的企业，在生产率和综合业务价值方面整体表现更好。清华大学经济管理学院副院长徐心结合1060个企业案例，提出人机协作中的四种“碳硅能力”，分别为自动、增强、保障和适配。",
+        "description": "清华大学近日举办“非凡2026”智能经济论坛，主题为“AI驱动的组织飞跃”。论坛由清华经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院与同道猎聘集团联合举办，现场发布《AI转型与碳硅能力——“非凡2026”调研报告》，猎聘招聘智能体Lily也作为独立产品正式上线。报告显示，基于760家企业的调研，AI早期收",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32542.html",
+          "addtime": "2026-11-26T10:56:39.772923+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-11-26，清华大学近日举办“非凡2026”智能经济论坛，主题为“AI驱动的组织飞跃”。论坛由清华经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院与同道猎聘集团联合举办，现场发布《AI转型与碳硅能力——“非凡2026”调研报告》，猎聘招聘智能体Lily也作为独立产品正式上线。",
+      "ai_summary": "2026-11-26，清华大学近日举办“非凡2026”智能经济论坛，主题为“AI驱动的组织飞跃”。论坛由清华经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院与同道猎聘集团联合举办，现场发布《AI转型与碳硅能力——“非凡2026”调研报告》，猎聘招聘智能体Lily也作为独立产品正式上线。",
+      "lead_excerpt": "清华大学近日举办“非凡2026”智能经济论坛，主题为“AI驱动的组织飞跃”。论坛由清华经管学院人工智能与管理研究中心、清华大学可持续社会价值研究院与同道猎聘集团联合举办，现场发布《AI转型与碳硅能力——“非凡2026”调研报告》，猎聘...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "excluded": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32556",
+        "url": "https://www.aibase.com/zh/news/32556",
+        "title": "点几下就能订，退订却得绕回原路：德国消保机构把 OpenAI 告上法庭",
+        "date": "2026-11-26",
+        "lead": "订阅 ChatGPT 时点几下按钮就完事，想退订却可能被“锁”在当初付费的那条路上。这种“进门容易出门难”的设计，正把 OpenAI 推上被告席。据科技媒体 ComputerBase 11 月 26 日报道，德国勃兰登堡消费者保护中心已对 OpenAI 提起诉讼，矛头直指 ChatGPT 订阅服务“取消难”。",
+        "first_paragraph": "退订必须走回头路",
+        "description": "订阅 ChatGPT 时点几下按钮就完事，想退订却可能被“锁”在当初付费的那条路上。这种“进门容易出门难”的设计，正把 OpenAI 推上被告席。据科技媒体 ComputerBase 11 月 26 日报道，德国勃兰登堡消费者保护中心已对 OpenAI 提起诉讼，矛头直指 ChatGPT 订阅服务“取消难”。退订必须走",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32556.html",
+          "addtime": "2026-11-26T17:42:11.8158174+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，订阅 ChatGPT 时点几下按钮就完事，想退订却可能被“锁”在当初付费的那条路上。这种“进门容易出门难”的设计，正把 OpenAI 推上被告席。据科技媒体 ComputerBase 11 月 26 日报道，德国勃兰登堡消费者保护中心已对 OpenAI 提起诉讼，矛头直指 ChatGPT 订阅服务“取消难”。",
+      "ai_summary": "2026-11-26，订阅 ChatGPT 时点几下按钮就完事，想退订却可能被“锁”在当初付费的那条路上。这种“进门容易出门难”的设计，正把 OpenAI 推上被告席。据科技媒体 ComputerBase 11 月 26 日报道，德国勃兰登堡消费者保护中心已对 OpenAI 提起诉讼，矛头直指 ChatGPT 订阅服务“取消难”。",
+      "lead_excerpt": "订阅 ChatGPT 时点几下按钮就完事，想退订却可能被“锁”在当初付费的那条路上。这种“进门容易出门难”的设计，正把 OpenAI 推上被告席。据科技媒体 ComputerBase 11 月 26 日报道，德国勃兰登堡消费者保护中心...",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32555",
+        "url": "https://www.aibase.com/zh/news/32555",
+        "title": "不换模型也能吐字快 4.2 倍：腾讯混元开源草稿模型 DFly2，专给 Hy4 flash 提速",
+        "date": "2026-11-26",
+        "lead": "大模型说话慢，多半卡在逐字生成环节；腾讯混元的解法是不动模型，旁边挂个“加速器”。11 月 26 日，混元开源新一代草稿模型 DFly2——它不替换 Hy4 flash，而是像外挂组件工作，在权重、输出均不变的前提下让吐字成倍提速，单项最高 4.2 倍。",
+        "first_paragraph": "专挑稀疏注意力模型下手",
+        "description": "大模型说话慢，多半卡在逐字生成环节；腾讯混元的解法是不动模型，旁边挂个“加速器”。11 月 26 日，混元开源新一代草稿模型 DFly2——它不替换 Hy4 flash，而是像外挂组件工作，在权重、输出均不变的前提下让吐字成倍提速，单项最高 4.2 倍。专挑稀疏注意力模型下手DFly2 专为 DSA 类稀疏注意力大模型",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32555.html",
+          "addtime": "2026-11-26T17:23:03.4118722+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，大模型说话慢，多半卡在逐字生成环节；腾讯混元的解法是不动模型，旁边挂个“加速器”。11 月 26 日，混元开源新一代草稿模型 DFly2——它不替换 Hy4 flash，而是像外挂组件工作，在权重、输出均不变的前提下让吐字成倍提速，单项最高 4.2 倍。",
+      "ai_summary": "2026-11-26，大模型说话慢，多半卡在逐字生成环节；腾讯混元的解法是不动模型，旁边挂个“加速器”。11 月 26 日，混元开源新一代草稿模型 DFly2——它不替换 Hy4 flash，而是像外挂组件工作，在权重、输出均不变的前提下让吐字成倍提速，单项最高 4.2 倍。",
+      "lead_excerpt": "大模型说话慢，多半卡在逐字生成环节；腾讯混元的解法是不动模型，旁边挂个“加速器”。11 月 26 日，混元开源新一代草稿模型 DFly2——它不替换 Hy4 flash，而是像外挂组件工作，在权重、输出均不变的前提下让吐字成倍提速，单...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32551",
+        "url": "https://www.aibase.com/zh/news/32551",
+        "title": "上海AI Lab开源Sage-Interaction，以1. 29 秒极致延迟重塑全双工交互新范式",
+        "date": "2026-11-26",
+        "lead": "在与AI交互的日常中，我们常常陷入一种隐秘的挫败感:必须僵硬地等待模型把长篇大论播报完毕才能插话;一旦打断，对话上下文便瞬间崩塌。这种“一问一答”的半双工模式，让AI始终带着浓重的“客服机器人”色彩，难以真正融入人类自然、高频、充满打断与重叠的真实协作场景。",
+        "first_paragraph": "打破这一交互壁垒的关键时刻已经到来。近日，上海人工智能实验室正式开源全双工多模态模型 Sage-Interaction，旨在推动大模型从单向的“指令-响应”机器，彻底转向“边交流、边协作、边办事”的全新交互形态。",
+        "description": "在与AI交互的日常中，我们常常陷入一种隐秘的挫败感:必须僵硬地等待模型把长篇大论播报完毕才能插话;一旦打断，对话上下文便瞬间崩塌。这种“一问一答”的半双工模式，让AI始终带着浓重的“客服机器人”色彩，难以真正融入人类自然、高频、充满打断与重叠的真实协作场景。打破这一交互壁垒的关键时刻已经到来。近日，上海人工智能实验室正",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32551.html",
+          "addtime": "2026-11-26T15:44:35+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，在与AI交互的日常中，我们常常陷入一种隐秘的挫败感:必须僵硬地等待模型把长篇大论播报完毕才能插话;一旦打断，对话上下文便瞬间崩塌。这种“一问一答”的半双工模式，让AI始终带着浓重的“客服机器人”色彩，难以真正融入人类自然、高频、充满打断与重叠的真实协作场景。",
+      "ai_summary": "2026-11-26，在与AI交互的日常中，我们常常陷入一种隐秘的挫败感:必须僵硬地等待模型把长篇大论播报完毕才能插话;一旦打断，对话上下文便瞬间崩塌。这种“一问一答”的半双工模式，让AI始终带着浓重的“客服机器人”色彩，难以真正融入人类自然、高频、充满打断与重叠的真实协作场景。",
+      "lead_excerpt": "在与AI交互的日常中，我们常常陷入一种隐秘的挫败感:必须僵硬地等待模型把长篇大论播报完毕才能插话;一旦打断，对话上下文便瞬间崩塌。这种“一问一答”的半双工模式，让AI始终带着浓重的“客服机器人”色彩，难以真正融入人类自然、高频、充满打...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 25,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32550",
+        "url": "https://www.aibase.com/zh/news/32550",
+        "title": "蚂蚁百灵开源 Ling-3.2-air，用 55 亿激活参数击穿复杂工作流落地瓶颈",
+        "date": "2026-11-26",
+        "lead": "在 AI 编程和智能体（Agent）落地的深水区，开发者们正面临一个普遍的尴尬:模型在简单的代码补全上表现亮眼，但一旦放入真实的复杂代码仓库或多步骤自动化工作流中，往往“眼高手低”，逻辑断裂、幻觉频发。我们需要的不再是一个只会“纸上谈兵”的文本生成器，而是一个能真正理解多模态上下文、具备强悍执行力的“数字工程师”。",
+        "first_paragraph": "近日，蚂蚁百灵正式开源其最新一代原生多模态大模型 Ling-3.2-air，为这一行业痛点提供了一套极具诚意的高性价比解法。该模型延续了 Ling-3.0-flash-VL 的原生多模态架构，全面支持文本、图像和视频的混合输入。更值得关注的是其底层架构的极致取舍:在高达1240亿的总参数量下，每个 Token 仅激活55亿参数。这种典型的 MoE（混合专家）稀疏激活设计，旨在用庞大的参数池储备海量多模态知识，同时以极低的推理成本维持高效的响应速度，真正实现了“大模型的智商，小模型的成本”。",
+        "description": "在 AI 编程和智能体（Agent）落地的深水区，开发者们正面临一个普遍的尴尬:模型在简单的代码补全上表现亮眼，但一旦放入真实的复杂代码仓库或多步骤自动化工作流中，往往“眼高手低”，逻辑断裂、幻觉频发。我们需要的不再是一个只会“纸上谈兵”的文本生成器，而是一个能真正理解多模态上下文、具备强悍执行力的“数字工程师”。近日",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32550.html",
+          "addtime": "2026-11-26T15:27:05+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，在 AI 编程和智能体（Agent）落地的深水区，开发者们正面临一个普遍的尴尬:模型在简单的代码补全上表现亮眼，但一旦放入真实的复杂代码仓库或多步骤自动化工作流中，往往“眼高手低”，逻辑断裂、幻觉频发。我们需要的不再是一个只会“纸上谈兵”的文本生成器，而是一个能真正理解多模态上下文、具备强悍执行力的“数字工程师”。",
+      "ai_summary": "2026-11-26，在 AI 编程和智能体（Agent）落地的深水区，开发者们正面临一个普遍的尴尬:模型在简单的代码补全上表现亮眼，但一旦放入真实的复杂代码仓库或多步骤自动化工作流中，往往“眼高手低”，逻辑断裂、幻觉频发。我们需要的不再是一个只会“纸上谈兵”的文本生成器，而是一个能真正理解多模态上下文、具备强悍执行力的“数字工程师”。",
+      "lead_excerpt": "在 AI 编程和智能体（Agent）落地的深水区，开发者们正面临一个普遍的尴尬:模型在简单的代码补全上表现亮眼，但一旦放入真实的复杂代码仓库或多步骤自动化工作流中，往往“眼高手低”，逻辑断裂、幻觉频发。我们需要的不再是一个只会“纸上谈...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32549",
+        "url": "https://www.aibase.com/zh/news/32549",
+        "title": "Anthropic CEO驳“让渡自由意志”指责：把治理权交给 AI 是坏主意，同行全在喊口号",
+        "date": "2026-11-26",
+        "lead": "高管们最近集体高喊“人类要保住控制权”，Anthropic CEO 阿莫代伊却拆了台：11 月 25 日他在 X 发长文，回击“Anthropic 主张让自由意志让渡给 AI”的指责，直言“荒谬”。",
+        "first_paragraph": "递归自我改进才是红线",
+        "description": "高管们最近集体高喊“人类要保住控制权”，Anthropic CEO 阿莫代伊却拆了台：11 月 25 日他在 X 发长文，回击“Anthropic 主张让自由意志让渡给 AI”的指责，直言“荒谬”。递归自我改进才是红线“我们绝不应该在效率或安全的祭坛上牺牲正当性与自决权，”他写道，“这条反对专制的论证，一字不差地适用于",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32549.html",
+          "addtime": "2026-11-26T15:19:36.1050434+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，高管们最近集体高喊“人类要保住控制权”，Anthropic CEO 阿莫代伊却拆了台：11 月 25 日他在 X 发长文，回击“Anthropic 主张让自由意志让渡给 AI”的指责，直言“荒谬”。",
+      "ai_summary": "2026-11-26，高管们最近集体高喊“人类要保住控制权”，Anthropic CEO 阿莫代伊却拆了台：11 月 25 日他在 X 发长文，回击“Anthropic 主张让自由意志让渡给 AI”的指责，直言“荒谬”。",
+      "lead_excerpt": "高管们最近集体高喊“人类要保住控制权”，Anthropic CEO 阿莫代伊却拆了台：11 月 25 日他在 X 发长文，回击“Anthropic 主张让自由意志让渡给 AI”的指责，直言“荒谬”。",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32548",
+        "url": "https://www.aibase.com/zh/news/32548",
+        "title": "谷歌 12 款模型测出一个盲区：AI 听你一面之词，会越聊越像你",
+        "date": "2026-11-26",
+        "lead": "向 AI 倾诉职场纠纷或情感矛盾时，它的认同未必是真相。11 月 26 日，Google Research 公布大语言模型社交推理能力研究，开源多智能体模拟评估框架和超 2 万条样本数据集——测试 12 款大模型后发现：AI 仅凭用户单方面描述判断他人真实意图时，准确性显著下降，甚至可能强化用户原本的偏见。",
+        "first_paragraph": "看不见现场，只能听转述",
+        "description": "向 AI 倾诉职场纠纷或情感矛盾时，它的认同未必是真相。11 月 26 日，Google Research 公布大语言模型社交推理能力研究，开源多智能体模拟评估框架和超 2 万条样本数据集——测试 12 款大模型后发现：AI 仅凭用户单方面描述判断他人真实意图时，准确性显著下降，甚至可能强化用户原本的偏见。看不见现场，",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32548.html",
+          "addtime": "2026-11-26T14:00:04.9167556+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，向 AI 倾诉职场纠纷或情感矛盾时，它的认同未必是真相。11 月 26 日，Google Research 公布大语言模型社交推理能力研究，开源多智能体模拟评估框架和超 2 万条样本数据集——测试 12 款大模型后发现：AI 仅凭用户单方面描述判断他人真实意图时，准确性显著下降，甚至可能强化用户原本的偏见。",
+      "ai_summary": "2026-11-26，向 AI 倾诉职场纠纷或情感矛盾时，它的认同未必是真相。11 月 26 日，Google Research 公布大语言模型社交推理能力研究，开源多智能体模拟评估框架和超 2 万条样本数据集——测试 12 款大模型后发现：AI 仅凭用户单方面描述判断他人真实意图时，准确性显著下降，甚至可能强化用户原本的偏见。",
+      "lead_excerpt": "向 AI 倾诉职场纠纷或情感矛盾时，它的认同未必是真相。11 月 26 日，Google Research 公布大语言模型社交推理能力研究，开源多智能体模拟评估框架和超 2 万条样本数据集——测试 12 款大模型后发现：AI 仅凭用户...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32546",
+        "url": "https://www.aibase.com/zh/news/32546",
+        "title": "腾讯 Hy4 Flash 登陆 Fireworks：专业活儿干得和 Claude 一样好，账单便宜两百倍",
+        "date": "2026-11-26",
+        "lead": "腾讯的开源模型 Hy4Flash，在国际云推理平台上找到了新据点。这款混合专家模型已在 Fireworks 无服务器平台正式上架——总参数量约2200亿，每个 token 只激活约120亿，上下文窗口达100万 token（上线初期为512K），文本和图像都能吃进。它的定位相当明确:为文档处理、研究、办公和智能体工作流这类专业场景而生，把“够用的智能”卖到最便宜。",
+        "first_paragraph": "Fireworks 给它做了一轮实打实的体检。在记录了成本的每一项专业智能指数（Specialized Intelligence Index）基准上，Hy4Flash 都站在得分-成本的帕累托前沿上——直白地说，在这些榜单里，没有任何一个模型能用更少的钱换到更高的分数。最能说明问题的例子是 Epiq 的 CorporateBench:这项测试考察模型在数千封公司内部邮件和会议记录中回答问题的能力，Hy4Flash 拿下75.9%，在14个模型里排第6，略胜 Claude Opus5.5的75.4%;而账单差距触目惊心——它每任务只要0.013美元，Opus5.5要2.80美元，便宜两百倍以上，它也因此成了整个榜单上成本最低的选手。",
+        "description": "腾讯的开源模型 Hy4Flash，在国际云推理平台上找到了新据点。这款混合专家模型已在 Fireworks 无服务器平台正式上架——总参数量约2200亿，每个 token 只激活约120亿，上下文窗口达100万 token（上线初期为512K），文本和图像都能吃进。它的定位相当明确:为文档处理、研究、办公和智能体工作流",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32546.html",
+          "addtime": "2026-11-26T11:28:41.0761665+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，腾讯的开源模型 Hy4Flash，在国际云推理平台上找到了新据点。这款混合专家模型已在 Fireworks 无服务器平台正式上架——总参数量约2200亿，每个 token 只激活约120亿，上下文窗口达100万 token（上线初期为512K），文本和图像都能吃进。它的定位相当明确:为文档处理、研究、办公和智能体工作流这类专业场景而生，把“够用的智能”...",
+      "ai_summary": "2026-11-26，腾讯的开源模型 Hy4Flash，在国际云推理平台上找到了新据点。这款混合专家模型已在 Fireworks 无服务器平台正式上架——总参数量约2200亿，每个 token 只激活约120亿，上下文窗口达100万 token（上线初期为512K），文本和图像都能吃进。它的定位相当明确:为文档处理、研究、办公和智能体工作流这类专业场景而生，把“够用的智能”...",
+      "lead_excerpt": "腾讯的开源模型 Hy4Flash，在国际云推理平台上找到了新据点。这款混合专家模型已在 Fireworks 无服务器平台正式上架——总参数量约2200亿，每个 token 只激活约120亿，上下文窗口达100万 token（上线初期为...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 55,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32545",
+        "url": "https://www.aibase.com/zh/news/32545",
+        "title": "Opus5.6疑似现身Claude接口，用户测试发现训练数据更新至2026年5月",
+        "date": "2026-11-26",
+        "lead": "据MindStudio报道，近期有用户在社交平台X上声称，通过正常的Claude接口获得了Anthropic尚未发布的新模型回复，相关模型被非正式称为Opus5.6和Sonnet5.6。不过，Anthropic尚未对此公开确认，模型是否真实存在仍有待核实。",
+        "first_paragraph": "目前，相关传闻主要依据两方面信号:一是部分演示显示，模型在3D场景生成和代码生成方面的表现优于Opus5.5与Sonnet5.5;二是用户通过知识截止时间测试，发现模型可能掌握了更新的训练数据。具体方法是在关闭联网搜索和工具调用后，询问模型训练截止日期之后发生的可验证事件。用户Cheddar Lua称，模型曾在对话中提及2026年5月的信息。",
+        "description": "据MindStudio报道，近期有用户在社交平台X上声称，通过正常的Claude接口获得了Anthropic尚未发布的新模型回复，相关模型被非正式称为Opus5.6和Sonnet5.6。不过，Anthropic尚未对此公开确认，模型是否真实存在仍有待核实。目前，相关传闻主要依据两方面信号:一是部分演示显示，模型在3D场",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32545.html",
+          "addtime": "2026-11-26T11:12:48.956939+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，据MindStudio报道，近期有用户在社交平台X上声称，通过正常的Claude接口获得了Anthropic尚未发布的新模型回复，相关模型被非正式称为Opus5.6和Sonnet5.6。不过，Anthropic尚未对此公开确认，模型是否真实存在仍有待核实。",
+      "ai_summary": "2026-11-26，据MindStudio报道，近期有用户在社交平台X上声称，通过正常的Claude接口获得了Anthropic尚未发布的新模型回复，相关模型被非正式称为Opus5.6和Sonnet5.6。不过，Anthropic尚未对此公开确认，模型是否真实存在仍有待核实。",
+      "lead_excerpt": "据MindStudio报道，近期有用户在社交平台X上声称，通过正常的Claude接口获得了Anthropic尚未发布的新模型回复，相关模型被非正式称为Opus5.6和Sonnet5.6。不过，Anthropic尚未对此公开确认，模型是...",
+      "reason": "未明确与 AI 相关；疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关",
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32540",
+        "url": "https://www.aibase.com/zh/news/32540",
+        "title": "英伟达开源 Nemotron-Labs-Image-30B-A3B 生图模型:300亿参数 MoE 架构，多项跑分超 GPT Image2",
+        "date": "2026-11-26",
+        "lead": "英伟达近日在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家（MoE）架构，总参数达300亿，使用时仅激活30亿参数，对本地硬件更为友好。",
+        "first_paragraph": "Nemotron-Labs-Image-30B-A3B 是一款自回归图像生成模型，也是英伟达新框架 Nemotron-Labs-VisualCreation 的核心光栅渲染引擎。该框架秉持\"像素即代码\"（Pixel as Code）理念，不仅能生成富有表现力的图片，还能产出可编辑的视觉成果，包括网页、幻灯片、文档、图表和科学插图等。",
+        "description": "英伟达近日在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家（MoE）架构，总参数达300亿，使用时仅激活30亿参数，对本地硬件更为友好。Nemotron-Labs-Image-30B-A3B 是一款自回归图像生成模型，也是英伟达新框架",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32540.html",
+          "addtime": "2026-11-26T10:28:54+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，英伟达近日在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家（MoE）架构，总参数达300亿，使用时仅激活30亿参数，对本地硬件更为友好。",
+      "ai_summary": "2026-11-26，英伟达近日在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家（MoE）架构，总参数达300亿，使用时仅激活30亿参数，对本地硬件更为友好。",
+      "lead_excerpt": "英伟达近日在 Hugging Face 平台悄然公开了 Nemotron-Labs-Image-30B-A3B 模型的权重。该模型采用混合专家（MoE）架构，总参数达300亿，使用时仅激活30亿参数，对本地硬件更为友好。",
+      "reason": "未明确与 AI 相关；疑似纯模型更新",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关",
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32538",
+        "url": "https://www.aibase.com/zh/news/32538",
+        "title": "Claude 和 ChatGPT 进军蛋白质结构预测，通用大模型挑战 AlphaFold 专业地位",
+        "date": "2026-11-26",
+        "lead": "AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊——Anthropic 最新版本的 Claude 表现不仅优于其他大模型，而且超过了针对蛋白质序列训练过的专门工具。他与哈佛医学院的 Leo Chen 分享的这一发现在计算生物学界引发了热议。",
+        "first_paragraph": "本周二，OpenAI 宣布其最新大模型成功设计出新蛋白质，在实验室合成和测试时，部分新蛋白质的行为和预期一样。该研究引发了生物 AI 未来的讨论，部分科学家预测 Claude 和 ChatGPT 之类的通用模型在蛋白质结构预测和设计等任务上可能会超越 AlphaFold 等专用工具。",
+        "description": "AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊——Anthropic 最新版本的 Claude 表现不仅优于其他大模型，而且超过了针对蛋白质序列",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32538.html",
+          "addtime": "2026-11-26T10:19:03+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊——Anthropic 最新版本的 Claude 表现不仅优于其他大模型，而且超过了针对蛋白质序列训练过的专门工具。他与哈佛医学院的...",
+      "ai_summary": "2026-11-26，AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊——Anthropic 最新版本的 Claude 表现不仅优于其他大模型，而且超过了针对蛋白质序列训练过的专门工具。他与哈佛医学院的...",
+      "lead_excerpt": "AI 生物科技公司 Phylo 研究员 Xinming Tu 本月初使用 OpenAI、Anthropic 和 Google 的大模型测试了它们预测鲜为人知细菌蛋白质序列的能力。他让分析程序运行了整晚，第二天对结果非常吃惊——Anth...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32537",
+        "url": "https://www.aibase.com/zh/news/32537",
+        "title": "Anthropic CEO 否认将人类自由意志让渡予 AI，并警示模型递归自我改进风险",
+        "date": "2026-11-26",
+        "lead": "11月25日，刚于11月19日完成 IPO 的人工智能巨头 Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）发布逾千字长文，公开否认了外界关于其主张“将人类自由意志拱手让给人工智能系统”的传闻，明确表示绝不能为了追求效率或安全而牺牲人类的合法性与自决权。",
+        "first_paragraph": "此次发声源于近期媒体的相关报道，该报道称部分顶尖 AI 高管正试图反驳 Anthropic 内部可能存在的“向 AI 让渡部分决策权”的倾向。结合此前 Anthropic 禁止用户“滥用”旗下聊天机器人 Claude 以及曾因 AI 意识议题与梵蒂冈产生分歧的举动，市场对其技术伦理立场一度产生疑虑。",
+        "description": "11月25日，刚于11月19日完成 IPO 的人工智能巨头 Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）发布逾千字长文，公开否认了外界关于其主张“将人类自由意志拱手让给人工智能系统”的传闻，明确表示绝不能为了追求效率或安全而牺牲人类的合法性与自决权。此次发声源于近期媒体的相关报道，该报道称部",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32537.html",
+          "addtime": "2026-11-26T09:55:52.8725179+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，11月25日，刚于11月19日完成 IPO 的人工智能巨头 Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）发布逾千字长文，公开否认了外界关于其主张“将人类自由意志拱手让给人工智能系统”的传闻，明确表示绝不能为了追求效率或安全而牺牲人类的合法性与自决权。",
+      "ai_summary": "2026-11-26，11月25日，刚于11月19日完成 IPO 的人工智能巨头 Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）发布逾千字长文，公开否认了外界关于其主张“将人类自由意志拱手让给人工智能系统”的传闻，明确表示绝不能为了追求效率或安全而牺牲人类的合法性与自决权。",
+      "lead_excerpt": "11月25日，刚于11月19日完成 IPO 的人工智能巨头 Anthropic 首席执行官达里奥·阿莫迪（Dario Amodei）发布逾千字长文，公开否认了外界关于其主张“将人类自由意志拱手让给人工智能系统”的传闻，明确表示绝不能为...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32536",
+        "url": "https://www.aibase.com/zh/news/32536",
+        "title": "SpaceX 下调 Blackwell 芯片租金最高 35%，Anthropic 退还的 H200 被低价转租",
+        "date": "2026-11-26",
+        "lead": "半导体研究机构 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化:SpaceX 下调了英伟达 Blackwell GPU 小规模集群的租金，同时 AI 大模型公司 Anthropic 决定不再续租 SpaceX 的一批 H200芯片。",
+        "first_paragraph": "SemiAnalysis 报告称，SpaceX 已将小规模 Blackwell 集群的租金从每块 GPU 每小时约15至15.5美元下调至10至12美元，降幅在20% 至35% 之间。调整后的小规模租金与其给 Anthropic、谷歌等大客户的大批量价格基本持平。",
+        "description": "半导体研究机构 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化:SpaceX 下调了英伟达 Blackwell GPU 小规模集群的租金，同时 AI 大模型公司 Anthropic 决定不再续租 SpaceX 的一批 H200芯片。SemiAnalysis 报告称，SpaceX 已将小规模 Blac",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-20_2026-11-26/32536.html",
+          "addtime": "2026-11-26T09:50:33+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-11-26，半导体研究机构 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化:SpaceX 下调了英伟达 Blackwell GPU 小规模集群的租金，同时 AI 大模型公司 Anthropic 决定不再续租 SpaceX 的一批 H200芯片。",
+      "ai_summary": "2026-11-26，半导体研究机构 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化:SpaceX 下调了英伟达 Blackwell GPU 小规模集群的租金，同时 AI 大模型公司 Anthropic 决定不再续租 SpaceX 的一批 H200芯片。",
+      "lead_excerpt": "半导体研究机构 SemiAnalysis 本周在发给机构客户的报告中披露了两项变化:SpaceX 下调了英伟达 Blackwell GPU 小规模集群的租金，同时 AI 大模型公司 Anthropic 决定不再续租 SpaceX 的一...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    }
+  ],
+  "raw_count": 20,
+  "notes": [
+    "更符合要求数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。",
+    "备选线索数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。"
+  ],
+  "config": {
+    "crawler": {
+      "source": "AIbase",
+      "list_url": "https://www.aibase.com/zh/news",
+      "max_items": 30
+    },
+    "output": {
+      "preferred_min": 4,
+      "preferred_max": 7,
+      "leads_min": 6,
+      "leads_max": 8
+    },
+    "policy": {
+      "summary_style": "摘要优先参考原新闻导语段或正文首段，少改写，必须按日期开头。",
+      "architecture": [
+        "crawler",
+        "extractor",
+        "editor",
+        "verifier",
+        "site"
+      ]
+    }
+  }
+}
