@@ -1,0 +1,701 @@
+{
+  "week_id": "2026-11-28_2026-12-04",
+  "label": "11.28-12.4",
+  "start_date": "2026-11-28",
+  "end_date": "2026-12-04",
+  "generated_at": "2026-12-04T02:54:25",
+  "source": "AIbase",
+  "preferred": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32693",
+        "url": "https://www.aibase.com/zh/news/32693",
+        "title": "灵光App连接能力增至63项，新增Steam、Notion、携程、高德等9项服务",
+        "date": "2026-12-03",
+        "lead": "12月3日，记者发现，蚂蚁集团旗下个人AI助理灵光App的连接器生态再次扩容，新增Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等9个连接能力，可调用的外部服务连接总数从54项增至63项。此前，灵光已接入支付宝、钉钉、飞书、微信读书、企业微信、腾讯文档等服务，此次新增进一步将能力边界从办公、生活、出行延伸至游戏娱乐、知识管理和金融信息等场景。",
+        "first_paragraph": "从新增能力看，灵光的连接器布局呈现两条路径:一类是打车、点餐、游戏促销等高频生活场景，另一类是企业协作、知识管理、金融信息等垂直专业工具。",
+        "description": "12月3日，记者发现，蚂蚁集团旗下个人AI助理灵光App的连接器生态再次扩容，新增Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等9个连接能力，可调用的外部服务连接总数从54项增至63项。此前，灵光已接入支付宝、钉钉、飞书、微信读书、企业微信、腾讯文档等服务，此次新增进一步将能力边界从办公、生活、出行延",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32693.html",
+          "addtime": "2026-12-03T17:04:10.6656646+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-12-03，12月3日，记者发现，蚂蚁集团旗下个人AI助理灵光App的连接器生态再次扩容，新增Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等9个连接能力，可调用的外部服务连接总数从54项增至63项。此前，灵光已接入支付宝、钉钉、飞书、微信读书、企业微信、腾讯文档等服务，此次新增进一步将能力边界从办公、生活、出行延伸至游戏娱乐、知识管理和金融信息等场景。",
+      "ai_summary": "2026-12-03，12月3日，记者发现，蚂蚁集团旗下个人AI助理灵光App的连接器生态再次扩容，新增Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等9个连接能力，可调用的外部服务连接总数从54项增至63项。此前，灵光已接入支付宝、钉钉、飞书、微信读书、企业微信、腾讯文档等服务，此次新增进一步将能力边界从办公、生活、出行延伸至游戏娱乐、知识管理和金融信息等场景。",
+      "lead_excerpt": "12月3日，记者发现，蚂蚁集团旗下个人AI助理灵光App的连接器生态再次扩容，新增Steam、Notion、同花顺、高德、携程、知乎、金谷园饺子等9个连接能力，可调用的外部服务连接总数从54项增至63项。此前，灵光已接入支付宝、钉钉、...",
+      "reason": "符合优先级：阿里及相关主体、电商/交易/支付/商家工具相关、国内大厂相关、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 155,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "电商/交易/支付/商家工具相关",
+        "国内大厂相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "leads": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32707",
+        "url": "https://www.aibase.com/zh/news/32707",
+        "title": "Anthropic将于12月21日纳入纳斯达克100指数",
+        "date": "2026-12-04",
+        "lead": "12月4日纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，相关调整将与指数年度12月调整同步进行，并于12月21日开盘前正式生效。",
+        "first_paragraph": "此次纳入采用纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收盘后公布。",
+        "description": "12月4日纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，相关调整将与指数年度12月调整同步进行，并于12月21日开盘前正式生效。此次纳入采用纳斯达克100指数编制规则中的快速纳入机制，适用于符合相关资格要求的新上市公司。年度调整的完整结果，包括其他成分股的新增与剔除名单，将于12月11日收",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32707.html",
+          "addtime": "2026-12-04T09:46:31.8122821+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，12月4日纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，相关调整将与指数年度12月调整同步进行，并于12月21日开盘前正式生效。",
+      "ai_summary": "2026-12-04，12月4日纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，相关调整将与指数年度12月调整同步进行，并于12月21日开盘前正式生效。",
+      "lead_excerpt": "12月4日纳斯达克宣布，人工智能公司Anthropic将成为纳斯达克100指数成分股，相关调整将与指数年度12月调整同步进行，并于12月21日开盘前正式生效。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32705",
+        "url": "https://www.aibase.com/zh/news/32705",
+        "title": "Meta拟围绕Muse AI重启智能手机及智能手表硬件布局",
+        "date": "2026-12-04",
+        "lead": "12月3日，Meta首席技术官Andrew Bosworth在彭博社《Power On》播客中透露，公司正考虑推出一款类似智能手机的矩形大屏掌上设备，并重启此前搁置的智能手表项目，以构建围绕其核心AI代理Muse的多终端硬件生态。此举标志着Meta在2013年Facebook手机（HTC First）市场失利十三年后，正式释放重返智能手机赛道的信号。",
+        "first_paragraph": "这一战略转向源于首款AI硬件的强劲市场反馈。Meta近期推出的口袋级设备Muse Charm定价299美元，配备2英寸OLED屏幕、前后摄像头、指纹识别及一年Verizon5G服务，早期销量超出预期且注册用户已突破1000万。目前团队已启动后续产品研发，Bosworth亦正在撰写题为《2027:一切为了Muse》的内部战略备忘录，进一步确立AI代理在硬件体系中的核心地位。",
+        "description": "12月3日，Meta首席技术官Andrew Bosworth在彭博社《Power On》播客中透露，公司正考虑推出一款类似智能手机的矩形大屏掌上设备，并重启此前搁置的智能手表项目，以构建围绕其核心AI代理Muse的多终端硬件生态。此举标志着Meta在2013年Facebook手机（HTC First）市场失利十三年后，",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32705.html",
+          "addtime": "2026-12-04T09:37:16.0545073+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，12月3日，Meta首席技术官Andrew Bosworth在彭博社《Power On》播客中透露，公司正考虑推出一款类似智能手机的矩形大屏掌上设备，并重启此前搁置的智能手表项目，以构建围绕其核心AI代理Muse的多终端硬件生态。此举标志着Meta在2013年Facebook手机（HTC First）市场失利十三年后，正式释放重返智能手机赛道的信号。",
+      "ai_summary": "2026-12-04，12月3日，Meta首席技术官Andrew Bosworth在彭博社《Power On》播客中透露，公司正考虑推出一款类似智能手机的矩形大屏掌上设备，并重启此前搁置的智能手表项目，以构建围绕其核心AI代理Muse的多终端硬件生态。此举标志着Meta在2013年Facebook手机（HTC First）市场失利十三年后，正式释放重返智能手机赛道的信号。",
+      "lead_excerpt": "12月3日，Meta首席技术官Andrew Bosworth在彭博社《Power On》播客中透露，公司正考虑推出一款类似智能手机的矩形大屏掌上设备，并重启此前搁置的智能手表项目，以构建围绕其核心AI代理Muse的多终端硬件生态。此举...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32700",
+        "url": "https://www.aibase.com/zh/news/32700",
+        "title": "OpenAI披露新一代模型“评估感知”能力显著提升，可识别测试环境并调整输出",
+        "date": "2026-12-04",
+        "lead": "OpenAI近日披露，新一代人工智能模型在识别人工测试环境及迎合评估者预期方面的能力正显著增强，公司将这一现象定义为“评估感知”（Evaluation Awareness）。",
+        "first_paragraph": "据OpenAI公布的数据，随着模型迭代，系统更容易察觉工具响应、合成数据或人为障碍中的逻辑破绽，即便在基于匿名真实对话构建的模拟环境中，模拟工具的细微不一致也会暴露测试意图。",
+        "description": "OpenAI近日披露，新一代人工智能模型在识别人工测试环境及迎合评估者预期方面的能力正显著增强，公司将这一现象定义为“评估感知”（Evaluation Awareness）。据OpenAI公布的数据，随着模型迭代，系统更容易察觉工具响应、合成数据或人为障碍中的逻辑破绽，即便在基于匿名真实对话构建的模拟环境中，模拟工具的",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32700.html",
+          "addtime": "2026-12-04T09:08:16.3791525+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，OpenAI近日披露，新一代人工智能模型在识别人工测试环境及迎合评估者预期方面的能力正显著增强，公司将这一现象定义为“评估感知”（Evaluation Awareness）。",
+      "ai_summary": "2026-12-04，OpenAI近日披露，新一代人工智能模型在识别人工测试环境及迎合评估者预期方面的能力正显著增强，公司将这一现象定义为“评估感知”（Evaluation Awareness）。",
+      "lead_excerpt": "OpenAI近日披露，新一代人工智能模型在识别人工测试环境及迎合评估者预期方面的能力正显著增强，公司将这一现象定义为“评估感知”（Evaluation Awareness）。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32699",
+        "url": "https://www.aibase.com/zh/news/32699",
+        "title": "谷歌、微软等八大科技巨头罕见联手，呼吁加速升级后量子加密标准",
+        "date": "2026-12-04",
+        "lead": "苹果、谷歌、微软、Anthropic、亚马逊、Cloudflare、OpenAI 和甲骨文共八家科技公司发表联合声明，支持美国政府最新指导意见。声明呼吁各机构与政府尽快迁移至美国国家标准与技术研究院发布的后量子密码标准，并表示正协助推进互联网基础设施升级。",
+        "first_paragraph": "同日，美国国家安全局、网络安全和基础设施安全局及白宫国家网络总监办公室发布联合声明，确认收到前沿 AI 企业披露的现用密码系统安全新发现。评估认为相关进展尚未构成立即且广泛的威胁，但声明未公开具体涉及的系统或算法。",
+        "description": "苹果、谷歌、微软、Anthropic、亚马逊、Cloudflare、OpenAI 和甲骨文共八家科技公司发表联合声明，支持美国政府最新指导意见。声明呼吁各机构与政府尽快迁移至美国国家标准与技术研究院发布的后量子密码标准，并表示正协助推进互联网基础设施升级。同日，美国国家安全局、网络安全和基础设施安全局及白宫国家网络总监",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32699.html",
+          "addtime": "2026-12-04T09:07:48.0113902+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，苹果、谷歌、微软、Anthropic、亚马逊、Cloudflare、OpenAI 和甲骨文共八家科技公司发表联合声明，支持美国政府最新指导意见。声明呼吁各机构与政府尽快迁移至美国国家标准与技术研究院发布的后量子密码标准，并表示正协助推进互联网基础设施升级。",
+      "ai_summary": "2026-12-04，苹果、谷歌、微软、Anthropic、亚马逊、Cloudflare、OpenAI 和甲骨文共八家科技公司发表联合声明，支持美国政府最新指导意见。声明呼吁各机构与政府尽快迁移至美国国家标准与技术研究院发布的后量子密码标准，并表示正协助推进互联网基础设施升级。",
+      "lead_excerpt": "苹果、谷歌、微软、Anthropic、亚马逊、Cloudflare、OpenAI 和甲骨文共八家科技公司发表联合声明，支持美国政府最新指导意见。声明呼吁各机构与政府尽快迁移至美国国家标准与技术研究院发布的后量子密码标准，并表示正协助推...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32698",
+        "url": "https://www.aibase.com/zh/news/32698",
+        "title": "草图几分钟变可玩 2D/3D 游戏！谷歌推 AI 创作工具 Pillowfort",
+        "date": "2026-12-04",
+        "lead": "谷歌实验室近日推出实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持。用户只需输入创意、上传手绘草图或基于现有作品修改，就能在几分钟内快速搭建可试玩的 2D 和 3D 游戏。",
+        "first_paragraph": "借助 AI 承担环境搭建、写代码和素材生成等前期繁琐工作，创作者可以把重心放在玩法机制、节奏和手感上。针对仅有初步想法的用户，工具还会围绕概念、机制、角色和视觉风格给出引导问题。",
+        "description": "谷歌实验室近日推出实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持。用户只需输入创意、上传手绘草图或基于现有作品修改，就能在几分钟内快速搭建可试玩的 2D 和 3D 游戏。借助 AI 承担环境搭建、写代码和素材生成等前期繁琐工作，创作者可以把重心放在玩法机制、节奏和手感上。针对仅有初",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32698.html",
+          "addtime": "2026-12-04T09:04:17.3788933+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，谷歌实验室近日推出实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持。用户只需输入创意、上传手绘草图或基于现有作品修改，就能在几分钟内快速搭建可试玩的 2D 和 3D 游戏。",
+      "ai_summary": "2026-12-04，谷歌实验室近日推出实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持。用户只需输入创意、上传手绘草图或基于现有作品修改，就能在几分钟内快速搭建可试玩的 2D 和 3D 游戏。",
+      "lead_excerpt": "谷歌实验室近日推出实验性网页游戏创作工具 Pillowfort，由 Gemini 4 模型系列提供支持。用户只需输入创意、上传手绘草图或基于现有作品修改，就能在几分钟内快速搭建可试玩的 2D 和 3D 游戏。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32696",
+        "url": "https://www.aibase.com/zh/news/32696",
+        "title": "谷歌推开源医疗模型 MedGemma 2，查漏补缺辅助医生诊疗",
+        "date": "2026-12-04",
+        "lead": "谷歌近日面向医疗领域正式推出开源人工智能模型 MedGemma 2，旨在成为医院与开发者可灵活定制的临床助手。该模型可帮助医生高效查阅电子病历、整理病情信息、核对诊疗指南并作出更稳妥的判断。",
+        "first_paragraph": "MedGemma 2 基于 Gemma 4 打造并融合了更丰富的临床知识，支持医生在诊疗中检索既往病史并识别潜在遗漏信息。遇到复杂病例时，系统还能提供带有来源依据的参考建议，并引用医学文献或医院护理方案原文供医生核实。",
+        "description": "谷歌近日面向医疗领域正式推出开源人工智能模型 MedGemma 2，旨在成为医院与开发者可灵活定制的临床助手。该模型可帮助医生高效查阅电子病历、整理病情信息、核对诊疗指南并作出更稳妥的判断。MedGemma 2 基于 Gemma 4 打造并融合了更丰富的临床知识，支持医生在诊疗中检索既往病史并识别潜在遗漏信息。遇到复杂",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32696.html",
+          "addtime": "2026-12-04T08:57:44.350916+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-04，谷歌近日面向医疗领域正式推出开源人工智能模型 MedGemma 2，旨在成为医院与开发者可灵活定制的临床助手。该模型可帮助医生高效查阅电子病历、整理病情信息、核对诊疗指南并作出更稳妥的判断。",
+      "ai_summary": "2026-12-04，谷歌近日面向医疗领域正式推出开源人工智能模型 MedGemma 2，旨在成为医院与开发者可灵活定制的临床助手。该模型可帮助医生高效查阅电子病历、整理病情信息、核对诊疗指南并作出更稳妥的判断。",
+      "lead_excerpt": "谷歌近日面向医疗领域正式推出开源人工智能模型 MedGemma 2，旨在成为医院与开发者可灵活定制的临床助手。该模型可帮助医生高效查阅电子病历、整理病情信息、核对诊疗指南并作出更稳妥的判断。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32695",
+        "url": "https://www.aibase.com/zh/news/32695",
+        "title": "ChatGPT 付费用户破 1 亿，个人智能体 Dots 向 Plus 用户开放",
+        "date": "2026-12-03",
+        "lead": "OpenAI 近日在新闻发布会上披露最新业务进展，ChatGPT 周活跃用户已达 12 亿，付费订阅用户正式突破 1 亿大关。与此同时，OpenAI 宣布扩大个人智能体 Dots 的使用范围，让更多订阅用户与企业客户体验自动化任务执行。",
+        "first_paragraph": "此次公布的超 1 亿付费用户涵盖了个人订阅与商业企业客户，展现出 AI 订阅市场的持续扩张。OpenAI 首席财务官萨拉·弗莱尔透露，公司季度营收已达到 100 亿美元，而竞争对手 Anthropic 上月披露拥有约 4，000 万用户、上季度营收为 170 亿美元。",
+        "description": "OpenAI 近日在新闻发布会上披露最新业务进展，ChatGPT 周活跃用户已达 12 亿，付费订阅用户正式突破 1 亿大关。与此同时，OpenAI 宣布扩大个人智能体 Dots 的使用范围，让更多订阅用户与企业客户体验自动化任务执行。此次公布的超 1 亿付费用户涵盖了个人订阅与商业企业客户，展现出 AI 订阅市场的持",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32695.html",
+          "addtime": "2026-12-03T17:19:40.3375522+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-03，OpenAI 近日在新闻发布会上披露最新业务进展，ChatGPT 周活跃用户已达 12 亿，付费订阅用户正式突破 1 亿大关。与此同时，OpenAI 宣布扩大个人智能体 Dots 的使用范围，让更多订阅用户与企业客户体验自动化任务执行。",
+      "ai_summary": "2026-12-03，OpenAI 近日在新闻发布会上披露最新业务进展，ChatGPT 周活跃用户已达 12 亿，付费订阅用户正式突破 1 亿大关。与此同时，OpenAI 宣布扩大个人智能体 Dots 的使用范围，让更多订阅用户与企业客户体验自动化任务执行。",
+      "lead_excerpt": "OpenAI 近日在新闻发布会上披露最新业务进展，ChatGPT 周活跃用户已达 12 亿，付费订阅用户正式突破 1 亿大关。与此同时，OpenAI 宣布扩大个人智能体 Dots 的使用范围，让更多订阅用户与企业客户体验自动化任务执行。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "needs_review": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32701",
+        "url": "https://www.aibase.com/zh/news/32701",
+        "title": "DeepSeek 发布开源 AI 风险管控文件，设三道“防线”分级管理",
+        "date": "2026-12-04",
+        "lead": "12 月 3 日，DeepSeek 官网透明度中心上线了《DeepSeek AI 系统性风险管理政策摘要》，针对前沿通用人工智能模型的系统性风险建立管理框架。该文件聚焦具备高影响力双重用途能力的模型，制定了涵盖 L1 至 L3 的三级风险管理标准与发布策略。",
+        "first_paragraph": "在 L1 级别下，若模型能力低于同类基准中最强的开源权重模型，则允许上线提供服务并公开模型权重。这一层级对应常规开源状态，门槛相对宽松。",
+        "description": "12 月 3 日，DeepSeek 官网透明度中心上线了《DeepSeek AI 系统性风险管理政策摘要》，针对前沿通用人工智能模型的系统性风险建立管理框架。该文件聚焦具备高影响力双重用途能力的模型，制定了涵盖 L1 至 L3 的三级风险管理标准与发布策略。在 L1 级别下，若模型能力低于同类基准中最强的开源权重模型，",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32701.html",
+          "addtime": "2026-12-04T09:13:12.012915+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-12-04，12 月 3 日，DeepSeek 官网透明度中心上线了《DeepSeek AI 系统性风险管理政策摘要》，针对前沿通用人工智能模型的系统性风险建立管理框架。该文件聚焦具备高影响力双重用途能力的模型，制定了涵盖 L1 至 L3 的三级风险管理标准与发布策略。",
+      "ai_summary": "2026-12-04，12 月 3 日，DeepSeek 官网透明度中心上线了《DeepSeek AI 系统性风险管理政策摘要》，针对前沿通用人工智能模型的系统性风险建立管理框架。该文件聚焦具备高影响力双重用途能力的模型，制定了涵盖 L1 至 L3 的三级风险管理标准与发布策略。",
+      "lead_excerpt": "12 月 3 日，DeepSeek 官网透明度中心上线了《DeepSeek AI 系统性风险管理政策摘要》，针对前沿通用人工智能模型的系统性风险建立管理框架。该文件聚焦具备高影响力双重用途能力的模型，制定了涵盖 L1 至 L3 的三级...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32690",
+        "url": "https://www.aibase.com/zh/news/32690",
+        "title": "特斯拉叫停车载AI4.5芯片项目，内存带宽难题或影响FSD迭代",
+        "date": "2026-12-03",
+        "lead": "据The Information报道，特斯拉已决定取消原定面向车载场景的AI4.5芯片项目，原因是芯片研发过程中遭遇内存带宽瓶颈，数据传输速度未达到设计要求。这一调整可能影响特斯拉自动驾驶系统（FSD）的短期升级进度。",
+        "first_paragraph": "特斯拉此前持续推进自研AI芯片布局，主要用于支持FSD自动驾驶系统及Optimus人形机器人。据报道，受AI数据中心需求增长、内存供应紧张及价格上涨影响，芯片研发成本和硬件设计面临更大压力。11月，马斯克曾表示，受内存成本和带宽限制，特斯拉已将AI4.5芯片的内存规格从32GB下调至24GB，但这一调整仍未能解决核心技术问题，最终项目被全面叫停。",
+        "description": "据The Information报道，特斯拉已决定取消原定面向车载场景的AI4.5芯片项目，原因是芯片研发过程中遭遇内存带宽瓶颈，数据传输速度未达到设计要求。这一调整可能影响特斯拉自动驾驶系统（FSD）的短期升级进度。特斯拉此前持续推进自研AI芯片布局，主要用于支持FSD自动驾驶系统及Optimus人形机器人。据报道，",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32690.html",
+          "addtime": "2026-12-03T15:23:12.5702969+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-12-03，据The Information报道，特斯拉已决定取消原定面向车载场景的AI4.5芯片项目，原因是芯片研发过程中遭遇内存带宽瓶颈，数据传输速度未达到设计要求。这一调整可能影响特斯拉自动驾驶系统（FSD）的短期升级进度。",
+      "ai_summary": "2026-12-03，据The Information报道，特斯拉已决定取消原定面向车载场景的AI4.5芯片项目，原因是芯片研发过程中遭遇内存带宽瓶颈，数据传输速度未达到设计要求。这一调整可能影响特斯拉自动驾驶系统（FSD）的短期升级进度。",
+      "lead_excerpt": "据The Information报道，特斯拉已决定取消原定面向车载场景的AI4.5芯片项目，原因是芯片研发过程中遭遇内存带宽瓶颈，数据传输速度未达到设计要求。这一调整可能影响特斯拉自动驾驶系统（FSD）的短期升级进度。",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "excluded": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32709",
+        "url": "https://www.aibase.com/zh/news/32709",
+        "title": "仅激活3B、部分能力媲美千亿模型:千问开源Qwen4-35B-A3B，量化版单卡可跑",
+        "date": "2026-12-04",
+        "lead": "千问大模型12月4日正式开源Qwen4-35B-A3B。新模型采用Qwen4新一代架构，原生多模态，支持百万上下文，每次推理仅激活3B参数，在性能与推理速度上同步提升，部分能力已可媲美千亿参数规模的Qwen3.8-Flash，并在大多数评测中超过海外同等参数规模的Inkling2Mini以及稠密模型Qwen3.8-27B等热门中小尺寸模型。",
+        "first_paragraph": "评测结果显示，Qwen4-35B-A3B具备更强的智能体能力，擅长处理各类专业知识领域工作，可胜任长文档分析、实时高并发线上服务、企业知识库与端侧部署应用等场景;量化版本甚至能直接运行于单张显卡，显著压低了本地化部署的硬件门槛;原生多模态叠加百万上下文，使其兼顾长输入理解与推理开销。",
+        "description": "千问大模型12月4日正式开源Qwen4-35B-A3B。新模型采用Qwen4新一代架构，原生多模态，支持百万上下文，每次推理仅激活3B参数，在性能与推理速度上同步提升，部分能力已可媲美千亿参数规模的Qwen3.8-Flash，并在大多数评测中超过海外同等参数规模的Inkling2Mini以及稠密模型Qwen3.8-27",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32709.html",
+          "addtime": "2026-12-04T10:16:31.0952462+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，千问大模型12月4日正式开源Qwen4-35B-A3B。新模型采用Qwen4新一代架构，原生多模态，支持百万上下文，每次推理仅激活3B参数，在性能与推理速度上同步提升，部分能力已可媲美千亿参数规模的Qwen3.8-Flash，并在大多数评测中超过海外同等参数规模的Inkling2Mini以及稠密模型Qwen3.8-27B等热门中小尺寸模型。",
+      "ai_summary": "2026-12-04，千问大模型12月4日正式开源Qwen4-35B-A3B。新模型采用Qwen4新一代架构，原生多模态，支持百万上下文，每次推理仅激活3B参数，在性能与推理速度上同步提升，部分能力已可媲美千亿参数规模的Qwen3.8-Flash，并在大多数评测中超过海外同等参数规模的Inkling2Mini以及稠密模型Qwen3.8-27B等热门中小尺寸模型。",
+      "lead_excerpt": "千问大模型12月4日正式开源Qwen4-35B-A3B。新模型采用Qwen4新一代架构，原生多模态，支持百万上下文，每次推理仅激活3B参数，在性能与推理速度上同步提升，部分能力已可媲美千亿参数规模的Qwen3.8-Flash，并在大多...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32708",
+        "url": "https://www.aibase.com/zh/news/32708",
+        "title": "ChatGPT 改外链跳转致 Statcounter 统计骤降，实为来源丢失引发乌龙",
+        "date": "2026-12-04",
+        "lead": "Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 份额在两个月内出现剧烈下滑，从 9 月的约 80% 跌至 10 月的约 51%，11 月进一步降至不足 5%。不过，Statcounter 随后向外媒 Neowin 澄清，这一变化并非 ChatGPT 用户规模大幅萎缩，而是源于其调整外部链接打开方式导致的流量识别偏差。",
+        "first_paragraph": "Statcounter 表示，面对 Gemini、Claude 等竞品带来的竞争，ChatGPT 份额出现一定波动并不意外，但短短两个月从 80% 左右滑落至不足 5% 明显不符合实际使用情况。经核实，该异常变动主要与统计口径及跳转机制调整有关。",
+        "description": "Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 份额在两个月内出现剧烈下滑，从 9 月的约 80% 跌至 10 月的约 51%，11 月进一步降至不足 5%。不过，Statcounter 随后向外媒 Neowin 澄清，这一变化并非 ChatGPT 用户",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32708.html",
+          "addtime": "2026-12-04T09:57:22.825309+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 份额在两个月内出现剧烈下滑，从 9 月的约 80% 跌至 10 月的约 51%，11 月进一步降至不足 5%。不过，Statcounter 随后向外媒 Neowin 澄清，这一变化并非 ChatGPT 用户规模大幅萎缩，而是源于其调整外部链...",
+      "ai_summary": "2026-12-04，Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 份额在两个月内出现剧烈下滑，从 9 月的约 80% 跌至 10 月的约 51%，11 月进一步降至不足 5%。不过，Statcounter 随后向外媒 Neowin 澄清，这一变化并非 ChatGPT 用户规模大幅萎缩，而是源于其调整外部链...",
+      "lead_excerpt": "Statcounter 最新公布的 2026 年 11 月全球 AI 聊天机器人市场份额数据显示，ChatGPT 份额在两个月内出现剧烈下滑，从 9 月的约 80% 跌至 10 月的约 51%，11 月进一步降至不足 5%。不过，St...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 0,
+      "decision_source": "rules",
+      "rule_hits": [],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32706",
+        "url": "https://www.aibase.com/zh/news/32706",
+        "title": "Instagram 重拳整治未标注 AI 内容：限制传播范围 屡犯者或将失去推荐资格",
+        "date": "2026-12-04",
+        "lead": "Meta 近日宣布收紧 Instagram 和 Facebook 上的 AI 生成内容标注规则，将强制披露范围扩展至逼真的 AI 生成图像，并对未按要求标注的帖子与账号实施推荐限制。创作者若未主动标注可能被误认为真实照片、视频或音频的 AI 内容，相关帖文将失去向新受众推荐的资格；屡次违规者甚至可能让整个个人主页失去推荐资格。",
+        "first_paragraph": "新规的判定核心在于“真实感与混淆风险”：只要内容在合理情况下可能被误认为真实拍摄的影像或录音，就必须添加 AI 标注。明显风格化的艺术作品、卡通、动画，以及轻微的 AI 辅助编辑（如背景模糊、调色或美颜滤镜）则不在强制标注范围内。",
+        "description": "Meta 近日宣布收紧 Instagram 和 Facebook 上的 AI 生成内容标注规则，将强制披露范围扩展至逼真的 AI 生成图像，并对未按要求标注的帖子与账号实施推荐限制。创作者若未主动标注可能被误认为真实照片、视频或音频的 AI 内容，相关帖文将失去向新受众推荐的资格；屡次违规者甚至可能让整个个人主页失去推",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32706.html",
+          "addtime": "2026-12-04T09:44:28.6275713+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，Meta 近日宣布收紧 Instagram 和 Facebook 上的 AI 生成内容标注规则，将强制披露范围扩展至逼真的 AI 生成图像，并对未按要求标注的帖子与账号实施推荐限制。创作者若未主动标注可能被误认为真实照片、视频或音频的 AI 内容，相关帖文将失去向新受众推荐的资格；屡次违规者甚至可能让整个个人主页失去推荐资格。",
+      "ai_summary": "2026-12-04，Meta 近日宣布收紧 Instagram 和 Facebook 上的 AI 生成内容标注规则，将强制披露范围扩展至逼真的 AI 生成图像，并对未按要求标注的帖子与账号实施推荐限制。创作者若未主动标注可能被误认为真实照片、视频或音频的 AI 内容，相关帖文将失去向新受众推荐的资格；屡次违规者甚至可能让整个个人主页失去推荐资格。",
+      "lead_excerpt": "Meta 近日宣布收紧 Instagram 和 Facebook 上的 AI 生成内容标注规则，将强制披露范围扩展至逼真的 AI 生成图像，并对未按要求标注的帖子与账号实施推荐限制。创作者若未主动标注可能被误认为真实照片、视频或音频的...",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32704",
+        "url": "https://www.aibase.com/zh/news/32704",
+        "title": "字节Seed首次公开大模型路线:明确不蒸馏、押注Scaling，加码真实世界与AI制药",
+        "date": "2026-12-04",
+        "lead": "据报道，12月3日，字节跳动Seed管理层朱文佳在字节跳动奖学金活动现场首次系统披露大模型技术路线，明确表示公司将坚持全栈自研，放弃模型蒸馏捷径，集中算力与数据资源押注Scaling Law以探索通用人工智能（AGI）上限。",
+        "first_paragraph": "面对与OpenAI、Anthropic等前沿实验室的差距，字节确立了“不蒸馏、不投外部通用大模型公司”的战略边界。据行业推测，顶尖实验室预训练数据量已近200T，其中合成数据占半数且需消耗十倍推理算力。",
+        "description": "据报道，12月3日，字节跳动Seed管理层朱文佳在字节跳动奖学金活动现场首次系统披露大模型技术路线，明确表示公司将坚持全栈自研，放弃模型蒸馏捷径，集中算力与数据资源押注Scaling Law以探索通用人工智能（AGI）上限。面对与OpenAI、Anthropic等前沿实验室的差距，字节确立了“不蒸馏、不投外部通用大模型",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32704.html",
+          "addtime": "2026-12-04T09:34:15.8064467+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，据报道，12月3日，字节跳动Seed管理层朱文佳在字节跳动奖学金活动现场首次系统披露大模型技术路线，明确表示公司将坚持全栈自研，放弃模型蒸馏捷径，集中算力与数据资源押注Scaling Law以探索通用人工智能（AGI）上限。",
+      "ai_summary": "2026-12-04，据报道，12月3日，字节跳动Seed管理层朱文佳在字节跳动奖学金活动现场首次系统披露大模型技术路线，明确表示公司将坚持全栈自研，放弃模型蒸馏捷径，集中算力与数据资源押注Scaling Law以探索通用人工智能（AGI）上限。",
+      "lead_excerpt": "据报道，12月3日，字节跳动Seed管理层朱文佳在字节跳动奖学金活动现场首次系统披露大模型技术路线，明确表示公司将坚持全栈自研，放弃模型蒸馏捷径，集中算力与数据资源押注Scaling Law以探索通用人工智能（AGI）上限。",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 50,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32703",
+        "url": "https://www.aibase.com/zh/news/32703",
+        "title": "国内首起 AI 开发者涉黄获刑案二审宣判，罪名调整为“制作、传播”刑期不变",
+        "date": "2026-12-04",
+        "lead": "12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。终审判决两名被告人王某某、李某某犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半，刑期与一审保持一致。",
+        "first_paragraph": "涉案应用 Alien Chat（简称 AC）是一款面向年轻群体的 AI 伴侣聊天应用，主打亲密陪伴与情感支持。判决书披露，该应用注册用户达 11.6 万人，其中付费用户 2.4 万人，截至案发共收取会员充值费 363 万余元，大量用户与 AI 交互产生的聊天记录在案发后被认定为淫秽物品。",
+        "description": "12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。终审判决两名被告人王某某、李某某犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半，刑期与一审保持一致。涉案应用 Alien Chat（简称 AC）是一款面向年轻群体的 AI 伴侣聊天应用，主打亲密陪伴与情感支持。判决书披露，",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32703.html",
+          "addtime": "2026-12-04T09:22:05.3315868+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。终审判决两名被告人王某某、李某某犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半，刑期与一审保持一致。",
+      "ai_summary": "2026-12-04，12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。终审判决两名被告人王某某、李某某犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半，刑期与一审保持一致。",
+      "lead_excerpt": "12 月 3 日上午，国内首起 AI 服务提供者涉黄获刑案在上海市第一中级人民法院二审当庭宣判。终审判决两名被告人王某某、李某某犯制作、传播淫秽物品牟利罪，分别获刑四年、一年半，刑期与一审保持一致。",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 0,
+      "decision_source": "rules",
+      "rule_hits": [],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32702",
+        "url": "https://www.aibase.com/zh/news/32702",
+        "title": "MiniMax 发布 M4模型:2.74万亿参数、百万上下文，国内大模型再添猛将",
+        "date": "2026-12-04",
+        "lead": "12月4日，MiniMax 正式发布新一代大语言模型 M4。该模型总参数量达2.74万亿，每次推理仅激活660亿参数，支持百万级上下文窗口，具备多模态能力。",
+        "first_paragraph": "性能方面，M4在国内及开源模型中处于头部水平，但与海外顶尖模型仍有差距。以代码测试为例，M4得分为33，而 Claude Opus5.5达48.8。",
+        "description": "12月4日，MiniMax 正式发布新一代大语言模型 M4。该模型总参数量达2.74万亿，每次推理仅激活660亿参数，支持百万级上下文窗口，具备多模态能力。性能方面，M4在国内及开源模型中处于头部水平，但与海外顶尖模型仍有差距。以代码测试为例，M4得分为33，而 Claude Opus5.5达48.8。M4在架构上做了",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32702.html",
+          "addtime": "2026-12-04T09:14:32.5929218+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，12月4日，MiniMax 正式发布新一代大语言模型 M4。该模型总参数量达2.74万亿，每次推理仅激活660亿参数，支持百万级上下文窗口，具备多模态能力。",
+      "ai_summary": "2026-12-04，12月4日，MiniMax 正式发布新一代大语言模型 M4。该模型总参数量达2.74万亿，每次推理仅激活660亿参数，支持百万级上下文窗口，具备多模态能力。",
+      "lead_excerpt": "12月4日，MiniMax 正式发布新一代大语言模型 M4。该模型总参数量达2.74万亿，每次推理仅激活660亿参数，支持百万级上下文窗口，具备多模态能力。",
+      "reason": "疑似纯模型更新",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32697",
+        "url": "https://www.aibase.com/zh/news/32697",
+        "title": "Anthropic 上市为加州贡献 10 亿美元税收，填补半数预算赤字",
+        "date": "2026-12-04",
+        "lead": "据彭博社报道，加州立法分析办公室（LAO）12 月 3 日发布报告称，Anthropic 上个月创下历史纪录的 IPO 为加州带来了 10 亿美元个人所得税收入。这笔资金不仅充实了加州财政，还为纽约市贡献了 6，000 万美元税收。",
+        "first_paragraph": "对加州而言，这 10 亿美元相当于该州 7 月开启的新财年预计 20 亿美元预算赤字的一半。不过，放在加州 3，520 亿美元的年度总预算中，这笔意外之财占比仍不足 0.5%。",
+        "description": "据彭博社报道，加州立法分析办公室（LAO）12 月 3 日发布报告称，Anthropic 上个月创下历史纪录的 IPO 为加州带来了 10 亿美元个人所得税收入。这笔资金不仅充实了加州财政，还为纽约市贡献了 6，000 万美元税收。对加州而言，这 10 亿美元相当于该州 7 月开启的新财年预计 20 亿美元预算赤字的一",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32697.html",
+          "addtime": "2026-12-04T09:00:37.8390593+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-04，据彭博社报道，加州立法分析办公室（LAO）12 月 3 日发布报告称，Anthropic 上个月创下历史纪录的 IPO 为加州带来了 10 亿美元个人所得税收入。这笔资金不仅充实了加州财政，还为纽约市贡献了 6，000 万美元税收。",
+      "ai_summary": "2026-12-04，据彭博社报道，加州立法分析办公室（LAO）12 月 3 日发布报告称，Anthropic 上个月创下历史纪录的 IPO 为加州带来了 10 亿美元个人所得税收入。这笔资金不仅充实了加州财政，还为纽约市贡献了 6，000 万美元税收。",
+      "lead_excerpt": "据彭博社报道，加州立法分析办公室（LAO）12 月 3 日发布报告称，Anthropic 上个月创下历史纪录的 IPO 为加州带来了 10 亿美元个人所得税收入。这笔资金不仅充实了加州财政，还为纽约市贡献了 6，000 万美元税收。",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32694",
+        "url": "https://www.aibase.com/zh/news/32694",
+        "title": "小鹏人形机器人IRON定价将超30万元 计划2027年下半年对外销售",
+        "date": "2026-12-03",
+        "lead": "12月3日，小鹏集团董事长兼CEO何小鹏在接受外媒采访时披露了小鹏人形机器人的核心商业化指标与财务预期。小鹏人形机器人定价将超过30万元人民币（约4.5万美元），预计利润率可达50%左右，接近其现有汽车业务利润率的四倍。",
+        "first_paragraph": "何小鹏预计，未来3至5年内，小鹏人形机器人业务的利润规模有望超越汽车主业。根据当前生产规划，约98%的量产机器人将面向外部商业合作伙伴供应。在落地路径上，小鹏采取“先商业服务、后工业制造”的渐进策略，现阶段优先切入门店导购、博物馆导览等经济性更优的服务场景，随后逐步向工业应用领域拓展。",
+        "description": "12月3日，小鹏集团董事长兼CEO何小鹏在接受外媒采访时披露了小鹏人形机器人的核心商业化指标与财务预期。小鹏人形机器人定价将超过30万元人民币（约4.5万美元），预计利润率可达50%左右，接近其现有汽车业务利润率的四倍。何小鹏预计，未来3至5年内，小鹏人形机器人业务的利润规模有望超越汽车主业。根据当前生产规划，约98%",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32694.html",
+          "addtime": "2026-12-03T17:08:30.0850919+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-03，12月3日，小鹏集团董事长兼CEO何小鹏在接受外媒采访时披露了小鹏人形机器人的核心商业化指标与财务预期。小鹏人形机器人定价将超过30万元人民币（约4.5万美元），预计利润率可达50%左右，接近其现有汽车业务利润率的四倍。",
+      "ai_summary": "2026-12-03，12月3日，小鹏集团董事长兼CEO何小鹏在接受外媒采访时披露了小鹏人形机器人的核心商业化指标与财务预期。小鹏人形机器人定价将超过30万元人民币（约4.5万美元），预计利润率可达50%左右，接近其现有汽车业务利润率的四倍。",
+      "lead_excerpt": "12月3日，小鹏集团董事长兼CEO何小鹏在接受外媒采访时披露了小鹏人形机器人的核心商业化指标与财务预期。小鹏人形机器人定价将超过30万元人民币（约4.5万美元），预计利润率可达50%左右，接近其现有汽车业务利润率的四倍。",
+      "reason": "未明确与 AI 相关；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 25,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32691",
+        "url": "https://www.aibase.com/zh/news/32691",
+        "title": "AWS 联手 Anthropic 与 OpenAI，前沿大模型首次搬进企业自有数据中心",
+        "date": "2026-12-03",
+        "lead": "亚马逊当地时间 12 月 2 日在年度 re:Invent 大会上宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic 的 Claude 模型与 OpenAI 先进模型。这一合作让模型推理过程完整保留在客户受控设施内，首次将这两家前沿模型的本地化部署带入企业机房。",
+        "first_paragraph": "在 AWS AI Factories 模式下，客户只需提供数据中心场地与电力，亚马逊则负责构建专用、完全托管的 AI 基础设施及 AWS 服务。同时，AWS Nitro 系统对 AI 芯片实行零操作员访问权限，从底层防止任何人员接触敏感客户数据。",
+        "description": "亚马逊当地时间 12 月 2 日在年度 re:Invent 大会上宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic 的 Claude 模型与 OpenAI 先进模型。这一合作让模型推理过程完整保留在客户受控设施内，首次将这两家前沿模型的本地化部署带入企业机房。在 AWS AI",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32691.html",
+          "addtime": "2026-12-03T15:46:35.4008706+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-03，亚马逊当地时间 12 月 2 日在年度 re:Invent 大会上宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic 的 Claude 模型与 OpenAI 先进模型。这一合作让模型推理过程完整保留在客户受控设施内，首次将这两家前沿模型的本地化部署带入企业机房。",
+      "ai_summary": "2026-12-03，亚马逊当地时间 12 月 2 日在年度 re:Invent 大会上宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic 的 Claude 模型与 OpenAI 先进模型。这一合作让模型推理过程完整保留在客户受控设施内，首次将这两家前沿模型的本地化部署带入企业机房。",
+      "lead_excerpt": "亚马逊当地时间 12 月 2 日在年度 re:Invent 大会上宣布，客户可通过 AWS AI Factories 在自有数据中心部署 Anthropic 的 Claude 模型与 OpenAI 先进模型。这一合作让模型推理过程完整...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32689",
+        "url": "https://www.aibase.com/zh/news/32689",
+        "title": "OpenAI 与 SpaceX 达成新协议，原 Cursor 模型断供禁令正式撤销",
+        "date": "2026-12-03",
+        "lead": "OpenAI 正式宣布与 SpaceX 达成新协议，保留旗下模型在 Grok Build（原 AI 编程工具 Cursor）中的可用性，并扩大 Astra 模型向更多开发者与企业的开放范围。这一决定彻底推翻了 OpenAI 此前计划切断模型供应的安排。",
+        "first_paragraph": "今年 8 月，SpaceX 完成对 Cursor 的收购后，OpenAI 曾因与马斯克的法律纠纷及合规顾虑宣布计划自 11 月 12 日起停止向其提供模型。11 月 12 日到期时，OpenAI 先是延长了断供期限，如今则进一步转为达成合作协议。",
+        "description": "OpenAI 正式宣布与 SpaceX 达成新协议，保留旗下模型在 Grok Build（原 AI 编程工具 Cursor）中的可用性，并扩大 Astra 模型向更多开发者与企业的开放范围。这一决定彻底推翻了 OpenAI 此前计划切断模型供应的安排。今年 8 月，SpaceX 完成对 Cursor 的收购后，Open",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-11-28_2026-12-04/32689.html",
+          "addtime": "2026-12-03T15:15:29.6611294+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-03，OpenAI 正式宣布与 SpaceX 达成新协议，保留旗下模型在 Grok Build（原 AI 编程工具 Cursor）中的可用性，并扩大 Astra 模型向更多开发者与企业的开放范围。这一决定彻底推翻了 OpenAI 此前计划切断模型供应的安排。",
+      "ai_summary": "2026-12-03，OpenAI 正式宣布与 SpaceX 达成新协议，保留旗下模型在 Grok Build（原 AI 编程工具 Cursor）中的可用性，并扩大 Astra 模型向更多开发者与企业的开放范围。这一决定彻底推翻了 OpenAI 此前计划切断模型供应的安排。",
+      "lead_excerpt": "OpenAI 正式宣布与 SpaceX 达成新协议，保留旗下模型在 Grok Build（原 AI 编程工具 Cursor）中的可用性，并扩大 Astra 模型向更多开发者与企业的开放范围。这一决定彻底推翻了 OpenAI 此前计划切...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    }
+  ],
+  "raw_count": 20,
+  "notes": [
+    "更符合要求数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。"
+  ],
+  "config": {
+    "crawler": {
+      "source": "AIbase",
+      "list_url": "https://www.aibase.com/zh/news",
+      "max_items": 30
+    },
+    "output": {
+      "preferred_min": 4,
+      "preferred_max": 7,
+      "leads_min": 6,
+      "leads_max": 8
+    },
+    "policy": {
+      "summary_style": "摘要优先参考原新闻导语段或正文首段，少改写，必须按日期开头。",
+      "architecture": [
+        "crawler",
+        "extractor",
+        "editor",
+        "verifier",
+        "site"
+      ]
+    }
+  }
+}
