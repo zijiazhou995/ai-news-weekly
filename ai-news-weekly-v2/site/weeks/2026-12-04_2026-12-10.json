@@ -1,0 +1,626 @@
+{
+  "week_id": "2026-12-04_2026-12-10",
+  "label": "12.4-12.10",
+  "start_date": "2026-12-04",
+  "end_date": "2026-12-10",
+  "generated_at": "2026-12-10T16:26:22",
+  "source": "AIbase",
+  "preferred": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32815",
+        "url": "https://www.aibase.com/zh/news/32815",
+        "title": "千问与阿里健康达成战略合作，将率先接入药品、医疗器械等自营供应链",
+        "date": "2026-12-10",
+        "lead": "12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械。",
+        "first_paragraph": "目前，每月有超过4000万用户在千问咨询健康问题。今年以来，千问已陆续接入人卫医学专业知识库等五大权威医学知识库，并上线「健康档案」，支持记录病史、过敏史及接入智能设备健康数据，形成用户专属的健康记忆，提供个性化的健康分析。",
+        "description": "12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械。目前，每月有超过4000万用户在千问咨询健康问题。今年以来，千问已陆续接入人卫医学专业知",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32815.html",
+          "addtime": "2026-12-10T10:19:09.404103+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-12-10，12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械。",
+      "ai_summary": "2026-12-10，12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械。",
+      "lead_excerpt": "12月10日，千问宣布与阿里健康达成战略合作，在医药供给、AI健康管家、健康设备生态等方面加深协同。据介绍，阿里健康自营供应链及履约能力将率先接入千问，支持药械选购服务，让用户在对话中即可选购阿里健康大药房的药品、保健品和医疗器械。",
+      "reason": "符合优先级：阿里及相关主体、产品/功能/工具/平台动作",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "leads": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32828",
+        "url": "https://www.aibase.com/zh/news/32828",
+        "title": "OpenAI 测试 AI 智能体 Dots 外呼功能，主动表明 AI 身份应对客服等待",
+        "date": "2026-12-10",
+        "lead": "据彭博社报道，OpenAI 正在小范围测试一项新功能，允许其 AI 智能体 Dots 代表用户拨打外呼电话，进一步拓展个人助理的自动化边界。负责在 ChatGPT 旗舰产品中开发 Dots 的 OpenAI 员工萨米尔·艾哈迈德周三在 X 上确认了该测试，并表示用户的 Dot 在通话过程中始终会表明自己是 AI 助手。",
+        "first_paragraph": "竞品同台较量与实用场景",
+        "description": "据彭博社报道，OpenAI 正在小范围测试一项新功能，允许其 AI 智能体 Dots 代表用户拨打外呼电话，进一步拓展个人助理的自动化边界。负责在 ChatGPT 旗舰产品中开发 Dots 的 OpenAI 员工萨米尔·艾哈迈德周三在 X 上确认了该测试，并表示用户的 Dot 在通话过程中始终会表明自己是 AI 助手。",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32828.html",
+          "addtime": "2026-12-10T15:51:49.7899969+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，据彭博社报道，OpenAI 正在小范围测试一项新功能，允许其 AI 智能体 Dots 代表用户拨打外呼电话，进一步拓展个人助理的自动化边界。负责在 ChatGPT 旗舰产品中开发 Dots 的 OpenAI 员工萨米尔·艾哈迈德周三在 X 上确认了该测试，并表示用户的 Dot 在通话过程中始终会表明自己是 AI 助手。",
+      "ai_summary": "2026-12-10，据彭博社报道，OpenAI 正在小范围测试一项新功能，允许其 AI 智能体 Dots 代表用户拨打外呼电话，进一步拓展个人助理的自动化边界。负责在 ChatGPT 旗舰产品中开发 Dots 的 OpenAI 员工萨米尔·艾哈迈德周三在 X 上确认了该测试，并表示用户的 Dot 在通话过程中始终会表明自己是 AI 助手。",
+      "lead_excerpt": "据彭博社报道，OpenAI 正在小范围测试一项新功能，允许其 AI 智能体 Dots 代表用户拨打外呼电话，进一步拓展个人助理的自动化边界。负责在 ChatGPT 旗舰产品中开发 Dots 的 OpenAI 员工萨米尔·艾哈迈德周三在...",
+      "reason": "可作为备选线索：电商/交易/支付/商家工具相关、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 60,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32823",
+        "url": "https://www.aibase.com/zh/news/32823",
+        "title": "重拳打击AI换脸带货，抖音公开2026年反仿冒侵权治理成绩单",
+        "date": "2026-12-10",
+        "lead": "12月10日，抖音官方账号“抖音黑板报”发布《抖音关于AI仿冒侵权公众人物的治理公告》，披露了平台在深度合成技术滥用领域的最新治理进展。数据显示，2026年以来，抖音全年累计处置各类AI侵权违规短视频与图集超过277万条，并受理第三方相关举报12.5万条，有效遏制了利用AI技术伪造名人形象进行违规带货营销的蔓延趋势。",
+        "first_paragraph": "随着生成式AI与深度合成技术门槛的降低，部分黑灰产团伙开始利用AI换脸、融脸技术冒用公众人物肖像，甚至虚构亲属关系与虚假人设进行商业引流与恶搞创作。针对这一新型合规风险，抖音在2026年升级了平台风控与识别技术，结合公众人物反馈与授权核实机制，构建了涵盖主动排查、样本回扫及多场景联动的自动化治理体系。通过建立“线索发现—样本回查—分批处置—账号处罚”的闭环管理流程，平台实现了对高风险AI仿冒内容的定期监测与批次化清理。",
+        "description": "12月10日，抖音官方账号“抖音黑板报”发布《抖音关于AI仿冒侵权公众人物的治理公告》，披露了平台在深度合成技术滥用领域的最新治理进展。数据显示，2026年以来，抖音全年累计处置各类AI侵权违规短视频与图集超过277万条，并受理第三方相关举报12.5万条，有效遏制了利用AI技术伪造名人形象进行违规带货营销的蔓延趋势。随",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32823.html",
+          "addtime": "2026-12-10T14:34:50+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，12月10日，抖音官方账号“抖音黑板报”发布《抖音关于AI仿冒侵权公众人物的治理公告》，披露了平台在深度合成技术滥用领域的最新治理进展。数据显示，2026年以来，抖音全年累计处置各类AI侵权违规短视频与图集超过277万条，并受理第三方相关举报12.5万条，有效遏制了利用AI技术伪造名人形象进行违规带货营销的蔓延趋势。",
+      "ai_summary": "2026-12-10，12月10日，抖音官方账号“抖音黑板报”发布《抖音关于AI仿冒侵权公众人物的治理公告》，披露了平台在深度合成技术滥用领域的最新治理进展。数据显示，2026年以来，抖音全年累计处置各类AI侵权违规短视频与图集超过277万条，并受理第三方相关举报12.5万条，有效遏制了利用AI技术伪造名人形象进行违规带货营销的蔓延趋势。",
+      "lead_excerpt": "12月10日，抖音官方账号“抖音黑板报”发布《抖音关于AI仿冒侵权公众人物的治理公告》，披露了平台在深度合成技术滥用领域的最新治理进展。数据显示，2026年以来，抖音全年累计处置各类AI侵权违规短视频与图集超过277万条，并受理第三方...",
+      "reason": "可作为备选线索：电商/交易/支付/商家工具相关、产品/功能/工具/平台动作",
+      "priority_score": 45,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32827",
+        "url": "https://www.aibase.com/zh/news/32827",
+        "title": "谷歌 AI Ultra 开放 OpenClaw 等接入试点，四款模型可用且不占原额度",
+        "date": "2026-12-10",
+        "lead": "谷歌于当地时间 12 月 9 日宣布，为 Google AI Ultra 订阅用户开放官方试点渠道，允许在指定的第三方智能体框架中直接调用 Gemini 4 系列等模型。该试点持续至 2027 年 1 月 9 日，仅限个人账户 Ultra 订阅者及付费家庭计划管理者参与，家庭共享成员、Pro 或 Plus 订阅者及企业教育等账户暂不纳入。",
+        "first_paragraph": "合规接入七款工具与四款模型",
+        "description": "谷歌于当地时间 12 月 9 日宣布，为 Google AI Ultra 订阅用户开放官方试点渠道，允许在指定的第三方智能体框架中直接调用 Gemini 4 系列等模型。该试点持续至 2027 年 1 月 9 日，仅限个人账户 Ultra 订阅者及付费家庭计划管理者参与，家庭共享成员、Pro 或 Plus 订阅者及企业",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32827.html",
+          "addtime": "2026-12-10T15:27:13+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，谷歌于当地时间 12 月 9 日宣布，为 Google AI Ultra 订阅用户开放官方试点渠道，允许在指定的第三方智能体框架中直接调用 Gemini 4 系列等模型。该试点持续至 2027 年 1 月 9 日，仅限个人账户 Ultra 订阅者及付费家庭计划管理者参与，家庭共享成员、Pro 或 Plus 订阅者及企业教育等账户暂不纳入。",
+      "ai_summary": "2026-12-10，谷歌于当地时间 12 月 9 日宣布，为 Google AI Ultra 订阅用户开放官方试点渠道，允许在指定的第三方智能体框架中直接调用 Gemini 4 系列等模型。该试点持续至 2027 年 1 月 9 日，仅限个人账户 Ultra 订阅者及付费家庭计划管理者参与，家庭共享成员、Pro 或 Plus 订阅者及企业教育等账户暂不纳入。",
+      "lead_excerpt": "谷歌于当地时间 12 月 9 日宣布，为 Google AI Ultra 订阅用户开放官方试点渠道，允许在指定的第三方智能体框架中直接调用 Gemini 4 系列等模型。该试点持续至 2027 年 1 月 9 日，仅限个人账户 Ult...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32825",
+        "url": "https://www.aibase.com/zh/news/32825",
+        "title": "Anthropic 联手 OpenAI 推 WAG 标准，为 AI 智能体配“专属工作证”",
+        "date": "2026-12-10",
+        "lead": "Anthropic 于 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等机构共同制定“工作负载授权授予”（WAG）标准。该基于 OAuth 的开放标准已提交互联网工程任务组并进入草案阶段，旨在为 AI 智能体签发短期专属凭证，实现身份可追溯与权限可控。",
+        "first_paragraph": "告别共享密钥隐患",
+        "description": "Anthropic 于 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等机构共同制定“工作负载授权授予”（WAG）标准。该基于 OAuth 的开放标准已提交互联网工程任务组并进入草案阶段，旨在为 AI 智能体签发短期专属凭证，实现身份可追溯与权限可控。告别共享密钥隐患此前授权机制多默认背后是真人操作，企业",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32825.html",
+          "addtime": "2026-12-10T14:58:01.8464032+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，Anthropic 于 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等机构共同制定“工作负载授权授予”（WAG）标准。该基于 OAuth 的开放标准已提交互联网工程任务组并进入草案阶段，旨在为 AI 智能体签发短期专属凭证，实现身份可追溯与权限可控。",
+      "ai_summary": "2026-12-10，Anthropic 于 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等机构共同制定“工作负载授权授予”（WAG）标准。该基于 OAuth 的开放标准已提交互联网工程任务组并进入草案阶段，旨在为 AI 智能体签发短期专属凭证，实现身份可追溯与权限可控。",
+      "lead_excerpt": "Anthropic 于 12 月 9 日发布博文，宣布联合 OpenAI、Okta 等机构共同制定“工作负载授权授予”（WAG）标准。该基于 OAuth 的开放标准已提交互联网工程任务组并进入草案阶段，旨在为 AI 智能体签发短期专属...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32819",
+        "url": "https://www.aibase.com/zh/news/32819",
+        "title": "Anthropic 推 Explore 页面：一键二创现成 AI 工具，告别重复造轮子",
+        "date": "2026-12-10",
+        "lead": "Anthropic 于 12 月 10 日宣布上线 Explore 测试页面，用户可浏览他人借助 Claude 打造的 AI 工具并在其基础上二次创作，快速生成贴合自身需求的版本。该功能主打“Make your own”体验，看到合适作品后点击按钮即可创建私有副本，再交由 Claude 按需调整，省去从零开发的重复劳动。",
+        "first_paragraph": "企业专属入口与公开作品库",
+        "description": "Anthropic 于 12 月 10 日宣布上线 Explore 测试页面，用户可浏览他人借助 Claude 打造的 AI 工具并在其基础上二次创作，快速生成贴合自身需求的版本。该功能主打“Make your own”体验，看到合适作品后点击按钮即可创建私有副本，再交由 Claude 按需调整，省去从零开发的重复劳动",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32819.html",
+          "addtime": "2026-12-10T10:47:27.203929+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，Anthropic 于 12 月 10 日宣布上线 Explore 测试页面，用户可浏览他人借助 Claude 打造的 AI 工具并在其基础上二次创作，快速生成贴合自身需求的版本。该功能主打“Make your own”体验，看到合适作品后点击按钮即可创建私有副本，再交由 Claude 按需调整，省去从零开发的重复劳动。",
+      "ai_summary": "2026-12-10，Anthropic 于 12 月 10 日宣布上线 Explore 测试页面，用户可浏览他人借助 Claude 打造的 AI 工具并在其基础上二次创作，快速生成贴合自身需求的版本。该功能主打“Make your own”体验，看到合适作品后点击按钮即可创建私有副本，再交由 Claude 按需调整，省去从零开发的重复劳动。",
+      "lead_excerpt": "Anthropic 于 12 月 10 日宣布上线 Explore 测试页面，用户可浏览他人借助 Claude 打造的 AI 工具并在其基础上二次创作，快速生成贴合自身需求的版本。该功能主打“Make your own”体验，看到合适...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32817",
+        "url": "https://www.aibase.com/zh/news/32817",
+        "title": "谷歌推出企业版 Gemini 智能体：接入多款大模型，云端持续干活",
+        "date": "2026-12-10",
+        "lead": "谷歌于当地时间 12 月 9 日正式向全球企业推出 Gemini 智能体，除自家 Gemini 模型外，还可调用 OpenAI 与 Anthropic 的 Claude 模型。该智能体 10 月首次公布，嵌入 Workspace 并连接 Microsoft 365、Salesforce 和 Slack 等工具，员工合上电脑后也能在云端继续处理多步骤任务。",
+        "first_paragraph": "智能体自动选模与 minis 协作",
+        "description": "谷歌于当地时间 12 月 9 日正式向全球企业推出 Gemini 智能体，除自家 Gemini 模型外，还可调用 OpenAI 与 Anthropic 的 Claude 模型。该智能体 10 月首次公布，嵌入 Workspace 并连接 Microsoft 365、Salesforce 和 Slack 等工具，员工合上",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32817.html",
+          "addtime": "2026-12-10T10:34:31.1855047+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，谷歌于当地时间 12 月 9 日正式向全球企业推出 Gemini 智能体，除自家 Gemini 模型外，还可调用 OpenAI 与 Anthropic 的 Claude 模型。该智能体 10 月首次公布，嵌入 Workspace 并连接 Microsoft 365、Salesforce 和 Slack 等工具，员工合上电脑后也能在云端继续处理多步骤任务。",
+      "ai_summary": "2026-12-10，谷歌于当地时间 12 月 9 日正式向全球企业推出 Gemini 智能体，除自家 Gemini 模型外，还可调用 OpenAI 与 Anthropic 的 Claude 模型。该智能体 10 月首次公布，嵌入 Workspace 并连接 Microsoft 365、Salesforce 和 Slack 等工具，员工合上电脑后也能在云端继续处理多步骤任务。",
+      "lead_excerpt": "谷歌于当地时间 12 月 9 日正式向全球企业推出 Gemini 智能体，除自家 Gemini 模型外，还可调用 OpenAI 与 Anthropic 的 Claude 模型。该智能体 10 月首次公布，嵌入 Workspace 并连...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32816",
+        "url": "https://www.aibase.com/zh/news/32816",
+        "title": "Google 推出 Gemini Minis：彩色“小助手”将进入 Workspace",
+        "date": "2026-12-10",
+        "lead": "Google 于本周三宣布对其面向企业的 Gemini 产品进行重大升级，并推出名为“Minis”的全新 AI 子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在 Google Workspace 内的各类应用中与用户协作，帮助其完成日常任务。用户只需通过简单的提示词，即可将工作委派给这些 Minis。",
+        "first_paragraph": "Google 表示，个人版 Minis 将作为用户 Gemini 智能体的专属延伸运行。它们会使用用户现有的账户凭证，仅访问用户授权的系统和数据，并且只与该用户互动。这种设计使用户能够将复杂项目拆分为多个并行工作流，并把长期性任务分配给连接的各类工具。",
+        "description": "Google 于本周三宣布对其面向企业的 Gemini 产品进行重大升级，并推出名为“Minis”的全新 AI 子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在 Google Workspace 内的各类应用中与用户协作，帮助其完成日常任务。用户只需通过简单的提示词，即可将工作委派给这些 Minis。Googl",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32816.html",
+          "addtime": "2026-12-10T10:23:53.6929205+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，Google 于本周三宣布对其面向企业的 Gemini 产品进行重大升级，并推出名为“Minis”的全新 AI 子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在 Google Workspace 内的各类应用中与用户协作，帮助其完成日常任务。用户只需通过简单的提示词，即可将工作委派给这些 Minis。",
+      "ai_summary": "2026-12-10，Google 于本周三宣布对其面向企业的 Gemini 产品进行重大升级，并推出名为“Minis”的全新 AI 子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在 Google Workspace 内的各类应用中与用户协作，帮助其完成日常任务。用户只需通过简单的提示词，即可将工作委派给这些 Minis。",
+      "lead_excerpt": "Google 于本周三宣布对其面向企业的 Gemini 产品进行重大升级，并推出名为“Minis”的全新 AI 子智能体。这些助手采用彩色、类似小圆块的可爱形象，能够在 Google Workspace 内的各类应用中与用户协作，帮助...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32813",
+        "url": "https://www.aibase.com/zh/news/32813",
+        "title": "Google 量子 AI 估算：未来量子计算机约 21 秒可还原比特币私钥",
+        "date": "2026-12-10",
+        "lead": "Google 量子人工智能（Google Quantum AI）于 2026 年 12 月 8 日发布预印本论文，估算未来超导量子计算机最快约 21 秒即可还原保护比特币的secp256k1椭圆曲线私钥。该研究由 Tanuj Khattar、Adam Zalcman、Martin Ekerå、Ryan Babbush 和 Craig Gidney 撰写，经 TFTC 报道后引发关注。",
+        "first_paragraph": "并行算力拉高“即花攻击”胜算",
+        "description": "Google 量子人工智能（Google Quantum AI）于 2026 年 12 月 8 日发布预印本论文，估算未来超导量子计算机最快约 21 秒即可还原保护比特币的secp256k1椭圆曲线私钥。该研究由 Tanuj Khattar、Adam Zalcman、Martin Ekerå、Ryan Babbush",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32813.html",
+          "addtime": "2026-12-10T09:35:29.8107094+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-10，Google 量子人工智能（Google Quantum AI）于 2026 年 12 月 8 日发布预印本论文，估算未来超导量子计算机最快约 21 秒即可还原保护比特币的secp256k1椭圆曲线私钥。该研究由 Tanuj Khattar、Adam Zalcman、Martin Ekerå、Ryan Babbush 和 Craig Gidney 撰写...",
+      "ai_summary": "2026-12-10，Google 量子人工智能（Google Quantum AI）于 2026 年 12 月 8 日发布预印本论文，估算未来超导量子计算机最快约 21 秒即可还原保护比特币的secp256k1椭圆曲线私钥。该研究由 Tanuj Khattar、Adam Zalcman、Martin Ekerå、Ryan Babbush 和 Craig Gidney 撰写...",
+      "lead_excerpt": "Google 量子人工智能（Google Quantum AI）于 2026 年 12 月 8 日发布预印本论文，估算未来超导量子计算机最快约 21 秒即可还原保护比特币的secp256k1椭圆曲线私钥。该研究由 Tanuj Khat...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "needs_review": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32832",
+        "url": "https://www.aibase.com/zh/news/32832",
+        "title": "Nothing发布199美元AI可穿戴耳机Ear，支持会议记录与MCP协议接入",
+        "date": "2026-12-10",
+        "lead": "12月9日，成立逾五年的伦敦硬件公司Nothing宣布首次进军AI可穿戴设备领域，正式推出定价199美元的AI笔记耳机Ear （note）。此举标志着这家累计融资超4.5亿美元、估值达13亿美元且历史总销售额突破20亿美元的硬件厂商，在智能手机市场承压背景下向AI上下文采集生态延伸。",
+        "first_paragraph": "在产品与技术层面，Ear （note）采用“音频+AI笔记”混合形态，在延续原有音质与降噪能力的同时，免去用户额外携带和充电的负担。配合面向iPhone、Mac及Android的Essential应用，该设备可生成会议记录、转录文本、摘要及行动项。值得关注的是，Nothing同步推出了模型上下文协议(MCP)服务器，支持用户将线下对话数据无缝传输至各类AI智能体，并与AI笔记应用Granola达成数据互通合作。",
+        "description": "12月9日，成立逾五年的伦敦硬件公司Nothing宣布首次进军AI可穿戴设备领域，正式推出定价199美元的AI笔记耳机Ear （note）。此举标志着这家累计融资超4.5亿美元、估值达13亿美元且历史总销售额突破20亿美元的硬件厂商，在智能手机市场承压背景下向AI上下文采集生态延伸。在产品与技术层面，Ear （note",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32832.html",
+          "addtime": "2026-12-10T16:46:35.2028649+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-12-10，12月9日，成立逾五年的伦敦硬件公司Nothing宣布首次进军AI可穿戴设备领域，正式推出定价199美元的AI笔记耳机Ear （note）。此举标志着这家累计融资超4.5亿美元、估值达13亿美元且历史总销售额突破20亿美元的硬件厂商，在智能手机市场承压背景下向AI上下文采集生态延伸。",
+      "ai_summary": "2026-12-10，12月9日，成立逾五年的伦敦硬件公司Nothing宣布首次进军AI可穿戴设备领域，正式推出定价199美元的AI笔记耳机Ear （note）。此举标志着这家累计融资超4.5亿美元、估值达13亿美元且历史总销售额突破20亿美元的硬件厂商，在智能手机市场承压背景下向AI上下文采集生态延伸。",
+      "lead_excerpt": "12月9日，成立逾五年的伦敦硬件公司Nothing宣布首次进军AI可穿戴设备领域，正式推出定价199美元的AI笔记耳机Ear （note）。此举标志着这家累计融资超4.5亿美元、估值达13亿美元且历史总销售额突破20亿美元的硬件厂商，...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32826",
+        "url": "https://www.aibase.com/zh/news/32826",
+        "title": "抖音一年清理超 277 万条 AI 侵权内容，重拳整治名人仿冒与虚假带货",
+        "date": "2026-12-10",
+        "lead": "抖音黑板报 12 月 9 日发布专项治理公告，披露 2026 年以来平台持续加码打击 AI 仿冒侵权行为，全年累计处置各类 AI 侵权违规短视频与图集超 277 万条。平台针对利用深度合成技术伪造名人形象、虚构亲属或互动关系、编造虚假人设带货等乱象，构建了主动排查、样本回扫与多场景联动的治理体系。",
+        "first_paragraph": "举报与巡检双管齐下",
+        "description": "抖音黑板报 12 月 9 日发布专项治理公告，披露 2026 年以来平台持续加码打击 AI 仿冒侵权行为，全年累计处置各类 AI 侵权违规短视频与图集超 277 万条。平台针对利用深度合成技术伪造名人形象、虚构亲属或互动关系、编造虚假人设带货等乱象，构建了主动排查、样本回扫与多场景联动的治理体系。举报与巡检双管齐下除畅",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32826.html",
+          "addtime": "2026-12-10T15:11:58.598003+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-12-10，抖音黑板报 12 月 9 日发布专项治理公告，披露 2026 年以来平台持续加码打击 AI 仿冒侵权行为，全年累计处置各类 AI 侵权违规短视频与图集超 277 万条。平台针对利用深度合成技术伪造名人形象、虚构亲属或互动关系、编造虚假人设带货等乱象，构建了主动排查、样本回扫与多场景联动的治理体系。",
+      "ai_summary": "2026-12-10，抖音黑板报 12 月 9 日发布专项治理公告，披露 2026 年以来平台持续加码打击 AI 仿冒侵权行为，全年累计处置各类 AI 侵权违规短视频与图集超 277 万条。平台针对利用深度合成技术伪造名人形象、虚构亲属或互动关系、编造虚假人设带货等乱象，构建了主动排查、样本回扫与多场景联动的治理体系。",
+      "lead_excerpt": "抖音黑板报 12 月 9 日发布专项治理公告，披露 2026 年以来平台持续加码打击 AI 仿冒侵权行为，全年累计处置各类 AI 侵权违规短视频与图集超 277 万条。平台针对利用深度合成技术伪造名人形象、虚构亲属或互动关系、编造虚假...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32818",
+        "url": "https://www.aibase.com/zh/news/32818",
+        "title": "无需上传云端:WhatsApp引入端侧小型AI模型，专治聊天截图“空间焦虑”",
+        "date": "2026-12-10",
+        "lead": "据科技媒体Neowin及WABetaInfo于2026年12月9日披露，WhatsApp正在Android测试版（版本号2.26.49.1）中开发一项基于端侧人工智能的存储管理新功能，旨在帮助用户自动识别并批量清理聊天过程中积累的冗余屏幕截图，从而高效释放手机存储空间。",
+        "first_paragraph": "该功能的核心技术亮点在于其轻量化与本地化部署。WhatsApp将在应用的“存储管理”板块中新增“查看屏幕截图”入口，通过内置的端侧小型AI模型对本地媒体库进行扫描，精准区分屏幕截图与常规照片、视频。扫描完成后，系统将向用户推送通知，支持按日期或文件大小对截图进行排序，并提供单选保留或一键批量删除操作，免去了用户在不同聊天窗口中逐一检索的繁琐流程。",
+        "description": "据科技媒体Neowin及WABetaInfo于2026年12月9日披露，WhatsApp正在Android测试版（版本号2.26.49.1）中开发一项基于端侧人工智能的存储管理新功能，旨在帮助用户自动识别并批量清理聊天过程中积累的冗余屏幕截图，从而高效释放手机存储空间。该功能的核心技术亮点在于其轻量化与本地化部署。Wh",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32818.html",
+          "addtime": "2026-12-10T10:41:40.4583872+08:00"
+        }
+      },
+      "category": "needs_review",
+      "summary": "2026-12-10，据科技媒体Neowin及WABetaInfo于2026年12月9日披露，WhatsApp正在Android测试版（版本号2.26.49.1）中开发一项基于端侧人工智能的存储管理新功能，旨在帮助用户自动识别并批量清理聊天过程中积累的冗余屏幕截图，从而高效释放手机存储空间。",
+      "ai_summary": "2026-12-10，据科技媒体Neowin及WABetaInfo于2026年12月9日披露，WhatsApp正在Android测试版（版本号2.26.49.1）中开发一项基于端侧人工智能的存储管理新功能，旨在帮助用户自动识别并批量清理聊天过程中积累的冗余屏幕截图，从而高效释放手机存储空间。",
+      "lead_excerpt": "据科技媒体Neowin及WABetaInfo于2026年12月9日披露，WhatsApp正在Android测试版（版本号2.26.49.1）中开发一项基于端侧人工智能的存储管理新功能，旨在帮助用户自动识别并批量清理聊天过程中积累的冗余...",
+      "reason": "主体重要性不足，需人工确认",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "主体重要性不足，需人工确认"
+      ],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "excluded": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32831",
+        "url": "https://www.aibase.com/zh/news/32831",
+        "title": "Anthropic 再陷版权风波！音乐出版商指控 CEO 亲自批准下载盗版书籍",
+        "date": "2026-12-10",
+        "lead": "12 月 10 日，Anthropic 及公司 CEO 达里奥·阿莫迪卷入版权诉讼，多家音乐出版商提交第三次修订版诉状，指控阿莫迪与联合创始人本杰明·曼是获取数百万本盗版书籍的主要参与者。诉状称，阿莫迪在任职 OpenAI 期间便参与通过种子下载获取 LibGen 盗版数据集，加入 Anthropic 后仍深度介入训练数据获取并亲自批准使用盗版资源。",
+        "first_paragraph": "种子下载与歌词输出争议",
+        "description": "12 月 10 日，Anthropic 及公司 CEO 达里奥·阿莫迪卷入版权诉讼，多家音乐出版商提交第三次修订版诉状，指控阿莫迪与联合创始人本杰明·曼是获取数百万本盗版书籍的主要参与者。诉状称，阿莫迪在任职 OpenAI 期间便参与通过种子下载获取 LibGen 盗版数据集，加入 Anthropic 后仍深度介入训练",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32831.html",
+          "addtime": "2026-12-10T16:40:13.5567695+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，12 月 10 日，Anthropic 及公司 CEO 达里奥·阿莫迪卷入版权诉讼，多家音乐出版商提交第三次修订版诉状，指控阿莫迪与联合创始人本杰明·曼是获取数百万本盗版书籍的主要参与者。诉状称，阿莫迪在任职 OpenAI 期间便参与通过种子下载获取 LibGen 盗版数据集，加入 Anthropic 后仍深度介入训练数据获取并亲自批准使用盗版资源。",
+      "ai_summary": "2026-12-10，12 月 10 日，Anthropic 及公司 CEO 达里奥·阿莫迪卷入版权诉讼，多家音乐出版商提交第三次修订版诉状，指控阿莫迪与联合创始人本杰明·曼是获取数百万本盗版书籍的主要参与者。诉状称，阿莫迪在任职 OpenAI 期间便参与通过种子下载获取 LibGen 盗版数据集，加入 Anthropic 后仍深度介入训练数据获取并亲自批准使用盗版资源。",
+      "lead_excerpt": "12 月 10 日，Anthropic 及公司 CEO 达里奥·阿莫迪卷入版权诉讼，多家音乐出版商提交第三次修订版诉状，指控阿莫迪与联合创始人本杰明·曼是获取数百万本盗版书籍的主要参与者。诉状称，阿莫迪在任职 OpenAI 期间便参与...",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32829",
+        "url": "https://www.aibase.com/zh/news/32829",
+        "title": "幻觉暴降93%、可引用300本教材:Gemini Notebook迎Gemini4重磅升级",
+        "date": "2026-12-10",
+        "lead": "Google宣布旗下笔记与资料整理工具Gemini Notebook（今年7月由NotebookLM更名而来）正式由Gemini3.5系列跃升至Gemini4模型家族，并面向每月4.99美元的Google AI Plus至199美元的Google AI Ultra订阅用户全面开放。官方援引NotebookBench评测指出，新模型在多项任务中的用户偏好率近90%，同时将“幻觉”现象大幅减少93%。",
+        "first_paragraph": "除精准度飞跃外，Gemini Notebook的数学运算、数据检索及自定义代码运行效率显著提升，常见回复与复杂查询的生成速度分别加快13%和33%，且支持断网或关闭浏览器后的后台任务续跑。为强化私有知识库属性，新版允许用户关闭网页搜索以严格基于上传文件作答，即便开启该功能也仅在明确指令下触发检索。",
+        "description": "Google宣布旗下笔记与资料整理工具Gemini Notebook（今年7月由NotebookLM更名而来）正式由Gemini3.5系列跃升至Gemini4模型家族，并面向每月4.99美元的Google AI Plus至199美元的Google AI Ultra订阅用户全面开放。官方援引NotebookBench评测",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32829.html",
+          "addtime": "2026-12-10T15:53:27.4051248+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，Google宣布旗下笔记与资料整理工具Gemini Notebook（今年7月由NotebookLM更名而来）正式由Gemini3.5系列跃升至Gemini4模型家族，并面向每月4.99美元的Google AI Plus至199美元的Google AI Ultra订阅用户全面开放。官方援引NotebookBench评测指出，新模型在多项任务中的用户偏好...",
+      "ai_summary": "2026-12-10，Google宣布旗下笔记与资料整理工具Gemini Notebook（今年7月由NotebookLM更名而来）正式由Gemini3.5系列跃升至Gemini4模型家族，并面向每月4.99美元的Google AI Plus至199美元的Google AI Ultra订阅用户全面开放。官方援引NotebookBench评测指出，新模型在多项任务中的用户偏好...",
+      "lead_excerpt": "Google宣布旗下笔记与资料整理工具Gemini Notebook（今年7月由NotebookLM更名而来）正式由Gemini3.5系列跃升至Gemini4模型家族，并面向每月4.99美元的Google AI Plus至199美元的...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32824",
+        "url": "https://www.aibase.com/zh/news/32824",
+        "title": "Midjourney V9 正式发布：边打字边出图、会“思考”，还配 4K 放大",
+        "date": "2026-12-10",
+        "lead": "Midjourney 于 12 月 10 日凌晨正式推出 V9 图像模型，新增边输入提示词边查看效果的实时预览功能，并上线用于放大已有作品的 4K 工具。V9 不仅能理解更长更复杂的提示词，还可在画面中生成完整段落文字与简单示意图，同时配备 4K 放大替代原有 2K 工具。",
+        "first_paragraph": "“思考模式”校对细节与角色一致性",
+        "description": "Midjourney 于 12 月 10 日凌晨正式推出 V9 图像模型，新增边输入提示词边查看效果的实时预览功能，并上线用于放大已有作品的 4K 工具。V9 不仅能理解更长更复杂的提示词，还可在画面中生成完整段落文字与简单示意图，同时配备 4K 放大替代原有 2K 工具。“思考模式”校对细节与角色一致性V9 引入面向",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32824.html",
+          "addtime": "2026-12-10T14:51:19.1045295+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，Midjourney 于 12 月 10 日凌晨正式推出 V9 图像模型，新增边输入提示词边查看效果的实时预览功能，并上线用于放大已有作品的 4K 工具。V9 不仅能理解更长更复杂的提示词，还可在画面中生成完整段落文字与简单示意图，同时配备 4K 放大替代原有 2K 工具。",
+      "ai_summary": "2026-12-10，Midjourney 于 12 月 10 日凌晨正式推出 V9 图像模型，新增边输入提示词边查看效果的实时预览功能，并上线用于放大已有作品的 4K 工具。V9 不仅能理解更长更复杂的提示词，还可在画面中生成完整段落文字与简单示意图，同时配备 4K 放大替代原有 2K 工具。",
+      "lead_excerpt": "Midjourney 于 12 月 10 日凌晨正式推出 V9 图像模型，新增边输入提示词边查看效果的实时预览功能，并上线用于放大已有作品的 4K 工具。V9 不仅能理解更长更复杂的提示词，还可在画面中生成完整段落文字与简单示意图，同...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32822",
+        "url": "https://www.aibase.com/zh/news/32822",
+        "title": "仅增0.74%参数实现深度翻倍性能，小米罗福莉团队揭秘新模型MiMiMo",
+        "date": "2026-12-10",
+        "lead": "12月10日，小米大模型核心负责人罗福莉公开了全新循环语言模型MiMiMo的技术论文。该研究由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，成功将循环机制扩展至约7000亿参数的混合专家（MoE）模型，显著提升了参数效率与Token效率。",
+        "first_paragraph": "在架构设计上，MiMiMo基于HySparse2架构（融合类YOCO与混合稀疏设计），将自解码器第2至第23层作为整体重复执行两次，在增加计算深度的同时有效控制了参数规模。不同于常规循环模型，MiMiMo仅在两次执行间共享路由专家参数，而注意力层、路由器和归一化层仍保持独立配置，从而兼顾模型容量与计算复用。",
+        "description": "12月10日，小米大模型核心负责人罗福莉公开了全新循环语言模型MiMiMo的技术论文。该研究由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，成功将循环机制扩展至约7000亿参数的混合专家（MoE）模型，显著提升了参数效率与Token效率。在架构设计上，MiMiMo基于HySparse2架构（融合类YOCO与",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32822.html",
+          "addtime": "2026-12-10T14:21:39.1174244+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，12月10日，小米大模型核心负责人罗福莉公开了全新循环语言模型MiMiMo的技术论文。该研究由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，成功将循环机制扩展至约7000亿参数的混合专家（MoE）模型，显著提升了参数效率与Token效率。",
+      "ai_summary": "2026-12-10，12月10日，小米大模型核心负责人罗福莉公开了全新循环语言模型MiMiMo的技术论文。该研究由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，成功将循环机制扩展至约7000亿参数的混合专家（MoE）模型，显著提升了参数效率与Token效率。",
+      "lead_excerpt": "12月10日，小米大模型核心负责人罗福莉公开了全新循环语言模型MiMiMo的技术论文。该研究由小米核心大模型团队与上海交通大学LUMIA实验室联合完成，成功将循环机制扩展至约7000亿参数的混合专家（MoE）模型，显著提升了参数效率与...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32821",
+        "url": "https://www.aibase.com/zh/news/32821",
+        "title": "不再等两三年！宇树王兴兴最新判断：具身智能 GPT 时刻临近",
+        "date": "2026-12-10",
+        "lead": "宇树科技创始人、董事长兼 CEO 王兴兴在 12 月 10 日的国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已基本接近临界点。他指出，海外多家头部大模型企业正自研机器人、采集海量数据且投入极高，国内大模型公司也在跟进，预计明年该领域将迎来不少惊喜。",
+        "first_paragraph": "何为具身智能的“GPT 时刻”",
+        "description": "宇树科技创始人、董事长兼 CEO 王兴兴在 12 月 10 日的国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已基本接近临界点。他指出，海外多家头部大模型企业正自研机器人、采集海量数据且投入极高，国内大模型公司也在跟进，预计明年该领域将迎来不少惊喜。何为具身智能的“GPT 时刻”王兴兴此前在亚布力论坛",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32821.html",
+          "addtime": "2026-12-10T14:08:41.3879585+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，宇树科技创始人、董事长兼 CEO 王兴兴在 12 月 10 日的国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已基本接近临界点。他指出，海外多家头部大模型企业正自研机器人、采集海量数据且投入极高，国内大模型公司也在跟进，预计明年该领域将迎来不少惊喜。",
+      "ai_summary": "2026-12-10，宇树科技创始人、董事长兼 CEO 王兴兴在 12 月 10 日的国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已基本接近临界点。他指出，海外多家头部大模型企业正自研机器人、采集海量数据且投入极高，国内大模型公司也在跟进，预计明年该领域将迎来不少惊喜。",
+      "lead_excerpt": "宇树科技创始人、董事长兼 CEO 王兴兴在 12 月 10 日的国际人工智能开放创新会议上表示，具身智能机器人的“GPT 时刻”已基本接近临界点。他指出，海外多家头部大模型企业正自研机器人、采集海量数据且投入极高，国内大模型公司也在跟...",
+      "reason": "疑似纯模型更新",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32814",
+        "url": "https://www.aibase.com/zh/news/32814",
+        "title": "HappyWan入局引爆视频生成赛道，火山引擎否认以Seedance3.0首发权施压客户",
+        "date": "2026-12-10",
+        "lead": "12月8日，阿里巴巴正式发布视频生成大模型HappyWan，LibTV、TapNow、OiiOii及即梦等多家创作平台已首批接入，进一步加剧了多模态视频生成赛道的竞争格局。随着新模型落地，围绕大模型生态分发与客户渠道的博弈也随之显现。",
+        "first_paragraph": "有部分报道指出，火山引擎被曝于12月6日前后向国内外20余家平台客户发出通知，要求在模型接入上做出“二选一”——若参与首发或主动宣发HappyWan，将可能失去后续Seedance3.0等新版本的首发权及优惠折扣。",
+        "description": "12月8日，阿里巴巴正式发布视频生成大模型HappyWan，LibTV、TapNow、OiiOii及即梦等多家创作平台已首批接入，进一步加剧了多模态视频生成赛道的竞争格局。随着新模型落地，围绕大模型生态分发与客户渠道的博弈也随之显现。有部分报道指出，火山引擎被曝于12月6日前后向国内外20余家平台客户发出通知，要求在模",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-04_2026-12-10/32814.html",
+          "addtime": "2026-12-10T09:44:49.6119412+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-10，12月8日，阿里巴巴正式发布视频生成大模型HappyWan，LibTV、TapNow、OiiOii及即梦等多家创作平台已首批接入，进一步加剧了多模态视频生成赛道的竞争格局。随着新模型落地，围绕大模型生态分发与客户渠道的博弈也随之显现。",
+      "ai_summary": "2026-12-10，12月8日，阿里巴巴正式发布视频生成大模型HappyWan，LibTV、TapNow、OiiOii及即梦等多家创作平台已首批接入，进一步加剧了多模态视频生成赛道的竞争格局。随着新模型落地，围绕大模型生态分发与客户渠道的博弈也随之显现。",
+      "lead_excerpt": "12月8日，阿里巴巴正式发布视频生成大模型HappyWan，LibTV、TapNow、OiiOii及即梦等多家创作平台已首批接入，进一步加剧了多模态视频生成赛道的竞争格局。随着新模型落地，围绕大模型生态分发与客户渠道的博弈也随之显现。",
+      "reason": "疑似纯模型更新",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    }
+  ],
+  "raw_count": 20,
+  "notes": [
+    "更符合要求数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。"
+  ],
+  "config": {
+    "crawler": {
+      "source": "AIbase",
+      "list_url": "https://www.aibase.com/zh/news",
+      "max_items": 30
+    },
+    "output": {
+      "preferred_min": 4,
+      "preferred_max": 7,
+      "leads_min": 6,
+      "leads_max": 8
+    },
+    "policy": {
+      "summary_style": "摘要优先参考原新闻导语段或正文首段，少改写，必须按日期开头。",
+      "architecture": [
+        "crawler",
+        "extractor",
+        "editor",
+        "verifier",
+        "site"
+      ]
+    }
+  }
+}
