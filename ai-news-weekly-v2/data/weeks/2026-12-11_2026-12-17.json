@@ -1,0 +1,708 @@
+{
+  "week_id": "2026-12-11_2026-12-17",
+  "label": "12.11-12.17",
+  "start_date": "2026-12-11",
+  "end_date": "2026-12-17",
+  "generated_at": "2026-12-17T08:06:19",
+  "source": "AIbase",
+  "preferred": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32962",
+        "url": "https://www.aibase.com/zh/news/32962",
+        "title": "火山引擎发布火山Managed Agents:统一Agent API全量上线，公测已服务超10000家客户",
+        "date": "2026-12-17",
+        "lead": "火山引擎12月17日正式发布全托管Agent平台\"火山Managed Agents\"（火山MA），现已全量上线，可通过火山方舟控制台接入。平台以统一Agent API嵌入企业各系统与职能工作流，本地已跑通的Agent Loop无需重写即可迁移上云，并以自托管模式连接本地与云端Agent。公测至今已服务超10000家客户，累计运行超1000万个Session。",
+        "first_paragraph": "云沙箱弹性扩缩容承接长会话，底层稳定性与MaaS交由平台;基于OpenViking的跨会话长期记忆支持本地文件、图像、视频存取检索，一家基金客户评测显示接入后问答准确率95%以上、端到端耗时下降30.4%;统一运行看板呈现执行状态、耗时与成本并可对接自有观测系统;内置搜索基于豆包App同源引擎，承载千亿级索引，支持多语言与多模态检索。自托管部署下工具执行、文件系统和网络留在企业侧，模型推理与编排在云端完成，密钥由Vault托管，不进入沙箱与Agent上下文。",
+        "description": "火山引擎12月17日正式发布全托管Agent平台\"火山Managed Agents\"（火山MA），现已全量上线，可通过火山方舟控制台接入。平台以统一Agent API嵌入企业各系统与职能工作流，本地已跑通的Agent Loop无需重写即可迁移上云，并以自托管模式连接本地与云端Agent。公测至今已服",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32962.html",
+          "addtime": "2026-12-17T15:25:39.9654716+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-12-17，火山引擎12月17日正式发布全托管Agent平台\"火山Managed Agents\"（火山MA），现已全量上线，可通过火山方舟控制台接入。平台以统一Agent API嵌入企业各系统与职能工作流，本地已跑通的Agent Loop无需重写即可迁移上云，并以自托管模式连接本地与云端Agent。公测至今已服务超10000家客户，累计运行超1000万个Session。",
+      "ai_summary": "2026-12-17，火山引擎12月17日正式发布全托管Agent平台\"火山Managed Agents\"（火山MA），现已全量上线，可通过火山方舟控制台接入。平台以统一Agent API嵌入企业各系统与职能工作流，本地已跑通的Agent Loop无需重写即可迁移上云，并以自托管模式连接本地与云端Agent。公测至今已服务超10000家客户，累计运行超1000万个Session。",
+      "lead_excerpt": "火山引擎12月17日正式发布全托管Agent平台\"火山Managed Agents\"（火山MA），现已全量上线，可通过火山方舟控制台接入。平台以统一Agent API嵌入企业各系统与职能工作流，本地已跑通的Agent Loop无需重写...",
+      "reason": "符合优先级：国内大厂相关、产品/功能/工具/平台动作",
+      "priority_score": 72,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32960",
+        "url": "https://www.aibase.com/zh/news/32960",
+        "title": "腾讯 Chatterfly iOS 版上线 App Store：无需邀请码，张口就能成稿",
+        "date": "2026-12-17",
+        "lead": "腾讯 AI 原生语音助手 Chatterfly 的 iOS 版正式登陆苹果 App Store，无需邀请码，下载即可使用。至此这款主打效率的工具补上了苹果移动端这块拼图。它主打“不必想好，开口就好”，可在微信、QQ、企业微信、腾讯文档、QQ 邮箱、元宝、QQ 浏览器等应用里调用。",
+        "first_paragraph": "和传统语音输入工具不同，Chatterfly 不止把语音转成文字，还会理解用户表达的意图，自动去掉口头语、调整语序、梳理逻辑——用户不必提前组织语言，张口就能成稿。",
+        "description": "腾讯 AI 原生语音助手 Chatterfly 的 iOS 版正式登陆苹果 App Store，无需邀请码，下载即可使用。至此这款主打效率的工具补上了苹果移动端这块拼图。它主打“不必想好，开口就好”，可在微信、QQ、企业微信、腾讯文档、QQ 邮箱、元宝、QQ 浏览器等应用里调用。和传统语音输入工具不同，Chatterf",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32960.html",
+          "addtime": "2026-12-17T14:55:52.3647711+08:00"
+        }
+      },
+      "category": "preferred",
+      "summary": "2026-12-17，腾讯 AI 原生语音助手 Chatterfly 的 iOS 版正式登陆苹果 App Store，无需邀请码，下载即可使用。至此这款主打效率的工具补上了苹果移动端这块拼图。它主打“不必想好，开口就好”，可在微信、QQ、企业微信、腾讯文档、QQ 邮箱、元宝、QQ 浏览器等应用里调用。",
+      "ai_summary": "2026-12-17，腾讯 AI 原生语音助手 Chatterfly 的 iOS 版正式登陆苹果 App Store，无需邀请码，下载即可使用。至此这款主打效率的工具补上了苹果移动端这块拼图。它主打“不必想好，开口就好”，可在微信、QQ、企业微信、腾讯文档、QQ 邮箱、元宝、QQ 浏览器等应用里调用。",
+      "lead_excerpt": "腾讯 AI 原生语音助手 Chatterfly 的 iOS 版正式登陆苹果 App Store，无需邀请码，下载即可使用。至此这款主打效率的工具补上了苹果移动端这块拼图。它主打“不必想好，开口就好”，可在微信、QQ、企业微信、腾讯文档...",
+      "reason": "符合优先级：国内大厂相关、海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 72,
+      "decision_source": "rules",
+      "rule_hits": [
+        "国内大厂相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "leads": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32956",
+        "url": "https://www.aibase.com/zh/news/32956",
+        "title": "Replit 收购开源 AI 编程智能体 Cline：约 1.1 亿美元买下 17 人团队",
+        "date": "2026-12-17",
+        "lead": "Cline 是一款以 VS Code 扩展形式发布的开源 AI 编程智能体，采用 Apache 2.0 协议，在 VS Code 应用市场的安装量约 625 万次，每天有超过 10 万名开发者使用。如今，这款工具背后的公司被 AI 编程独角兽 Replit 收入囊中。",
+        "first_paragraph": "据 The Information 12 月 17 日报道，Replit 总裁 Michele Catasta 已向该媒体确认这笔收购，并称这是公司迄今为止规模最大的一笔交易。交易价值接近 Cline 最近一轮估值——1.1 亿美元（约合 7.38 亿元人民币）。",
+        "description": "Cline 是一款以 VS Code 扩展形式发布的开源 AI 编程智能体，采用 Apache 2.0 协议，在 VS Code 应用市场的安装量约 625 万次，每天有超过 10 万名开发者使用。如今，这款工具背后的公司被 AI 编程独角兽 Replit 收入囊中。据 The Information 12 月 17",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32956.html",
+          "addtime": "2026-12-17T14:10:00.8208768+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，Cline 是一款以 VS Code 扩展形式发布的开源 AI 编程智能体，采用 Apache 2.0 协议，在 VS Code 应用市场的安装量约 625 万次，每天有超过 10 万名开发者使用。如今，这款工具背后的公司被 AI 编程独角兽 Replit 收入囊中。",
+      "ai_summary": "2026-12-17，Cline 是一款以 VS Code 扩展形式发布的开源 AI 编程智能体，采用 Apache 2.0 协议，在 VS Code 应用市场的安装量约 625 万次，每天有超过 10 万名开发者使用。如今，这款工具背后的公司被 AI 编程独角兽 Replit 收入囊中。",
+      "lead_excerpt": "Cline 是一款以 VS Code 扩展形式发布的开源 AI 编程智能体，采用 Apache 2.0 协议，在 VS Code 应用市场的安装量约 625 万次，每天有超过 10 万名开发者使用。如今，这款工具背后的公司被 AI 编...",
+      "reason": "可作为备选线索：电商/交易/支付/商家工具相关、产品/功能/工具/平台动作",
+      "priority_score": 45,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32952",
+        "url": "https://www.aibase.com/zh/news/32952",
+        "title": "从\"拆不开\"到能关掉：谷歌认罚 10 亿美元，校园搜索给 AI 松绑",
+        "date": "2026-12-17",
+        "lead": "曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选择停用 AI 工具。",
+        "first_paragraph": "冲突的导火索在校园。谷歌旗下低价笔记本 Chromebook 是美国 K-12 学校使用最广的设备，新学年一开始，谷歌就在教师布置作业的谷歌课堂平台，默认为部分学生开启 Gemini 机器人，令校方措手不及。11 月，谷歌宣布默认为学生账号关闭 AI 工具，但学校想继续用搜索，就得连内置 AI 一起接受。这种捆绑招致政界、家长乃至自家员工批评，数十名议员要求调查。",
+        "description": "曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选择停用 AI 工具。冲突的导火索在校园。谷歌旗下低价笔记本 Chromebook 是美",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32952.html",
+          "addtime": "2026-12-17T10:31:15.92211+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选择停用 AI 工具。",
+      "ai_summary": "2026-12-17，曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选择停用 AI 工具。",
+      "lead_excerpt": "曾坚持 AI 与搜索“深度融合、无法拆分”的谷歌，如今同意为学校提供不带 AI 聊天功能的搜索。据彭博社报道，谷歌与美国联邦贸易委员会（FTC）达成和解，除缴纳 10 亿美元（约合 67.07 亿元人民币）罚款，还允许家长和学校自行选...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32950",
+        "url": "https://www.aibase.com/zh/news/32950",
+        "title": "Meta给员工用AI设限:五大岗位类别将实行Token预算制度",
+        "date": "2026-12-17",
+        "lead": "Meta计划自2027年1月起，对全职员工实施每月AI Token使用额度管理，以控制公司内部AI使用成本。",
+        "first_paragraph": "根据Meta首席技术官安德鲁·博斯沃思和工程副总裁佩德罗·卡纳瓦蒂周三发布的内部备忘录，公司将根据员工岗位分配不同的Token预算，并将员工划分为工程（Engineering）、产品与设计(Product and Design)、硬件(Hardware)、数据与研究(Data and Research)以及综合业务职能(General Business)五大类别。",
+        "description": "Meta计划自2027年1月起，对全职员工实施每月AI Token使用额度管理，以控制公司内部AI使用成本。根据Meta首席技术官安德鲁·博斯沃思和工程副总裁佩德罗·卡纳瓦蒂周三发布的内部备忘录，公司将根据员工岗位分配不同的Token预算，并将员工划分为工程（Engineering）、产品与设计(Product and",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32950.html",
+          "addtime": "2026-12-17T10:12:10.8404369+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，Meta计划自2027年1月起，对全职员工实施每月AI Token使用额度管理，以控制公司内部AI使用成本。",
+      "ai_summary": "2026-12-17，Meta计划自2027年1月起，对全职员工实施每月AI Token使用额度管理，以控制公司内部AI使用成本。",
+      "lead_excerpt": "Meta计划自2027年1月起，对全职员工实施每月AI Token使用额度管理，以控制公司内部AI使用成本。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32948",
+        "url": "https://www.aibase.com/zh/news/32948",
+        "title": "OpenAI 称头部网站对 ChatGPT 智能体屏蔽率降超一半，正推\"信任信号\"助其通行",
+        "date": "2026-12-17",
+        "lead": "一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率\"下降了一半以上\"，更多站长松了口。",
+        "first_paragraph": "封锁并非没有理由。越来越多人授权 ChatGPT、Meta 的 Muse 代自己购物、预订、填表，但网站担心机器人抓取受版权内容、客户数据外流，亚马逊、eBay 和联合大陆航空便对第三方智能体全面封禁，工具能力因此被大幅限制。科茨形容这是微妙节点：智能体浏览器还很新，拦截设施却已服役十年，反过来掣肘了正当活动。",
+        "description": "一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率\"下降了一半以上\"，更多站长松了口。封锁并非没有理由。越来越多人授权 ChatGPT、Meta 的 Muse 代自己",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32948.html",
+          "addtime": "2026-12-17T09:34:27.0217899+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率\"下降了一半以上\"，更多站长松了口。",
+      "ai_summary": "2026-12-17，一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率\"下降了一半以上\"，更多站长松了口。",
+      "lead_excerpt": "一套跑了十年的机器人拦截系统，正挡住刚冒头的 AI 智能体。据彭博社报道，OpenAI 应用平台负责人格伦·科茨透露，11 月的几周里，互联网排名前 1000 的网站对其机器人的拦截率\"下降了一半以上\"，更多站长松了口。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32946",
+        "url": "https://www.aibase.com/zh/news/32946",
+        "title": "Adobe推出全局开关允许用户关闭生成式 AI，首批覆盖 Photoshop 与 Lightroom",
+        "date": "2026-12-17",
+        "lead": "Adobe今日宣布在 Creative Cloud 应用中推出新设置，允许用户关闭所有生成式 AI 功能，首轮覆盖网页版及桌面版Photoshop（需更新至28.1），以及 Lightroom Classic(16.1)与桌面版、网页版 Lightroom(10.1)。",
+        "first_paragraph": "用户只需在“设置”的“生成式 AI”菜单中取消勾选“启用生成式 AI 功能”，即可禁用“生成填充”、“生成移除”和“生成扩展”等置灰选项，但主体选择、蒙版等非生成式 AI 功能仍可正常使用。",
+        "description": "Adobe今日宣布在 Creative Cloud 应用中推出新设置，允许用户关闭所有生成式 AI 功能，首轮覆盖网页版及桌面版Photoshop（需更新至28.1），以及 Lightroom Classic(16.1)与桌面版、网页版 Lightroom(10.1)。用户只需在“设置”的“生成式 AI”菜单中取消勾选",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32946.html",
+          "addtime": "2026-12-17T09:21:07.4275416+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，Adobe今日宣布在 Creative Cloud 应用中推出新设置，允许用户关闭所有生成式 AI 功能，首轮覆盖网页版及桌面版Photoshop（需更新至28.1），以及 Lightroom Classic(16.1)与桌面版、网页版 Lightroom(10.1)。",
+      "ai_summary": "2026-12-17，Adobe今日宣布在 Creative Cloud 应用中推出新设置，允许用户关闭所有生成式 AI 功能，首轮覆盖网页版及桌面版Photoshop（需更新至28.1），以及 Lightroom Classic(16.1)与桌面版、网页版 Lightroom(10.1)。",
+      "lead_excerpt": "Adobe今日宣布在 Creative Cloud 应用中推出新设置，允许用户关闭所有生成式 AI 功能，首轮覆盖网页版及桌面版Photoshop（需更新至28.1），以及 Lightroom Classic(16.1)与桌面版、网页...",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32944",
+        "url": "https://www.aibase.com/zh/news/32944",
+        "title": "Meta面向美国智能眼镜推出Muse测试版，支持自定义唤醒词与跨设备连续对话",
+        "date": "2026-12-17",
+        "lead": "Meta现已在美国以测试版形式向智能眼镜用户推出人工智能助手Muse，兑现了今年9月年度 Connect 大会上的发布承诺，让佩戴者通过自然语音与助手交互。",
+        "first_paragraph": "相比此前眼镜端已有的多模态与对话辅助，Muse强化了个性化能力、跨设备对话连续性与第三方服务连接:用户可为Muse自定义唤醒词，调用其他设备上的对话记录并识别可用连接器，同时借助眼镜摄像头与麦克风在后台执行任务后供用户查看，涵盖个性化锻炼指导、饮食记录、预约服务及浏览商品购买等场景，但访问敏感信息仍需解锁手机。",
+        "description": "Meta现已在美国以测试版形式向智能眼镜用户推出人工智能助手Muse，兑现了今年9月年度 Connect 大会上的发布承诺，让佩戴者通过自然语音与助手交互。相比此前眼镜端已有的多模态与对话辅助，Muse强化了个性化能力、跨设备对话连续性与第三方服务连接:用户可为Muse自定义唤醒词，调用其他设备上的对话记录并识别可用连",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32944.html",
+          "addtime": "2026-12-17T09:10:17.0966295+08:00"
+        }
+      },
+      "category": "lead",
+      "summary": "2026-12-17，Meta现已在美国以测试版形式向智能眼镜用户推出人工智能助手Muse，兑现了今年9月年度 Connect 大会上的发布承诺，让佩戴者通过自然语音与助手交互。",
+      "ai_summary": "2026-12-17，Meta现已在美国以测试版形式向智能眼镜用户推出人工智能助手Muse，兑现了今年9月年度 Connect 大会上的发布承诺，让佩戴者通过自然语音与助手交互。",
+      "lead_excerpt": "Meta现已在美国以测试版形式向智能眼镜用户推出人工智能助手Muse，兑现了今年9月年度 Connect 大会上的发布承诺，让佩戴者通过自然语音与助手交互。",
+      "reason": "可作为备选线索：海外大厂或知名 AI 产品、产品/功能/工具/平台动作",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [],
+      "passed_verification": true,
+      "verifier_reasons": []
+    }
+  ],
+  "needs_review": [],
+  "excluded": [
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32963",
+        "url": "https://www.aibase.com/zh/news/32963",
+        "title": "Anthropic 推出“使用 Claude 登录”：可用 Claude 账号登录第三方应用，首批支持 22 款插件",
+        "date": "2026-12-17",
+        "lead": "登录这个网站用谷歌账号、登录那个应用用苹果账号——如今 Anthropic 也想把自己的账号摆上这张牌桌。12 月 17 日，公司宣布推出“使用 Claude 登录”（Signing in with Claude）功能，用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。",
+        "first_paragraph": "这类“一键登录”并不陌生，作用类似业内常见的“使用 Google 登录”“使用 Apple 登录”：用户授权一个常用账号给第三方平台，就能省去反复注册、设置和记忆密码的麻烦，也免去为每个网站单独准备一套凭据的繁琐。对用户而言少记一组账号密码，对开发者而言则能降低新用户的使用门槛，减少因注册流程繁琐而流失的用户。",
+        "description": "登录这个网站用谷歌账号、登录那个应用用苹果账号——如今 Anthropic 也想把自己的账号摆上这张牌桌。12 月 17 日，公司宣布推出“使用 Claude 登录”（Signing in with Claude）功能，用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。这类“一键",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32963.html",
+          "addtime": "2026-12-17T15:48:28.1568742+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，登录这个网站用谷歌账号、登录那个应用用苹果账号——如今 Anthropic 也想把自己的账号摆上这张牌桌。12 月 17 日，公司宣布推出“使用 Claude 登录”（Signing in with Claude）功能，用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。",
+      "ai_summary": "2026-12-17，登录这个网站用谷歌账号、登录那个应用用苹果账号——如今 Anthropic 也想把自己的账号摆上这张牌桌。12 月 17 日，公司宣布推出“使用 Claude 登录”（Signing in with Claude）功能，用户可直接用 Claude 账号注册或登录第三方网站、应用和插件，首批支持 22 款插件。",
+      "lead_excerpt": "登录这个网站用谷歌账号、登录那个应用用苹果账号——如今 Anthropic 也想把自己的账号摆上这张牌桌。12 月 17 日，公司宣布推出“使用 Claude 登录”（Signing in with Claude）功能，用户可直接用...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32961",
+        "url": "https://www.aibase.com/zh/news/32961",
+        "title": "豪掷百亿租卡仍不够?SpaceX携手博通推进自研AI芯片计划",
+        "date": "2026-12-17",
+        "lead": "据路透社消息，SpaceX正与博通合作推进自研AI芯片项目，旨在降低对英伟达的依赖。该计划目前仍处早期阶段，后续存在调整空间。时间线上，SpaceX预计最早于2028年年中启动芯片投产，但芯片设计或要到2029年才能达到可交由晶圆厂代工的状态。在部署与制造路径上，这款芯片将用于地面数据中心，同时SpaceX也在推进轨道数据中心研发;代工环节计划交由台积电负责，暂不纳入SpaceX与特斯拉在得克萨斯州共建的Terafab芯片工厂产能体系。",
+        "first_paragraph": "此举背后是SpaceX不断扩大的AI算力版图与采购动作。SpaceX的AI业务涵盖Grok、X及数据中心服务，已成为公司最大投资方向，并在第三季度超越其他业务部门成为营收主力，主要收入来自向Anthropic和谷歌等客户出租算力。",
+        "description": "据路透社消息，SpaceX正与博通合作推进自研AI芯片项目，旨在降低对英伟达的依赖。该计划目前仍处早期阶段，后续存在调整空间。时间线上，SpaceX预计最早于2028年年中启动芯片投产，但芯片设计或要到2029年才能达到可交由晶圆厂代工的状态。在部署与制造路径上，这款芯片将用于地面数据中心，同时SpaceX也在推进轨道",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32961.html",
+          "addtime": "2026-12-17T15:15:20.7458811+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，据路透社消息，SpaceX正与博通合作推进自研AI芯片项目，旨在降低对英伟达的依赖。该计划目前仍处早期阶段，后续存在调整空间。时间线上，SpaceX预计最早于2028年年中启动芯片投产，但芯片设计或要到2029年才能达到可交由晶圆厂代工的状态。在部署与制造路径上，这款芯片将用于地面数据中心，同时SpaceX也在推进轨道数据中心研发;代工环节计划交由台积...",
+      "ai_summary": "2026-12-17，据路透社消息，SpaceX正与博通合作推进自研AI芯片项目，旨在降低对英伟达的依赖。该计划目前仍处早期阶段，后续存在调整空间。时间线上，SpaceX预计最早于2028年年中启动芯片投产，但芯片设计或要到2029年才能达到可交由晶圆厂代工的状态。在部署与制造路径上，这款芯片将用于地面数据中心，同时SpaceX也在推进轨道数据中心研发;代工环节计划交由台积...",
+      "lead_excerpt": "据路透社消息，SpaceX正与博通合作推进自研AI芯片项目，旨在降低对英伟达的依赖。该计划目前仍处早期阶段，后续存在调整空间。时间线上，SpaceX预计最早于2028年年中启动芯片投产，但芯片设计或要到2029年才能达到可交由晶圆厂代...",
+      "reason": "疑似纯模型更新；未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新",
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32959",
+        "url": "https://www.aibase.com/zh/news/32959",
+        "title": "Meta 发布 Muse Video 2 与 Muse Image 2：可生成 30 秒同步音频视频，多项基准登顶",
+        "date": "2026-12-17",
+        "lead": "多项基准显示，Muse Video 2 已是当下最强视频生成模型：Arena 三个视频榜全部第一，Artificial Analysis 六个视频榜拿下五个榜首，并登顶 Intelligence 文本生成视频榜；在有声文本生成视频类别，它以逾 50 个 Elo 分领先第二名。",
+        "first_paragraph": "今年 7 月 Meta 才推出首个图像模型 Muse Image，如今两款 2.0 已正式落地。",
+        "description": "多项基准显示，Muse Video 2 已是当下最强视频生成模型：Arena 三个视频榜全部第一，Artificial Analysis 六个视频榜拿下五个榜首，并登顶 Intelligence 文本生成视频榜；在有声文本生成视频类别，它以逾 50 个 Elo 分领先第二名。今年 7 月 Meta 才推出首个图像模型",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32959.html",
+          "addtime": "2026-12-17T14:49:30.8311653+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，多项基准显示，Muse Video 2 已是当下最强视频生成模型：Arena 三个视频榜全部第一，Artificial Analysis 六个视频榜拿下五个榜首，并登顶 Intelligence 文本生成视频榜；在有声文本生成视频类别，它以逾 50 个 Elo 分领先第二名。",
+      "ai_summary": "2026-12-17，多项基准显示，Muse Video 2 已是当下最强视频生成模型：Arena 三个视频榜全部第一，Artificial Analysis 六个视频榜拿下五个榜首，并登顶 Intelligence 文本生成视频榜；在有声文本生成视频类别，它以逾 50 个 Elo 分领先第二名。",
+      "lead_excerpt": "多项基准显示，Muse Video 2 已是当下最强视频生成模型：Arena 三个视频榜全部第一，Artificial Analysis 六个视频榜拿下五个榜首，并登顶 Intelligence 文本生成视频榜；在有声文本生成视频类别...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32958",
+        "url": "https://www.aibase.com/zh/news/32958",
+        "title": "HappyWan上线4K与4K HDR模式:支持4:4:4采样与10-bit色深",
+        "date": "2026-12-17",
+        "lead": "阿里云12月17日发布消息，HappyWan全新4K与4K HDR模式正式上线，支持原生4K与HDR视频输出，让材质纹理更清晰、色彩层次更丰富、明暗过渡更细腻，面向影视、电商与品牌广告创作。",
+        "first_paragraph": "此次升级围绕\"真4K、真色彩、真质感\"三条能力线展开。真4K指原生UHD / DCI4K直出，为高清播放与大屏展示提供更高分辨率，细小纹理与远景细节更清晰;官方案例中人物轮廓、服饰纹理与花瓣纹理、花蕊结构呈现更充分。",
+        "description": "阿里云12月17日发布消息，HappyWan全新4K与4K HDR模式正式上线，支持原生4K与HDR视频输出，让材质纹理更清晰、色彩层次更丰富、明暗过渡更细腻，面向影视、电商与品牌广告创作。此次升级围绕\"真4K、真色彩、真质感\"三条能力线展开。真4K指原生UHD / DCI4K直出，为高清播放与大屏",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32958.html",
+          "addtime": "2026-12-17T14:18:56+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，阿里云12月17日发布消息，HappyWan全新4K与4K HDR模式正式上线，支持原生4K与HDR视频输出，让材质纹理更清晰、色彩层次更丰富、明暗过渡更细腻，面向影视、电商与品牌广告创作。",
+      "ai_summary": "2026-12-17，阿里云12月17日发布消息，HappyWan全新4K与4K HDR模式正式上线，支持原生4K与HDR视频输出，让材质纹理更清晰、色彩层次更丰富、明暗过渡更细腻，面向影视、电商与品牌广告创作。",
+      "lead_excerpt": "阿里云12月17日发布消息，HappyWan全新4K与4K HDR模式正式上线，支持原生4K与HDR视频输出，让材质纹理更清晰、色彩层次更丰富、明暗过渡更细腻，面向影视、电商与品牌广告创作。",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 105,
+      "decision_source": "rules",
+      "rule_hits": [
+        "阿里及相关主体",
+        "电商/交易/支付/商家工具相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32957",
+        "url": "https://www.aibase.com/zh/news/32957",
+        "title": "前思科 CEO 钱伯斯：五年内半数 AI 企业或消失，英伟达争议不足为虑",
+        "date": "2026-12-17",
+        "lead": "下此判断的人，自己就踩过一轮技术周期。现年 77 岁的约翰·钱伯斯，1995 至 2015 年执掌思科 20 年，之后兼任执行董事长至 2017 年，如今是风投机构 JC2 Ventures 创始人兼 CEO。他亲历互联网从高速增长到泡沫破裂，以对技术周期和商业风险的敏锐判断著称。",
+        "first_paragraph": "在他看来，眼下的 AI 浪潮不会让所有企业受益。随着竞争加剧，未来五年 AI 领域可能有多达一半企业被淘汰，从创业公司到“七巨头”都难完全避开。本轮 AI 周期速度约为互联网热潮的五倍，技术迭代更快，企业几乎没有试错空间。",
+        "description": "下此判断的人，自己就踩过一轮技术周期。现年 77 岁的约翰·钱伯斯，1995 至 2015 年执掌思科 20 年，之后兼任执行董事长至 2017 年，如今是风投机构 JC2 Ventures 创始人兼 CEO。他亲历互联网从高速增长到泡沫破裂，以对技术周期和商业风险的敏锐判断著称。在他看来，眼下的 AI 浪潮不会让所有",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32957.html",
+          "addtime": "2026-12-17T14:17:08.9034583+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，下此判断的人，自己就踩过一轮技术周期。现年 77 岁的约翰·钱伯斯，1995 至 2015 年执掌思科 20 年，之后兼任执行董事长至 2017 年，如今是风投机构 JC2 Ventures 创始人兼 CEO。他亲历互联网从高速增长到泡沫破裂，以对技术周期和商业风险的敏锐判断著称。",
+      "ai_summary": "2026-12-17，下此判断的人，自己就踩过一轮技术周期。现年 77 岁的约翰·钱伯斯，1995 至 2015 年执掌思科 20 年，之后兼任执行董事长至 2017 年，如今是风投机构 JC2 Ventures 创始人兼 CEO。他亲历互联网从高速增长到泡沫破裂，以对技术周期和商业风险的敏锐判断著称。",
+      "lead_excerpt": "下此判断的人，自己就踩过一轮技术周期。现年 77 岁的约翰·钱伯斯，1995 至 2015 年执掌思科 20 年，之后兼任执行董事长至 2017 年，如今是风投机构 JC2 Ventures 创始人兼 CEO。他亲历互联网从高速增长到...",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 0,
+      "decision_source": "rules",
+      "rule_hits": [],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32955",
+        "url": "https://www.aibase.com/zh/news/32955",
+        "title": "谷歌给 Gemini Notebook 音频概览加音乐与多讲述者：沉浸式测试版上线",
+        "date": "2026-12-17",
+        "lead": "枯燥的报告、课堂笔记，如今能被做成带音乐、多音色讲述的“私人节目”。12 月 16 日，谷歌为 Gemini Notebook 推出“沉浸式音频概览”（Immersive Audio Overviews）测试版，在原有基础上加入音乐、音效，并支持自定义多位讲述者、语言和口音。经典的“深入探讨”和“简报”两种格式继续保留。",
+        "first_paragraph": "谷歌称，音频概览自推出以来，用户已创建超过 2.5 亿份，用来学习和理解与自身密切相关、内容又较复杂的主题。新格式让用户能按自己的学习习惯打造个性化体验。",
+        "description": "枯燥的报告、课堂笔记，如今能被做成带音乐、多音色讲述的“私人节目”。12 月 16 日，谷歌为 Gemini Notebook 推出“沉浸式音频概览”（Immersive Audio Overviews）测试版，在原有基础上加入音乐、音效，并支持自定义多位讲述者、语言和口音。经典的“深入探讨”和“简报”两种格式继续保留",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32955.html",
+          "addtime": "2026-12-17T11:28:37.3689988+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，枯燥的报告、课堂笔记，如今能被做成带音乐、多音色讲述的“私人节目”。12 月 16 日，谷歌为 Gemini Notebook 推出“沉浸式音频概览”（Immersive Audio Overviews）测试版，在原有基础上加入音乐、音效，并支持自定义多位讲述者、语言和口音。经典的“深入探讨”和“简报”两种格式继续保留。",
+      "ai_summary": "2026-12-17，枯燥的报告、课堂笔记，如今能被做成带音乐、多音色讲述的“私人节目”。12 月 16 日，谷歌为 Gemini Notebook 推出“沉浸式音频概览”（Immersive Audio Overviews）测试版，在原有基础上加入音乐、音效，并支持自定义多位讲述者、语言和口音。经典的“深入探讨”和“简报”两种格式继续保留。",
+      "lead_excerpt": "枯燥的报告、课堂笔记，如今能被做成带音乐、多音色讲述的“私人节目”。12 月 16 日，谷歌为 Gemini Notebook 推出“沉浸式音频概览”（Immersive Audio Overviews）测试版，在原有基础上加入音乐、...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32954",
+        "url": "https://www.aibase.com/zh/news/32954",
+        "title": "腾讯混元发布Hy Image3.5:综合能力较preview提升超30%，2K图0.20元/张",
+        "date": "2026-12-17",
+        "lead": "腾讯混元12月17日正式发布混元图像3.5（Hy Image3.5），定位可精准编辑的高性价比专业级生图模型，主打可控可编辑的专业工作流。模型支持文生图与图生图，单次最多上传5张参考图，支持多种比例、最高2K分辨率，可基于历史上下文连续创作编辑，面向商业海报、剧集分镜、UI设计、电商物料及Live2D、3D游戏特效等场景。",
+        "first_paragraph": "图生图聚焦多轮一致性，人物、商品与品牌元素保留更忠实，前序修改持续生效、画质不逐轮衰减;文生图强化语义理解与真实感。新增透明生成、组图生成、视觉指代三项能力，分别对应直出带Alpha通道素材与高精度抠图、风格统一的组图直出、框选涂抹箭头圈定修改范围。",
+        "description": "腾讯混元12月17日正式发布混元图像3.5（Hy Image3.5），定位可精准编辑的高性价比专业级生图模型，主打可控可编辑的专业工作流。模型支持文生图与图生图，单次最多上传5张参考图，支持多种比例、最高2K分辨率，可基于历史上下文连续创作编辑，面向商业海报、剧集分镜、UI设计、电商物料及Live2D、3D游戏特效等场",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32954.html",
+          "addtime": "2026-12-17T11:08:18.6045546+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，腾讯混元12月17日正式发布混元图像3.5（Hy Image3.5），定位可精准编辑的高性价比专业级生图模型，主打可控可编辑的专业工作流。模型支持文生图与图生图，单次最多上传5张参考图，支持多种比例、最高2K分辨率，可基于历史上下文连续创作编辑，面向商业海报、剧集分镜、UI设计、电商物料及Live2D、3D游戏特效等场景。",
+      "ai_summary": "2026-12-17，腾讯混元12月17日正式发布混元图像3.5（Hy Image3.5），定位可精准编辑的高性价比专业级生图模型，主打可控可编辑的专业工作流。模型支持文生图与图生图，单次最多上传5张参考图，支持多种比例、最高2K分辨率，可基于历史上下文连续创作编辑，面向商业海报、剧集分镜、UI设计、电商物料及Live2D、3D游戏特效等场景。",
+      "lead_excerpt": "腾讯混元12月17日正式发布混元图像3.5（Hy Image3.5），定位可精准编辑的高性价比专业级生图模型，主打可控可编辑的专业工作流。模型支持文生图与图生图，单次最多上传5张参考图，支持多种比例、最高2K分辨率，可基于历史上下文连...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 80,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "国内大厂相关",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32953",
+        "url": "https://www.aibase.com/zh/news/32953",
+        "title": "Meta 拟按岗位给员工 AI Token 设月度上限，明年 1 月生效",
+        "date": "2026-12-17",
+        "lead": "为控制内部开支，Meta 准备给员工的 AI 用量踩刹车。据 The Information 报道，公司一份内部备忘录显示，从明年 1 月起将对全职员工的 AI Token 用量按月设限。",
+        "first_paragraph": "方案由 Meta CTO 安德鲁·博斯沃思和工程副总裁佩德罗·卡纳瓦蒂在备忘录中提出。额度只看岗位类别，与所在部门无关：Meta 把岗位划成工程、产品与设计、硬件、数据与研究、综合业务五大类，同类员工每月 Token 额度相同。不过各类具体额度，管理层尚未敲定。",
+        "description": "为控制内部开支，Meta 准备给员工的 AI 用量踩刹车。据 The Information 报道，公司一份内部备忘录显示，从明年 1 月起将对全职员工的 AI Token 用量按月设限。方案由 Meta CTO 安德鲁·博斯沃思和工程副总裁佩德罗·卡纳瓦蒂在备忘录中提出。额度只看岗位类别，与所在部门无关：Meta 把",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32953.html",
+          "addtime": "2026-12-17T11:00:50.929167+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，为控制内部开支，Meta 准备给员工的 AI 用量踩刹车。据 The Information 报道，公司一份内部备忘录显示，从明年 1 月起将对全职员工的 AI Token 用量按月设限。",
+      "ai_summary": "2026-12-17，为控制内部开支，Meta 准备给员工的 AI 用量踩刹车。据 The Information 报道，公司一份内部备忘录显示，从明年 1 月起将对全职员工的 AI Token 用量按月设限。",
+      "lead_excerpt": "为控制内部开支，Meta 准备给员工的 AI 用量踩刹车。据 The Information 报道，公司一份内部备忘录显示，从明年 1 月起将对全职员工的 AI Token 用量按月设限。",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32951",
+        "url": "https://www.aibase.com/zh/news/32951",
+        "title": "消息称 OpenAI 讨论最早明年 2 月底递交 IPO 文件：冲刺春季上市，估值或超万亿美元",
+        "date": "2026-12-17",
+        "lead": "OpenAI 的上市节奏又在往前挪。据 The Information 周三报道，高管讨论过最早 2 月下旬提交 IPO 文件，为春季上市铺路。但知情人士强调，管理层仍在评估多个时间表与方案，宏观环境和股市情绪一变，计划随时可能调整。",
+        "first_paragraph": "这已不是首次传闻。今年 6 月 OpenAI 已向监管机构秘密递交 IPO 文件，比竞争对手 Anthropic 晚了约一周；后者上月成功上市，OpenAI 则在夏季选择暂缓。上周《商业内幕》还称，OpenAI 曾私下向华尔街释放信号，目标 2027 年上半年上市。",
+        "description": "OpenAI 的上市节奏又在往前挪。据 The Information 周三报道，高管讨论过最早 2 月下旬提交 IPO 文件，为春季上市铺路。但知情人士强调，管理层仍在评估多个时间表与方案，宏观环境和股市情绪一变，计划随时可能调整。这已不是首次传闻。今年 6 月 OpenAI 已向监管机构秘密递交 IPO 文件，比竞",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32951.html",
+          "addtime": "2026-12-17T10:17:36.6223085+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，OpenAI 的上市节奏又在往前挪。据 The Information 周三报道，高管讨论过最早 2 月下旬提交 IPO 文件，为春季上市铺路。但知情人士强调，管理层仍在评估多个时间表与方案，宏观环境和股市情绪一变，计划随时可能调整。",
+      "ai_summary": "2026-12-17，OpenAI 的上市节奏又在往前挪。据 The Information 周三报道，高管讨论过最早 2 月下旬提交 IPO 文件，为春季上市铺路。但知情人士强调，管理层仍在评估多个时间表与方案，宏观环境和股市情绪一变，计划随时可能调整。",
+      "lead_excerpt": "OpenAI 的上市节奏又在往前挪。据 The Information 周三报道，高管讨论过最早 2 月下旬提交 IPO 文件，为春季上市铺路。但知情人士强调，管理层仍在评估多个时间表与方案，宏观环境和股市情绪一变，计划随时可能调整。",
+      "reason": "未识别到新产品/新功能/新工具/新入口/升级等动作",
+      "priority_score": 15,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品"
+      ],
+      "reject_reasons": [
+        "未识别到新产品/新功能/新工具/新入口/升级等动作"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32949",
+        "url": "https://www.aibase.com/zh/news/32949",
+        "title": "Optimus被曝2027年为Cybercab提供清洁服务，马斯克回应“100分”",
+        "date": "2026-12-17",
+        "lead": "特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X爆料称，Optimus人形机器人将于2027年在私人超级充电站为Cybercab提供清洁服务，马斯克随后回复“100分”。这一互动显示，Optimus的应用边界正从工厂与家庭场景向无人驾驶出租车（Robotaxi）车队日常运维延伸。",
+        "first_paragraph": "结合配套基础设施进展，特斯拉官方充电账号此前宣布在得克萨斯州奥斯汀投用两座专属Robotaxi车队的私人超级充电站，共设120个封闭管理车位，仅限Robotaxi使用;得州超级工厂旁的Robotaxi Hub已于2026年3月竣工，用于停放和维护Cybercab及Model Y Robotaxi，建筑许可文件显示场站内配有设备检查系统、超级充电柜与充电器，以及专门的“清洁机器人”。",
+        "description": "特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X爆料称，Optimus人形机器人将于2027年在私人超级充电站为Cybercab提供清洁服务，马斯克随后回复“100分”。这一互动显示，Optimus的应用边界正从工厂与家庭场景向无人驾驶出租车（Robotaxi）车队日常运维延伸。结合配套基础设施进展，特斯拉官",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32949.html",
+          "addtime": "2026-12-17T10:05:51.7863758+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X爆料称，Optimus人形机器人将于2027年在私人超级充电站为Cybercab提供清洁服务，马斯克随后回复“100分”。这一互动显示，Optimus的应用边界正从工厂与家庭场景向无人驾驶出租车（Robotaxi）车队日常运维延伸。",
+      "ai_summary": "2026-12-17，特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X爆料称，Optimus人形机器人将于2027年在私人超级充电站为Cybercab提供清洁服务，马斯克随后回复“100分”。这一互动显示，Optimus的应用边界正从工厂与家庭场景向无人驾驶出租车（Robotaxi）车队日常运维延伸。",
+      "lead_excerpt": "特斯拉投资者兼财经自媒体创作者Dave Lee在社交平台X爆料称，Optimus人形机器人将于2027年在私人超级充电站为Cybercab提供清洁服务，马斯克随后回复“100分”。这一互动显示，Optimus的应用边界正从工厂与家庭场...",
+      "reason": "未明确与 AI 相关",
+      "priority_score": 20,
+      "decision_source": "rules",
+      "rule_hits": [
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "未明确与 AI 相关"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32947",
+        "url": "https://www.aibase.com/zh/news/32947",
+        "title": "OpenAI 电脑操控 AI Skydive 遇开源平替：开发者 30 分钟逆向做出 Freefall",
+        "date": "2026-12-17",
+        "lead": "OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
+        "first_paragraph": "Skydive 能按指令接管电脑，官方称默认模式速度最高提升 17 倍、最快 26 倍，每分钟点击超 300 次，但很耗额度。Freefall 不绑定 Skydive 的 GPT-6.1 Terra 模型，可接 Claude、Gemini、OpenRouter 等任意模型，也无需每月 100 美元以上的 ChatGPT Pro 订阅。",
+        "description": "OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。Skydive 能按指令接管电脑，官方称默认模式速度最高提升 17 倍、最快 26 倍，每分钟点击超 300 次，但很耗额度。Free",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32947.html",
+          "addtime": "2026-12-17T09:24:02.9023902+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
+      "ai_summary": "2026-12-17，OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
+      "lead_excerpt": "OpenAI 发布电脑操控智能体 Skydive 不到 48 小时，开发者 @WalidBou07 就借助它逆向自身，30 分钟内做出免费开源的 macOS 替代方案 Freefall。",
+      "reason": "疑似纯模型更新",
+      "priority_score": 35,
+      "decision_source": "rules",
+      "rule_hits": [
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "疑似纯模型更新"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    },
+    {
+      "article": {
+        "source": "AIbase",
+        "source_id": "32945",
+        "url": "https://www.aibase.com/zh/news/32945",
+        "title": "Anthropic 洽谈筹资约 170 亿美元采购英伟达芯片，供应商投资客户的\"循环融资\"引担忧",
+        "date": "2026-12-17",
+        "lead": "一笔\"你投我、我买你\"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，交易有望明年年初敲定。",
+        "first_paragraph": "这笔钱并非孤立动作，而是英伟达 5000 亿美元（约合 3.36 万亿元）融资平台的一部分。该平台于今年 8 月由英伟达联合高盛、阿波罗、黑石等六家金融机构推出，目标是为基于其硬件的 AI 基础设施筹集逾 5000 亿美元外部资金。黄仁勋曾表示，公司可为高达 25% 的交易提供兜底担保。",
+        "description": "一笔\"你投我、我买你\"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，交易有望明年年初敲定。这笔钱并非孤立动作，而是英伟达 5000 亿",
+        "tags": [],
+        "raw": {
+          "raw_path": "/home/runner/work/ai-news-weekly/ai-news-weekly/ai-news-weekly-v2/data/raw/2026-12-11_2026-12-17/32945.html",
+          "addtime": "2026-12-17T09:17:39.6597581+08:00"
+        }
+      },
+      "category": "excluded",
+      "summary": "2026-12-17，一笔\"你投我、我买你\"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，交易有望明年年初敲定。",
+      "ai_summary": "2026-12-17，一笔\"你投我、我买你\"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，交易有望明年年初敲定。",
+      "lead_excerpt": "一笔\"你投我、我买你\"的交易正在推进。据路透社报道，知情人士周三透露，Anthropic 正洽谈筹集约 170 亿美元（约合 1141 亿元人民币），用于从英伟达采购芯片。参与放贷的机构有黑石、阿波罗全球管理和高盛，三方目前均在谈判，...",
+      "reason": "命中排除类型：融资/人事/财报/评论/盘点/教程/案例等",
+      "priority_score": 60,
+      "decision_source": "rules",
+      "rule_hits": [
+        "电商/交易/支付/商家工具相关",
+        "海外大厂或知名 AI 产品",
+        "产品/功能/工具/平台动作"
+      ],
+      "reject_reasons": [
+        "命中排除类型：融资/人事/财报/评论/盘点/教程/案例等"
+      ],
+      "passed_verification": false,
+      "verifier_reasons": [
+        "编辑阶段已排除"
+      ]
+    }
+  ],
+  "raw_count": 20,
+  "notes": [
+    "更符合要求数量不足，建议补充更多 AIbase 详情页 URL 或扩大抓取窗口。"
+  ],
+  "config": {
+    "crawler": {
+      "source": "AIbase",
+      "list_url": "https://www.aibase.com/zh/news",
+      "max_items": 30
+    },
+    "output": {
+      "preferred_min": 4,
+      "preferred_max": 7,
+      "leads_min": 6,
+      "leads_max": 8
+    },
+    "policy": {
+      "summary_style": "摘要优先参考原新闻导语段或正文首段，少改写，必须按日期开头。",
+      "architecture": [
+        "crawler",
+        "extractor",
+        "editor",
+        "verifier",
+        "site"
+      ]
+    }
+  }
+}
